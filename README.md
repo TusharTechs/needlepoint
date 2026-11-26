@@ -31,6 +31,8 @@ uv venv --python 3.12 .venv && uv pip install -p .venv/bin/python -r requirement
 .venv/bin/needlepoint generate --out runs/wire --family wiring --n 8 --seed 42   # wiring ladder (8 per level)
 .venv/bin/needlepoint faults   --out runs/demo                                   # gate recall + checker mutation tests
 .venv/bin/needlepoint harbor   --out runs/demo --limit 20                        # Harbor 0.25 packages
+.venv/bin/needlepoint ledger   --out runs/demo                                   # variation ledger
+.venv/bin/needlepoint report   --run runs/demo --run runs/wire --dest runs/report # evidence report (Markdown + HTML)
 .venv/bin/python -m pytest -q
 ```
 
@@ -64,6 +66,8 @@ seed + config → spec (ground truth) → deterministic render → question prog
 |---|---|---|
 | Instruments | READ, THRESH (alarm band / printed limit), COMPARE, DIFF, COUNT_ALARM, SCALE (printed multiplier), BIND (look-alike gauges), ABSTAIN (indicator missing → "cannot determine") | instruments per panel 1–6, sweep 180–300°, minor-tick density, labels on every/alternate major, camera degradation (blur, noise, JPEG, uneven light) |
 | Wiring | TRACE (which right terminal does wire L*k* reach?) | wires 4–14, shuffle stages 3–18, jump length 1–7 slots |
+
+**Answer balancing.** A balancer keeps every possible answer equally frequent within its group: count-in-alarm value per panel size, the correct option's position in COMPARE, yes/no, the scale quartile of readings, and the sign of DIFF. Text-only guessing therefore stays at chance. Measured χ² p-values against uniform are 0.77–1.0 on a 400-task run.
 
 Variation is tracked as a **structural signature** (operation, family, instrument kinds, scale family, panel size, steps, difficulty). Colours and fonts are logged separately as surface variation and are **not** counted as meaningful variation.
 
@@ -107,7 +111,8 @@ Accuracy on certified tasks; 95% Wilson CIs are in `runs/*/pilot_report.json`.
 3. **Cheaper models fail in attributable ways.** Automatic error attribution: `off_by_one_minor_tick`, `snapped_to_major_tick`, `interpolation_error_2_3_ticks`, `binding_error_read_other_instrument`, `count_off_by_one`. They also read a gauge correctly but take the wrong alarm decision on 20–40% of pairs.
 4. **Validity changes conclusions.** An unvalidated wiring probe suggested "GPT-6.2-astra fails wire tracing 50% of the time". Every one of those tasks contained near-tangent crossings (1.9–5.7°). On certified tasks (all crossings ≥ 22°, image-only tracer agrees) astra scores **16/16**, even on the hardest long-jump layouts. **Naive generation overstated the failure rate.**
 5. **The human audit catches what gates cannot.** In a 30-task blind hand-check the human scored 27/30 (astra 30, Opus 27, Luna 20, Haiku 16). One miss was a real generator defect that both the human and Opus fell for: a red liquid fill read as an alarm zone. Red is now reserved for alarm meaning, enforced by gate G8.
-6. **No text shortcut.** Blind accuracy is at chance (and astra refuses to guess), except a guessable answer prior for COUNT_ALARM, which is being re-balanced.
+6. **Structure moves models more than surface (where they are not at ceiling).** Each of 40 dial tasks had its colours changed (same reading) or its geometry changed (same reading). Haiku 5.5 flipped correctness on 25% of colour-only edits and 45% of geometry edits, and only geometry lowered accuracy (82.5% → 72.5%). Luna 6 sat at ceiling, so neither kind of edit moved it. The CIs overlap at n = 40, so a larger run is planned.
+7. **No text shortcut.** Blind accuracy is at chance (and astra refuses to guess), except a guessable answer prior for COUNT_ALARM, which is being re-balanced.
 
 ## Cost
 - Generation and validation: **no API cost**, CPU only. Throughput is 16–37 certified tasks/s (instruments) on one laptop core.

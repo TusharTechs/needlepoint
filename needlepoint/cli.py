@@ -70,9 +70,32 @@ def pilot(out: Path = typer.Option(...), seed: int = 2026):
 
 
 @app.command()
-def report(out: Path = typer.Option(...)):
+def report(run: List[Path] = typer.Option(..., help="run directory (repeatable)"),
+           dest: Path = typer.Option(Path("runs/report"), help="where report.md/.html are written"),
+           title: str = "NEEDLEPOINT evidence report"):
+    """Build the evidence report (Markdown + self-contained HTML) from one or more runs."""
+    from .report import build_report
+    typer.echo(str(build_report(list(run), dest, title)))
+
+
+@app.command("pilot-report")
+def pilot_report_cmd(out: Path = typer.Option(...)):
     from .analysis import pilot_report
     typer.echo(json.dumps(pilot_report(out), indent=1))
+
+
+@app.command()
+def ledger(out: Path = typer.Option(...)):
+    """Variation ledger: coverage, structural entropy, duplicates, answer balance."""
+    from .ledger import build_ledger
+    typer.echo(json.dumps(build_ledger(out), indent=1, default=str))
+
+
+@app.command()
+def ablation(out: Path = typer.Option(...), n: int = 40, seed: int = 404, report_only: bool = False):
+    """Surface-vs-structure ablation set (evaluate it with `eval`, then re-run with --report-only)."""
+    from .ablation import ablation_report, build_ablation
+    typer.echo(json.dumps(ablation_report(out) if report_only else build_ablation(out, n, seed), indent=1))
 
 
 @app.command()

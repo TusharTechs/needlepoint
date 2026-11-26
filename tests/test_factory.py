@@ -66,3 +66,23 @@ def test_generate_and_checker_agree(tmp_path: Path):
         assert score(exp, None) == 0.0 == _run_checker(exp, None)
         cert = json.loads((d / "certificate.json").read_text())
         assert all(g["pass"] for g in cert["gates"].values())   # includes the G6 answer-leak gate
+
+
+def test_balancer_keeps_answers_flat():
+    from needlepoint.factory import Balancer
+    b = Balancer(slack=1)
+    key = lambda v: ("G", v, [0, 1, 2])
+    assert b.ok(key(0)); b.add(key(0))
+    assert b.ok(key(0)); b.add(key(0))          # 2 vs min 0 -> next 0 must wait
+    assert not b.ok(key(0)) and b.ok(key(1))
+
+
+def test_ledger_and_report(tmp_path: Path):
+    from needlepoint.ledger import build_ledger
+    from needlepoint.report import build_report
+    generate(tmp_path / "run", 30, seed=4, log=lambda *_: None)
+    L = build_ledger(tmp_path / "run")
+    assert L["n_tasks"] == 30 and L["duplicates"]["true_duplicates"] == 0
+    assert L["structural"]["unique_signatures"] >= 10
+    html = build_report([tmp_path / "run"], tmp_path / "rep")
+    assert html.exists() and "Meaningful variation" in html.read_text()

@@ -45,7 +45,7 @@ def build(seed: int, op: str, profile: str = "industrial", difficulty: int = 2):
     if op in ("COMPARE", "DIFF"):
         n = max(n, 2)
     if op in ("COUNT_ALARM",):
-        n = max(n, 3)
+        n = max(n, 4)          # >= 5 possible answers keeps the guessing floor low
     if op == "BIND":
         n = max(n, 3)
     same = op in ("COMPARE", "DIFF", "BIND")
@@ -88,6 +88,48 @@ def build(seed: int, op: str, profile: str = "industrial", difficulty: int = 2):
         panel.instruments[cand[0]].covered = True
         q = ops.abstain(panel, cand[0])
     return (panel, q) if q else None
+
+
+def balance_key(panel: Panel, q: ops.Question):
+    """(group, value, universe) used to keep answers flat within each group, or None."""
+    if q.op == "COUNT_ALARM":
+        n = len(panel.instruments)
+        return (f"COUNT_ALARM/n{n}", q.answer, list(range(n + 1)))
+    if q.op == "COMPARE":
+        tags = [panel.instruments[i].tag for i in q.targets]
+        return (f"COMPARE/k{len(tags)}", tags.index(q.answer), list(range(len(tags))))
+    if q.op == "THRESH":
+        return ("THRESH", q.answer, ["yes", "no"])
+    if q.op == "DIFF":
+        return ("DIFF/sign", bool(q.answer >= 0), [True, False])
+    if q.op in ("READ", "BIND", "SCALE"):
+        x = panel.instruments[q.targets[0]]
+        return (f"{q.op}/scale_quartile", min(3, int(x.scale.fraction(x.value) * 4)), [0, 1, 2, 3])
+    return None
+
+
+class Balancer:
+    """Rejects a candidate if its answer bucket is already ahead of the least-filled bucket in its
+    group by more than `slack`. Keeps answer priors flat so text-only guessing stays at chance."""
+
+    def __init__(self, slack: int = 1):
+        self.slack, self.counts = slack, {}
+
+    def ok(self, key) -> bool:
+        if key is None:
+            return True
+        group, val, uni = key
+        c = self.counts.setdefault(group, {u: 0 for u in uni})
+        return c.get(val, 0) <= min(c.values()) + self.slack
+
+    def add(self, key):
+        if key is not None:
+            group, val, uni = key
+            c = self.counts.setdefault(group, {u: 0 for u in uni})
+            c[val] = c.get(val, 0) + 1
+
+    def report(self) -> dict:
+        return {g: {str(k): v for k, v in c.items()} for g, c in self.counts.items()}
 
 
 def twin_of(panel: Panel, q: ops.Question, seed: int):
@@ -153,7 +195,7 @@ def write_task(out: Path, tid: str, panel: Panel, img, q: ops.Question, report: 
 
 
 def generate(out: Path, n: int, seed: int = 0, profile: str = "industrial", mix: dict | None = None,
-             difficulties=(1, 2, 3, 4), twins: bool = True, log=print) -> dict:
+             difficulties=(1, 2, 3, 4), twins: bool = True, balance: bool = True, log=print) -> dict:
     out = Path(out)
     (out / "tasks").mkdir(parents=True, exist_ok=True)
     mix = mix or DEFAULT_MIX
@@ -161,9 +203,11 @@ def generate(out: Path, n: int, seed: int = 0, profile: str = "industrial", mix:
     op_list = [op for op, w in mix.items() for _ in range(w)]
     accepted, rejections, candidates = [], [], 0
     seen = set()
+    bal = Balancer() if balance else None
+    balance_skips = 0
     t0 = time.perf_counter()
     k = 0
-    while len(accepted) < n and k < n * 20:
+    while len(accepted) < n and k < n * 60:
         k += 1
         op = op_list[rng.integers(len(op_list))]
         diff_ = int(rng.choice(difficulties))
@@ -172,6 +216,10 @@ def generate(out: Path, n: int, seed: int = 0, profile: str = "industrial", mix:
         if built is None:
             continue
         panel, q = built
+        bkey = balance_key(panel, q)
+        if bal and not bal.ok(bkey):
+            balance_skips += 1          # sampling decision, not a validity failure
+            continue
         candidates += 1
         img = P.render(panel)
         rep = gates.run_all(panel, img, q)
@@ -193,11 +241,15 @@ def generate(out: Path, n: int, seed: int = 0, profile: str = "industrial", mix:
                 img2 = P.render(p2)
                 rep2 = gates.run_all(p2, img2, q2)
                 if rep2["passed"]:
+                    if bal:
+                        bal.add(balance_key(p2, q2))
                     twin_id = _task_id(cseed, op, "twin")
                     write_task(out, twin_id, p2, img2, q2, rep2, diff_, twin_of_id=tid)
                     accepted.append({"task_id": twin_id, "op": q2.op, "twin_of": tid})
         write_task(out, tid, panel, img, q, rep, diff_, twin_id=twin_id)
         accepted.append({"task_id": tid, "op": q.op, "twin_id": twin_id})
+        if bal:
+            bal.add(bkey)
     dt = time.perf_counter() - t0
     fail_counts = Counter(g for r in rejections for g in r["failed"])
     metrics = {
@@ -206,6 +258,7 @@ def generate(out: Path, n: int, seed: int = 0, profile: str = "industrial", mix:
         "rejections": len(rejections), "rejections_by_gate": dict(fail_counts),
         "ops": dict(Counter(a["op"] for a in accepted)), "twins": sum(1 for a in accepted if a.get("twin_of")),
         "seconds": round(dt, 2), "tasks_per_second": round(len(accepted) / dt, 2),
+        "balance_skips": balance_skips, "answer_balance": bal.report() if bal else None,
     }
     (out / "manifest.jsonl").write_text("\n".join(json.dumps(a) for a in accepted) + "\n")
     (out / "rejection_log.jsonl").write_text("\n".join(json.dumps(r) for r in rejections) + "\n")

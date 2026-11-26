@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+runs/*/cache/
+runs/scratch*/
+*.egg-info/
+.DS_Store
+
+# experiment outputs: committed selectively from the frozen final run
+runs/

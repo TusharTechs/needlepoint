@@ -1,0 +1,93 @@
+"""NEEDLEPOINT command-line interface.
+
+  needlepoint generate --out runs/demo --n 200 --seed 42
+  needlepoint faults --out runs/demo                       # gate fault injection + checker mutation tests
+  needlepoint harbor --out runs/demo [--limit 20]          # export Harbor 0.25 task packages
+  needlepoint eval --out runs/demo --model claude-haiku-5-5 [--blind]
+  needlepoint pilot --out runs/exp02_pilot                 # build the EXP-02 pilot set
+  needlepoint report --out runs/exp02_pilot                # pilot metrics + error attribution
+  needlepoint humancheck --out runs/exp02_pilot            # build / score the blind human hand-check
+  needlepoint budget                                       # show API spend vs caps
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import List, Optional
+
+import typer
+
+app = typer.Typer(add_completion=False, help="Proof-carrying instrument-reading task factory.")
+
+
+@app.command()
+def generate(out: Path = typer.Option(..., help="Run directory"), n: int = 100, seed: int = 0,
+             family: str = typer.Option("instruments", help="instruments | wiring"),
+             profile: str = "industrial", no_twins: bool = False,
+             levels: str = typer.Option("1,2,3,4,5,6", help="wiring difficulty levels")):
+    """Generate certified tasks (all gates must pass). For wiring, N is tasks per level."""
+    if family == "wiring":
+        from .wiring import generate as wgen
+        wgen(out, per_level=n, levels=tuple(int(x) for x in levels.split(",")), seed=seed)
+    else:
+        from .factory import generate as gen
+        gen(out, n, seed=seed, profile=profile, twins=not no_twins)
+
+
+@app.command()
+def faults(out: Path = typer.Option(...), per_class: int = 60, clean: int = 200, seed: int = 7):
+    """Measure gate recall on planted defects and run checker mutation tests."""
+    from .faults import checker_mutation_suite, gate_fault_suite
+    out.mkdir(parents=True, exist_ok=True)
+    g = gate_fault_suite(per_class, clean, seed)
+    c = checker_mutation_suite(out) if (out / "tasks").exists() else {"skipped": "no tasks in run dir"}
+    (out / "faults_report.json").write_text(json.dumps({"gate_fault_injection": g, "checker_mutation": c}, indent=2))
+    typer.echo(json.dumps({k: (v["recall_any_gate"], v["recall_intended_gate"]) for k, v in g["classes"].items()}, indent=1))
+    typer.echo(f"clean false-rejection: {g['clean']['false_rejection_rate']}; checker all_ok: {c.get('all_ok')}")
+
+
+@app.command()
+def harbor(out: Path = typer.Option(...), limit: Optional[int] = None, dest: Optional[Path] = None):
+    """Export tasks as Harbor 0.25 packages (validate with: harbor run -p <task> -a nop|oracle)."""
+    from .harbor_export import export_all
+    ps = export_all(out, dest, limit)
+    typer.echo(f"exported {len(ps)} Harbor tasks to {(dest or out / 'harbor')}")
+
+
+@app.command("eval")
+def eval_(out: Path = typer.Option(...), model: List[str] = typer.Option(...), blind: bool = False,
+          task: Optional[List[str]] = None, workers: int = 4):
+    """Evaluate models (budget-capped, cached). Requires API keys in .env."""
+    from .evaluate import run
+    run(out, list(model), task_ids=task, blind=blind, workers=workers)
+
+
+@app.command()
+def pilot(out: Path = typer.Option(...), seed: int = 2026):
+    from .pilot import build_pilot
+    m = build_pilot(out, seed)
+    typer.echo(json.dumps({k: len(v) for k, v in m["groups"].items()}))
+
+
+@app.command()
+def report(out: Path = typer.Option(...)):
+    from .analysis import pilot_report
+    typer.echo(json.dumps(pilot_report(out), indent=1))
+
+
+@app.command()
+def humancheck(out: Path = typer.Option(...), n: int = 30, score: bool = False):
+    from .humancheck import build_page, score_human
+    typer.echo(json.dumps(score_human(out), indent=1) if score else str(build_page(out, n)))
+
+
+@app.command()
+def budget():
+    from .evaluate import CAPS, Ledger
+    led = Ledger()
+    for p, cap in CAPS.items():
+        typer.echo(f"{p:10s} spent ${led.spent(p):8.4f} / cap ${cap:.2f}")
+
+
+if __name__ == "__main__":
+    app()

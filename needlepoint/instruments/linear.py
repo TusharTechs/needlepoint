@@ -185,4 +185,7 @@ def decode(panel: np.ndarray, box) -> Decoded:
     value = float(b * top + c)
     strip = red[max(0, int(top) - 1): int(top) + 2, tx1 + 4: tx1 + 11]
     return Decoded(True, value=value, alarm=bool(strip.size and strip.mean() > 0.5),
-                   details={"fill_top_row": top, "n_ticks": len(ticks), "labels": pairs})
+                   details={"fill_top_row": top, "n_ticks": len(ticks), "labels": pairs,
+                            "tube": [x0 + tx0, y0 + ty0, x0 + tx1, y0 + ty1], "fill_top_y": y0 + top,
+                            "tick_rows": [y0 + t for t in ticks],
+                            "label_boxes": [[x0 + wx0, y0 + wy0, x0 + wx1, y0 + wy1, t] for t, (wy0, wx0, wy1, wx1), _s in words]})

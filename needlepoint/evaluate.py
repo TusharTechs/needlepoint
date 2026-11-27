@@ -23,6 +23,7 @@ PRICES = {
     "claude-opus-5-5": (4.00, 20.00), "claude-sonnet-5-5": (2.00, 10.00), "claude-haiku-5-5": (0.10, 0.50),
     "gpt-6.2-astra": (8.00, 40.00), "gpt-6-luna": (0.10, 0.50),
     "gemini-3.1-pro-preview": (2.00, 12.00), "gemini-3.8-flash": (0.75, 3.75),
+    "gemini-3.1-flash-lite": (0.10, 0.40),   # not on the fetched price page; small, treated as an estimate
 }
 PROVIDER = {m: ("anthropic" if m.startswith("claude") else "openai" if m.startswith("gpt") else "gemini") for m in PRICES}
 CAPS = {"anthropic": 17.00, "openai": 17.00, "gemini": 3.40}   # user budget $20/$20/$4 minus ~15% reserve

@@ -1,0 +1,9 @@
+{
+  "name": "starter-industrial",
+  "description": "Small mixed starter set: 120 instrument tasks (difficulty 1-4) + a 6-level wiring ladder (4 per level).",
+  "generator_version": "0.1.0",
+  "sets": [
+    {"name": "instruments", "family": "instruments", "n": 120, "seed": 1, "profile": "industrial", "difficulties": [1, 2, 3, 4]},
+    {"name": "wiring", "family": "wiring", "per_level": 4, "seed": 1, "levels": [1, 2, 3, 4, 5, 6]}
+  ]
+}

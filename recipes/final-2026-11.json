@@ -1,0 +1,10 @@
+{
+  "name": "needlepoint-final-2026-11",
+  "description": "Frozen final evaluation set of the Innodata AI Hackathon 2026 submission (commit f90dee2).",
+  "generator_version": "0.1.0",
+  "sets": [
+    {"name": "instruments", "family": "instruments", "n": 300, "seed": 20261206, "profile": "industrial", "difficulties": [1, 2, 3, 4, 5]},
+    {"name": "healthcare", "family": "instruments", "n": 60, "seed": 20261207, "profile": "healthcare", "difficulties": [1, 2, 3]},
+    {"name": "wiring", "family": "wiring", "per_level": 16, "seed": 20261208, "levels": [1, 2, 3, 4, 5, 6]}
+  ]
+}

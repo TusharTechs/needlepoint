@@ -255,4 +255,7 @@ def decode(panel: np.ndarray, box) -> Decoded:
     band_hits = max(_ray(red, cx, cy, R, needle + off, 0.89, 0.945, n=8).mean() for off in (-0.8, 0.8))
     return Decoded(True, value=value, alarm=bool(band_hits > 0.5),
                    details={"needle_deg": round(needle, 2), "prominence": round(prominence, 3),
-                            "n_ticks": len(ticks), "labels": pairs, "fit_resid": float(resid.max())})
+                            "n_ticks": len(ticks), "labels": pairs, "fit_resid": float(resid.max()),
+                            # proof geometry in panel coordinates (for overlays; does not affect the value)
+                            "center": [x0 + cx, y0 + cy], "radius": R, "ticks_deg": ticks,
+                            "label_boxes": [[x0 + wx0, y0 + wy0, x0 + wx1, y0 + wy1, t] for t, (wy0, wx0, wy1, wx1), _s in words]})

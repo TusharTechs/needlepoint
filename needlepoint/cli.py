@@ -114,5 +114,35 @@ def budget():
         typer.echo(f"{p:10s} spent ${led.spent(p):8.4f} / cap ${cap:.2f}")
 
 
+@app.command()
+def recipe(path: Path = typer.Argument(..., help="recipe JSON (see recipes/)"),
+           out: Path = typer.Option(Path("runs/recipes"), help="parent directory for the dataset")):
+    """Build a whole dataset from a versioned recipe (same recipe + version = byte-identical tasks)."""
+    from .factory import generate as gen
+    from .ledger import build_ledger
+    from .wiring import generate as wgen
+    r = json.loads(path.read_text())
+    root = out / r["name"]
+    for s in r["sets"]:
+        d = root / s["name"]
+        if s["family"] == "wiring":
+            wgen(d, per_level=s["per_level"], levels=tuple(s["levels"]), seed=s["seed"], log=lambda *_: None)
+        else:
+            gen(d, s["n"], seed=s["seed"], profile=s.get("profile", "industrial"),
+                difficulties=tuple(s.get("difficulties", [1, 2, 3, 4])), log=lambda *_: None)
+        L = build_ledger(d)
+        typer.echo(f"{s['name']:12s} {L['n_tasks']:4d} tasks  {L['structural']['unique_signatures']} structural signatures  "
+                   f"true duplicates {L['duplicates']['true_duplicates']}  -> {d}")
+    (root / "recipe.json").write_text(json.dumps(r, indent=2))
+
+
+@app.command()
+def serve(host: str = "127.0.0.1", port: int = 8000):
+    """Start NEEDLEPOINT Studio (web app + REST API; API docs at /docs)."""
+    import uvicorn
+    typer.echo(f"NEEDLEPOINT Studio -> http://{host}:{port}   (API docs: http://{host}:{port}/docs)")
+    uvicorn.run("needlepoint.server:app", host=host, port=port, log_level="warning")
+
+
 if __name__ == "__main__":
     app()

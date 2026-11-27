@@ -146,10 +146,13 @@ def trace(img: Image.Image) -> dict:
             else:
                 merged.append((lo, hi))
         runs_by_x[x] = merged
-    mapping = {}
+    mapping, paths = {}, {}
     for li, y0 in enumerate(left):
         y, vy = float(y0), 0.0
+        path = []
         for x in range(X_L + 9, X_R - 8):
+            if x % 4 == 0:
+                path.append([x, round(y, 1)])
             pred = y + vy
             single = stroke * math.sqrt(1 + vy * vy) + abs(vy) + 2
             cand = [(abs((lo + hi) / 2 - pred), lo, hi) for lo, hi in runs_by_x[x] if lo - 4 <= pred <= hi + 4]
@@ -167,7 +170,8 @@ def trace(img: Image.Image) -> dict:
         if abs(y - right[rj]) > 0.4 * gap:
             return {"ok": False, "reason": f"L{li + 1} lost"}
         mapping[f"L{li + 1}"] = f"R{rj + 1}"
-    return {"ok": True, "mapping": mapping}
+        paths[f"L{li + 1}"] = path
+    return {"ok": True, "mapping": mapping, "paths": paths}
 
 
 def gates(spec: dict, img) -> dict:

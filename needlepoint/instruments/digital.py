@@ -187,4 +187,4 @@ def decode(panel: np.ndarray, box) -> Decoded:
     nums = [(bx[1], parse_number(t)) for t, bx, s in words if parse_number(t) is not None]
     limit = max(nums)[1] if nums else None
     return Decoded(True, value=value, alarm=None if limit is None else value >= limit,
-                   details={"text": txt, "limit": limit})
+                   details={"text": txt, "limit": limit, "display": [x0 + rx0, y0 + ry0, x0 + rx1, y0 + ry1]})

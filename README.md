@@ -1,3 +1,5 @@
+<p align="center"><img src="studio/static/brand/logo-wordmark.svg" alt="NEEDLEPOINT, certified visual tasks" height="96"></p>
+
 # NEEDLEPOINT: a proof-carrying visual task factory for control-cabinet inspection
 
 *Innodata AI Hackathon 2026, Track 2 (Visual Task Factory)*
@@ -14,6 +16,39 @@ Every task is generated *ground-truth first*: a seeded spec, then a deterministi
 > Status: active development for the 6 Dec 2026 submission. Numbers below come from real runs (26 Nov 2026) and are reproducible from `runs/`.
 
 ---
+
+## NEEDLEPOINT Studio (web app + REST API)
+
+```bash
+.venv/bin/needlepoint serve                       # http://127.0.0.1:8000  ·  API docs: /docs
+docker run --rm -p 8000:8000 needlepoint serve --host 0.0.0.0
+```
+Studio runs entirely offline and never calls model APIs. It has seven areas:
+
+- **Factory:** generate certified batches live (family, profile, difficulty, seed) and watch the gate pipeline.
+- **Proof view:** overlays exactly what the image-only decoder read (dial centre, ticks, OCR'd labels, needle; traced wire path).
+- **Twin slider:** compare the two images of an answer-flip pair.
+- **Verifier Lab:** plant a defect and watch which gate catches it.
+- **Capability Map:** measured accuracy by operation and difficulty, cost versus accuracy, and error attribution from the frozen evaluation.
+- **Cost estimator:** uses measured per-task costs where available.
+- **Exports:** JSONL dataset, Harbor 0.25 packages, or raw task bundles.
+
+| Endpoint | Purpose |
+|---|---|
+| `POST /api/generate` | certified batch: tasks, funnel, rejection reasons |
+| `GET /api/tasks/{run}/{task}` (`?reveal=true` for the key) | task, certificate, gate verdicts, trace |
+| `GET /api/tasks/{run}/{task}/proof` | decoder geometry and verdicts for overlays |
+| `POST /api/faults/inject` | plant a defect; returns the gates that caught it |
+| `GET /api/results` | capability map from `evidence/final` |
+| `POST /api/estimate` | evaluation cost for N tasks × models |
+| `GET /api/export/{run}?format=jsonl\|harbor\|bundle` | zip download |
+
+### Reproducible dataset recipes
+A recipe is a versioned JSON spec. The same recipe and generator version give byte-identical tasks.
+```bash
+.venv/bin/needlepoint recipe recipes/final-2026-11.json      # rebuilds the 456-task final set (verified identical to evidence/)
+.venv/bin/needlepoint recipe recipes/starter-industrial.json
+```
 
 ## Quick start
 

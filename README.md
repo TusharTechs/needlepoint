@@ -8,6 +8,7 @@
 <h3 align="center">Certified visual tasks for multimodal AI. Every answer proven from the pixels.</h3>
 
 <p align="center">
+  <a href="https://huggingface.co/spaces/TechTush/needlepoint"><img alt="Live Studio on Hugging Face" src="https://img.shields.io/badge/live-Studio%20on%20Hugging%20Face-22D3EE?logo=huggingface&logoColor=white"></a>
   <a href="https://youtu.be/3xCQ09cFSQw"><img alt="Demo video" src="https://img.shields.io/badge/demo-3%20min%20video-FF4D5E?logo=youtube&logoColor=white"></a>
   <img alt="Innodata AI Hackathon 2026, Track 2" src="https://img.shields.io/badge/Innodata%20AI%20Hackathon-Track%202-7C5CFF">
   <img alt="Python 3.12+" src="https://img.shields.io/badge/python-3.12%2B-22D3EE?logo=python&logoColor=white">
@@ -39,7 +40,7 @@ Then it measures **where each multimodal model succeeds or fails, and why**.
 |---|---|
 | ▶ **Demo video** (3 min, end-to-end walkthrough) | https://youtu.be/3xCQ09cFSQw |
 | **Run it** (one Docker command, offline, no keys) | [Quick start](#quick-start) |
-| **Live Studio** | Not hosted. Run locally with `needlepoint serve` or [in Docker](#run-the-studio-web-app) (about 1 minute) |
+| 🟢 **Live Studio** (no install; first load can take about a minute if it's asleep) | https://huggingface.co/spaces/TechTush/needlepoint · direct app: https://techtush-needlepoint.hf.space |
 | **Findings**: 456 certified tasks × 5 models | [Results](#results-at-a-glance) · full report: [`report.md`](evidence/final/report/report.md) (self-contained [`report.html`](evidence/final/report/report.html) to download) |
 | **Technical explanation**: design decisions, assumptions, reused components, model choices, variation strategy | [`docs/TECHNICAL.md`](docs/TECHNICAL.md) |
 | **Validation evidence**: test logs, metrics, failure cases, manual fixes, mutation testing | [`docs/VALIDATION.md`](docs/VALIDATION.md) · logs in [`evidence/final/logs/`](evidence/final/logs) |
@@ -120,6 +121,7 @@ docker run --rm -v "$PWD/runs:/opt/needlepoint/runs" --entrypoint scripts/demo.s
 In about 40 s this generates certified instrument and wiring tasks for seed `4242`, runs the fault-injection and mutation suites, and exports Harbor packages to `./runs/demo-4242/`. On Windows PowerShell, use `${PWD}` instead of `$PWD`.
 
 ### Run the Studio web app
+Try it live with no install: https://huggingface.co/spaces/TechTush/needlepoint. To run it yourself:
 ```bash
 docker run --rm -p 8000:8000 needlepoint serve --host 0.0.0.0
 ```

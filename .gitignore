@@ -13,3 +13,7 @@ runs/scratch*/
 
 # experiment outputs: committed selectively from the frozen final run
 runs/
+
+# local-only production material (not part of the submission)
+video/
+scripts/make_logo.py

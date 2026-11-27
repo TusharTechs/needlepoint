@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../common.css">
+<script src="../data.js"></script><script src="../glyphs.js"></script><script src="../engine.js"></script>
+</head>
+<body><div id="stage">
+  <div class="bg"></div><div class="grid" id="grid"></div>
+  <div id="win"></div>
+  <div class="vignette" style="opacity:.6"></div>
+</div>
+<script>
+const { $, css, e, p, ease, lerp, clamp, H, box, evt, union, pad, reveal } = NP;
+const S = "factory_proof", PRE = evt(S, "scene_factory").at;
+let L, hl1, tag1, hl2, tag2;
+window.SCENE = {
+  id: "factory",
+  init() {
+    L = NP.liveWindow($("#win"), { clip: S, path: "/#/factory" });
+    const form = box(S, "box_form"), pipe = box(S, "box_pipeline"), fun = box(S, "box_funnel"), hint = box(S, "box_funnel_hint"), seed = box(S, "box_seedpill");
+    L.cam(2.5, 1.1, pad(form, 16, 20))
+     .cam(8.25, 0.9, "rest")
+     .cam(9.15, 0.9, pad(pipe, 14))
+     .cam(10.45, 0.8, "rest")
+     .cam(11.55, 1.0, pad(union(fun, seed), 14, 16))
+     .cam(15.9, 1.2, "rest");
+    hl1 = H("div", { class: "hl" }); css(hl1, { left: `${hint.x - 8}px`, top: `${hint.y - 5}px`, width: `${hint.w + 16}px`, height: `${hint.h + 10}px` });
+    tag1 = H("div", { class: "tag" }, "Certified in under a second"); css(tag1, { left: `${hint.x + hint.w + 18}px`, top: `${hint.y - 2}px` });
+    hl2 = H("div", { class: "hl" }); css(hl2, { left: `${seed.x - 5}px`, top: `${seed.y - 5}px`, width: `${seed.w + 10}px`, height: `${seed.h + 10}px` });
+    tag2 = H("div", { class: "tag v" }, "Same seed → same bytes"); css(tag2, { left: `${seed.x}px`, top: `${seed.y - 34}px` });
+    L.ov.append(hl1, tag1, hl2, tag2);
+    return L.ready;
+  },
+  async render(t) {
+    css($("#grid"), { transform: `translate(${(-t * 4).toFixed(2)}px, 0)` });
+    const k1 = NP.env(t, 12.1, 15.4, 0.45, 0.4), k2 = NP.env(t, 14.6, 17.6, 0.45, 0.5);
+    css(hl1, { opacity: k1 }); reveal(tag1, k1, 8, 0);
+    css(hl2, { opacity: k2 }); reveal(tag2, k2, 8, 0);
+    await L.render(t, PRE + t);
+  },
+};
+</script></body></html>

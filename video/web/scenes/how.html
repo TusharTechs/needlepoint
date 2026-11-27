@@ -1,0 +1,184 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../common.css">
+<script src="../data.js"></script><script src="../glyphs.js"></script><script src="../engine.js"></script>
+<style>
+  #world { position: absolute; left: 0; top: 0; width: 4480px; height: 1080px; transform-origin: 0 0; }
+  .node { position: absolute; top: 225px; width: 440px; height: 590px; padding: 28px 30px; border-radius: 26px;
+    background: linear-gradient(180deg, rgba(25, 39, 70, .92), rgba(14, 23, 42, .94)); border: 1px solid rgba(148,163,184,.22);
+    box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 40px 80px -36px rgba(0,0,0,.95); }
+  .node.on { border-color: rgba(34, 211, 238, .55); box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 40px 80px -36px rgba(0,0,0,.95), 0 0 0 1px rgba(34,211,238,.25), 0 0 60px -10px rgba(34,211,238,.35); }
+  .step { font: 400 16px/1 var(--mono); letter-spacing: .18em; color: var(--muted); text-transform: uppercase; }
+  .ttl { margin-top: 12px; font: 700 34px/1.12 var(--sans); }
+  .body { margin-top: 24px; }
+  .num { font: 400 64px/1 var(--mono); color: var(--white); letter-spacing: .02em; }
+  .small { font: 400 18px/1.45 var(--mono); color: var(--text-2); }
+  .code { font: 400 20px/1.62 var(--mono); color: var(--text-2); background: rgba(5, 9, 19, .6); border: 1px solid rgba(148,163,184,.14); border-radius: 14px; padding: 16px 18px; white-space: pre; min-height: 210px; }
+  .code .k { color: var(--teal-text); } .code .s { color: #F8FAFC; } .code .n { color: var(--violet-text); } .code .r { color: var(--red-text); }
+  .imgw { position: relative; width: 380px; height: 285px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(148,163,184,.2); }
+  .imgw img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .imgw .scan { position: absolute; left: 0; right: 0; height: 4px; background: var(--teal); box-shadow: 0 0 18px 4px rgba(34,211,238,.6); }
+  .imgw .cover { position: absolute; left: 0; right: 0; bottom: 0; background: #0B1220; }
+  .q { font: 400 23px/1.4 var(--sans); color: var(--white); margin-top: 18px; }
+  .key { display: inline-flex; gap: 10px; align-items: center; margin-top: 16px; padding: 9px 14px; border-radius: 10px; background: rgba(124,92,255,.16); border: 1px solid rgba(124,92,255,.45); font: 400 20px/1 var(--mono); color: var(--violet-text); }
+  .gates { display: grid; grid-template-columns: 1fr; gap: 7px; }
+  .g { display: flex; align-items: center; gap: 12px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(148,163,184,.16); background: rgba(5,9,19,.45); font: 400 18px/1.1 var(--sans); color: var(--text-2); }
+  .g .id { font: 400 16px/1 var(--mono); padding: 5px 7px; border-radius: 6px; background: rgba(148,163,184,.14); color: var(--text-2); min-width: 34px; text-align: center; }
+  .g svg { margin-left: auto; }
+  .g.lit { border-color: rgba(34,211,238,.5); background: rgba(34,211,238,.10); color: var(--white); }
+  .g.lit .id { background: var(--teal); color: #04212A; }
+  .verdict { margin-top: 16px; display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; background: rgba(34,211,238,.10); border: 1px solid rgba(34,211,238,.45); font: 400 19px/1.4 var(--sans); }
+  .kv { display: grid; grid-template-columns: 128px 1fr; gap: 12px 14px; font: 400 18px/1.3 var(--mono); }
+  .kv dt { color: var(--muted); } .kv dd { color: var(--white); }
+  .seal { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; font: 700 24px/1.2 var(--sans); color: var(--teal-text); }
+  .badge { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(148,163,184,.25); background: rgba(5,9,19,.5); font: 700 24px/1 var(--sans); margin-bottom: 14px; }
+  .badge small { font: 400 17px/1.3 var(--mono); color: var(--muted); display: block; margin-top: 6px; }
+  .tree { font: 400 17px/1.55 var(--mono); color: var(--text-2); white-space: pre; margin-top: 8px; }
+  .wire { position: absolute; top: 518px; height: 4px; border-radius: 2px; background: linear-gradient(90deg, rgba(34,211,238,.85), rgba(124,92,255,.85)); transform-origin: 0 50%; }
+  .pk { position: absolute; top: 512px; width: 16px; height: 16px; border-radius: 50%; background: #F8FAFC; box-shadow: 0 0 18px 6px rgba(34,211,238,.7); }
+  #head { position: absolute; left: 0; right: 0; top: 150px; text-align: center; }
+  #head .h2 { margin-top: 14px; font-size: 46px; }
+  #reject { position: absolute; padding: 8px 12px; border-radius: 10px; border: 1px dashed rgba(255,77,94,.6); color: var(--red-text); font: 400 17px/1.2 var(--mono); white-space: nowrap; }
+</style></head>
+<body><div id="stage">
+  <div class="bg"></div><div class="grid" id="grid"></div>
+  <div id="world"></div>
+  <div id="head"><div class="eyebrow">How it works</div><div class="h2">From a seed to a certificate</div></div>
+  <div class="vignette"></div>
+</div>
+<script>
+const { $, $$, css, e, p, ease, lerp, clamp, draw, S, H, D, reveal, typed } = NP;
+const PR = D.proof, SP = PR.spec, V = PR.proof.verdicts[0];
+const PITCH = 560, NX = (i) => 280 + i * PITCH;
+const CHECK = '<svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const GATES = [["G0", "Deterministic re-render"], ["G1", "Glyph coverage"], ["G2", "Legibility"], ["G3", "Evidence visible"], ["G4", "Image-only decoder agrees"],
+  ["G5", "Decision margin"], ["G6", "No answer leak"], ["G7", "No duplicates"], ["G8", "Red reserved for alarms"]];
+const short = (h) => `${h.slice(0, 8)}…${h.slice(-6)}`;
+const fmt = (x) => (Math.round(x * 10) / 10).toFixed(1);
+// camera stops: [time, world x of the screen centre, scale]
+const Z = 1.22;
+const STOPS = [[0, NX(0) + 300, 1.1], [0.7, NX(0), Z], [2.0, NX(1), Z], [3.65, NX(2), Z], [5.35, NX(3), Z], [8.9, NX(4), Z], [11.7, NX(5), Z], [15.7, NX(6), Z], [17.05, NX(7), Z], [18.25, 2240, 0.405]];
+const NODE_ON = [0.7, 2.0, 3.65, 5.35, 8.9, 11.7, 15.7, 17.05];
+let nodes = [], wires = [], pks = [], specLines = [], cover, scan, gateEls = [], proofSvg, proofEls = {};
+const specText = [
+  ['{ ', '"kind"', ': ', `"${SP.kind}"`, ','], ['  ', '"tag"', ': ', `"${SP.tag}"`, ','],
+  ['  ', '"scale"', ': ', `"${SP.vmin}–${SP.vmax} ${SP.unit}"`, ','], ['  ', '"value"', ': ', `${SP.value}`, ','],
+  ['  ', '"alarm_band"', ': ', `[${SP.bands[0][0]}, ${SP.bands[0][1]}]`, ' }']];
+const zoomOutK = (t) => e(t, 18.1, 19.6, ease.inOutCubic);
+window.SCENE = {
+  id: "how",
+  init() {
+    const W = $("#world");
+    const add = (i, step, title, body) => {
+      const n = H("div", { class: "node" }, `<div class="step">${String(i + 1).padStart(2, "0")} · ${step}</div><div class="ttl">${title}</div><div class="body">${body}</div>`);
+      css(n, { left: `${NX(i) - 220}px` });
+      W.appendChild(n); nodes.push(n); return n;
+    };
+    add(0, "Seed", "Every task starts<br>from a seed", `<div class="num">31337</div><div class="small" style="margin-top:22px">batch seed<br>task seed ${PR.gen_seed}<br>generator v${PR.version}</div>`);
+    add(1, "Spec", "Ground truth first", `<div class="code" id="spec"></div><div class="small" style="margin-top:16px">the answer is known before<br>a single pixel exists</div>`);
+    add(2, "Render", "Deterministic render", `<div class="imgw"><img src="../assets/proof_task.png"><div class="cover"></div><div class="scan"></div></div><div class="small" style="margin-top:16px">image sha256<br>${short(PR.image_sha256)}</div>`);
+    add(3, "Question", "Executable program", `<div class="code" style="min-height:0">q = <span class="k">thresh</span>(panel, <span class="s">"${SP.tag}"</span>)</div><div class="q">“Is ${SP.tag} currently in its alarm range?”</div><div class="key">answer key: ${PR.answer}</div>`);
+    add(4, "Gates", "Validation gates", `<div class="gates">${GATES.map(([id, l]) => `<div class="g"><span class="id">${id}</span>${l}<span class="ck">${CHECK}</span></div>`).join("")}</div>`);
+    add(5, "Decoder", "Image-only decoder", `<div class="imgw" id="dimg"><img src="../assets/proof_task.png"><svg id="psvg" viewBox="0 0 1024 768" style="position:absolute;inset:0;width:100%;height:100%"></svg></div>
+      <div class="verdict">${CHECK}<span>read <b>${fmt(V.decoded)} ${V.unit}</b> from pixels · key ${V.expected} ± ${V.tolerance} · <b style="color:var(--teal-text)">agrees</b></span></div>`);
+    add(6, "Certificate", "Certificate", `<div class="seal"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 2.8l2.3 1.7 2.8-.2.9 2.7 2.4 1.5-.6 2.8 1.2 2.6-2 2 .1 2.8-2.7.7-1.5 2.4-2.8-.6L12 22l-2.1-1.8-2.8.6-1.5-2.4-2.7-.7.1-2.8-2-2 1.2-2.6-.6-2.8 2.4-1.5.9-2.7 2.8.2z" fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.3 12.2l2.6 2.6 4.8-5" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>all gates passed</div>
+      <dl class="kv"><dt>seed</dt><dd>${PR.gen_seed}</dd><dt>generator</dt><dd>v${PR.version}</dd><dt>spec hash</dt><dd>${short(PR.spec_hash)}</dd><dt>image</dt><dd>${short(PR.image_sha256)}</dd><dt>decoder</dt><dd>${fmt(V.decoded)} ${V.unit} ✓</dd><dt>twin</dt><dd>${PR.twin}</dd></dl>`);
+    add(7, "Ship", "Harbor &amp; JSONL", `<div class="badge"><span>Harbor 0.25<small>one package per task</small></span></div><div class="tree">${PR.task}/
+  instruction.md  task.toml
+  environment/    panel.png
+  solution/       solve.sh
+  tests/          check.py</div><div class="badge" style="margin-top:16px"><span>JSONL<small>one row per task, with answers</small></span></div>`);
+    for (let i = 0; i < 7; i++) {
+      const w = H("div", { class: "wire" }); css(w, { left: `${NX(i) + 220}px`, width: `${PITCH - 440}px` }); W.appendChild(w); wires.push(w);
+      const pk = H("div", { class: "pk" }); W.appendChild(pk); pks.push(pk);
+    }
+    // spec code lines
+    $("#spec").innerHTML = specText.map(() => '<div></div>').join("");
+    specLines = $$("#spec div");
+    cover = $(".imgw .cover", nodes[2]); scan = $(".imgw .scan", nodes[2]);
+    gateEls = $$(".g", nodes[4]);
+    // decoder overlay from the real proof geometry
+    const svg = $("#psvg");
+    const shapes = PR.proof.shapes;
+    const face = shapes.find((s) => s.role === "face");
+    proofEls.face = svg.appendChild(S("circle", { cx: face.cx, cy: face.cy, r: face.r, fill: "none", stroke: "#A895FF", "stroke-width": 6, transform: `rotate(-90 ${face.cx} ${face.cy})` }));
+    proofEls.ticks = shapes.filter((s) => s.role === "tick").map((s) => svg.appendChild(S("circle", { cx: s.cx, cy: s.cy, r: 9, fill: "#22D3EE" })));
+    proofEls.ocr = shapes.filter((s) => s.role === "ocr").map((s) => svg.appendChild(S("rect", { x: s.x - 5, y: s.y - 5, width: s.w + 10, height: s.h + 10, rx: 4, fill: "rgba(124,92,255,.25)", stroke: "#A895FF", "stroke-width": 3 })));
+    const nd = shapes.find((s) => s.role === "needle");
+    proofEls.needle = svg.appendChild(S("line", { x1: nd.x1, y1: nd.y1, x2: nd.x2, y2: nd.y2, stroke: "#22D3EE", "stroke-width": 12, "stroke-linecap": "round" }));
+  },
+  render(t) {
+    // camera
+    let cx = STOPS[0][1], sc = STOPS[0][2];
+    for (let i = 1; i < STOPS.length; i++) {
+      const [ta, x, s] = STOPS[i];
+      const dur = i === STOPS.length - 1 ? 1.5 : 0.95;
+      const k = ease.inOutCubic(p(t, ta - 0.15, ta - 0.15 + dur));
+      cx = lerp(cx, x, k); sc = Math.exp(lerp(Math.log(sc), Math.log(s), k));
+    }
+    const cy = 520 + 30 * (1 - zoomOutK(t));
+    css($("#world"), { transform: `translate(${(960 - cx * sc).toFixed(2)}px, ${(500 - cy * sc).toFixed(2)}px) scale(${sc.toFixed(5)})` });
+    css($("#grid"), { transform: `translate(${(-cx * 0.08).toFixed(2)}px, 0)` });
+    const zoomOut = e(t, 18.1, 19.4);
+    reveal($("#head"), e(t, 18.6, 19.4), 12, 0);
+    nodes.forEach((n, i) => {
+      const on = NODE_ON[i];
+      const k = e(t, on - 0.5, on + 0.25, ease.outCubic);
+      const active = t >= on - 0.2 && (i === 7 || t < NODE_ON[i + 1] - 0.2);
+      const dim = active || zoomOut > 0 ? 1 : (t > on ? 0.5 : 0.35 + 0.65 * k);
+      css(n, { opacity: Math.max(dim * (0.3 + 0.7 * k), zoomOut), transform: `translateY(${(1 - k) * 30}px) scale(${lerp(0.96, 1, k)})` });
+      n.classList.toggle("on", active || (zoomOut > 0.5));
+    });
+    // wires + packets travel as the camera moves
+    wires.forEach((w, i) => { const k = e(t, NODE_ON[i + 1] - 0.45, NODE_ON[i + 1] + 0.2, ease.inOutCubic); css(w, { transform: `scaleX(${k})`, opacity: k > 0 ? 1 : 0 }); });
+    pks.forEach((pk, i) => {
+      const a = NODE_ON[i + 1] - 0.5, k = p(t, a, a + 0.75);
+      css(pk, { left: `${NX(i) + 220 + (PITCH - 440) * ease.inOutCubic(k) - 8}px`, opacity: k > 0 && k < 1 ? 1 : 0 });
+    });
+    // 01 seed: count up
+    const n0 = $(".num", nodes[0]);
+    const sk = e(t, 0.4, 1.4, ease.outCubic);
+    n0.textContent = String(Math.round(31337 * sk)).padStart(5, "0");
+    // 02 spec typed line by line
+    const tSpec = 2.0;
+    specLines.forEach((el, i) => {
+      const a = tSpec + i * 0.32, k = p(t, a, a + 0.3);
+      const parts = specText[i];
+      const full = parts.join("");
+      const n = Math.round(full.length * k);
+      let out = "", used = 0;
+      parts.forEach((s, j) => { const take = Math.max(0, Math.min(s.length, n - used)); used += s.length; const txt = s.slice(0, take);
+        out += j === 1 ? `<span class="k">${txt}</span>` : j === 3 ? `<span class="${/^"/.test(s) ? "s" : "n"}">${txt}</span>` : txt; });
+      el.innerHTML = out || "&nbsp;";
+    });
+    // 03 render: scanline reveal
+    const rk = e(t, 3.75, 5.0, ease.inOutCubic);
+    css(cover, { top: `${rk * 285}px` }); css(scan, { top: `${rk * 285 - 2}px`, opacity: rk > 0 && rk < 1 ? 1 : 0 });
+    // 04 question
+    const qn = nodes[3];
+    reveal($(".code", qn), e(t, 5.3, 5.8), 10, 0);
+    reveal($(".q", qn), e(t, 5.9, 6.5), 10, 0);
+    const kk = e(t, 6.6, 7.1, ease.outBack);
+    css($(".key", qn), { opacity: clamp(kk), transform: `scale(${lerp(0.85, 1, clamp(kk, 0, 1.1))})`, transformOrigin: "0 50%" });
+    // 05 gates light in sequence
+    gateEls.forEach((g, i) => {
+      const a = 9.25 + i * 0.22;
+      const lit = t >= a;
+      g.classList.toggle("lit", lit);
+      const ck = $(".ck", g); const k = e(t, a, a + 0.25, ease.outBack);
+      css(ck, { opacity: clamp(k), transform: `scale(${clamp(k, 0, 1.2)})` });
+    });
+    // 06 decoder proof draws
+    const d0 = 11.9;
+    const fk = e(t, d0, d0 + 0.8, ease.outCubic); draw(proofEls.face, fk);
+    proofEls.ticks.forEach((c, i) => { const k = e(t, d0 + 0.5 + i * 0.06, d0 + 0.8 + i * 0.06, ease.outBack); css(c, { opacity: clamp(k), transform: `scale(${clamp(k, 0, 1.3)})`, transformOrigin: `${c.getAttribute("cx")}px ${c.getAttribute("cy")}px` }); });
+    proofEls.ocr.forEach((r, i) => css(r, { opacity: e(t, d0 + 1.0 + i * 0.08, d0 + 1.3 + i * 0.08) }));
+    draw(proofEls.needle, e(t, d0 + 1.9, d0 + 2.6, ease.outCubic));
+    reveal($(".verdict", nodes[5]), e(t, d0 + 2.6, d0 + 3.1), 12, 0);
+    // 07 certificate rows
+    $$(".kv dt, .kv dd", nodes[6]).forEach((el, i) => reveal(el, e(t, 15.75 + Math.floor(i / 2) * 0.12, 16.2 + Math.floor(i / 2) * 0.12), 8, 0));
+    reveal($(".seal", nodes[6]), e(t, 15.7, 16.2), 10, 0);
+    // 08 exports
+    $$(".badge, .tree", nodes[7]).forEach((el, i) => reveal(el, e(t, 17.05 + i * 0.2, 17.55 + i * 0.2), 12, 0));
+  },
+};
+</script></body></html>

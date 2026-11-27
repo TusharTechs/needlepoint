@@ -1,0 +1,88 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../common.css">
+<script src="../data.js"></script><script src="../glyphs.js"></script><script src="../engine.js"></script>
+<style>
+  #head { position: absolute; left: 120px; top: 84px; }
+  #head .h2 { margin-top: 12px; font-size: 46px; }
+  #term { position: absolute; left: 120px; top: 222px; width: 1150px; height: 594px; border-radius: 18px; overflow: hidden; background: rgba(5, 9, 19, .96);
+    border: 1px solid rgba(148,163,184,.25); box-shadow: 0 50px 100px -30px rgba(0,0,0,.95), 0 0 100px -40px rgba(34,211,238,.3); }
+  #term .bar { height: 42px; display: flex; align-items: center; gap: 9px; padding: 0 18px; background: #0D1526; border-bottom: 1px solid rgba(148,163,184,.14); }
+  #term .bar i { width: 13px; height: 13px; border-radius: 50%; background: rgba(148,163,184,.3); }
+  #term .bar span { margin-left: 14px; font: 400 15px/1 var(--mono); color: var(--muted); }
+  #lines { padding: 26px 30px; font: 400 22px/1.7 var(--mono); color: var(--text-2); white-space: pre; }
+  #lines .p { color: var(--teal-text); } #lines .c { color: var(--white); } #lines .ok { color: var(--teal-text); } #lines .dim { color: var(--muted); }
+  #lines .hi { color: var(--white); font-weight: 400; }
+  .caret { display: inline-block; width: 12px; height: 24px; background: var(--teal); vertical-align: -4px; margin-left: 2px; }
+  #side { position: absolute; left: 1330px; top: 222px; width: 470px; }
+  #shot { width: 470px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(148,163,184,.25); box-shadow: 0 30px 60px -24px rgba(0,0,0,.9); position: relative; }
+  #shot img { width: 470px; height: 264px; display: block; }
+  #shot .u { position: absolute; left: 10px; bottom: 10px; padding: 6px 10px; border-radius: 8px; background: rgba(5,9,19,.88); font: 400 14px/1 var(--mono); color: var(--teal-text); }
+  .bd { display: flex; align-items: center; gap: 14px; margin-top: 12px; height: 54px; padding: 0 18px; border-radius: 13px; background: rgba(13, 21, 38, .94); border: 1px solid rgba(148,163,184,.24);
+    font: 700 22px/1 var(--sans); }
+  .bd small { margin-left: auto; font: 400 15px/1 var(--mono); color: var(--muted); }
+  .bd svg { flex: 0 0 auto; }
+</style></head>
+<body><div id="stage">
+  <div class="bg"></div><div class="grid" id="grid"></div>
+  <div id="head"><div class="eyebrow">Ship it</div><div class="h2">Runs anywhere. Rebuilds byte for byte.</div></div>
+  <div id="term"><div class="bar"><i></i><i></i><i></i><span>needlepoint — zsh</span></div><div id="lines"></div></div>
+  <div id="side">
+    <div id="shot"><img src="../assets/studio_still.jpg"><div class="u">localhost:8000 · Studio + /docs</div></div>
+    <div class="bd" id="b0">REST API<small>OpenAPI docs</small></div>
+    <div class="bd" id="b1">Harbor 0.25<small>matrix 24/24</small></div>
+    <div class="bd" id="b2">JSONL<small>dataset export</small></div>
+    <div class="bd" id="b3">Docker<small>one command</small></div>
+    <div class="bd" id="b4">Offline<small>$0 API to generate</small></div>
+  </div>
+  <div class="vignette"></div>
+</div>
+<script>
+const { $, $$, css, e, p, ease, lerp, clamp, reveal, D } = NP;
+const CHK = '<svg width="20" height="20" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+// [time, kind, text]  kind: cmd (typed), out (appears), ok (appears)
+const SCRIPT = [
+  [1.0, "cmd", "docker run --rm -p 8000:8000 needlepoint serve --host 0.0.0.0"],
+  [3.05, "out", "NEEDLEPOINT Studio -> http://0.0.0.0:8000   (API docs: /docs)"],
+  [3.7, "cmd", "harbor run -p harbor/w-e41728697e2f -a oracle"],
+  [5.15, "out", "reward 1.0"],
+  [5.35, "dim", "# nop -> 0.0 · oracle -> 1.0 · official matrix 24/24 passed"],
+  [6.0, "cmd", "needlepoint recipe recipes/final-2026-11.json"],
+  [7.55, "out", "instruments   300 tasks  207 structural signatures  true duplicates 0"],
+  [7.85, "out", "healthcare     60 tasks   46 structural signatures  true duplicates 0"],
+  [8.15, "out", "wiring         96 tasks   76 structural signatures  true duplicates 0"],
+  [9.0, "ok", "✓ verify_evidence.py: 456/456 tasks byte-identical to the frozen set"],
+];
+const CPS = 46;
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+window.SCENE = {
+  id: "ship",
+  render(t) {
+    css($("#grid"), { transform: `translate(${(-t * 4).toFixed(2)}px, 0)` });
+    reveal($("#head"), e(t, 0.1, 0.8), 14, 0);
+    const tk = e(t, 0.2, 0.9, ease.outQuart);
+    css($("#term"), { opacity: tk, transform: `translateY(${(1 - tk) * 40}px) scale(${lerp(0.97, 1, tk)})` });
+    let html = "", typing = false, lastEnd = 0;
+    for (const [a, kind, txt] of SCRIPT) {
+      if (t < a) break;
+      if (kind === "cmd") {
+        const s = txt.slice(0, Math.floor((t - a) * CPS));
+        typing = s.length < txt.length;
+        html += `<span class="p">$ </span><span class="c">${esc(s)}</span>${typing ? '<span class="caret"></span>' : ""}\n`;
+      } else if (kind === "ok") html += `<span class="ok">${esc(txt)}</span>\n`;
+      else if (kind === "dim") html += `<span class="dim">${esc(txt)}</span>\n`;
+      else html += `${esc(txt)}\n`;
+      lastEnd = a;
+    }
+    if (!typing && t > 0.6) html += `<span class="p">$ </span>${Math.floor(t * 2) % 2 === 0 ? '<span class="caret"></span>' : ""}`;
+    $("#lines").innerHTML = html;
+    // highlight the byte-identical line
+    const okEl = $("#lines .ok");
+    if (okEl) { const k = e(t, 9.0, 9.4); okEl.style.opacity = k; okEl.style.textShadow = `0 0 ${18 * k}px rgba(34,211,238,.55)`; }
+    const sk = e(t, 3.1, 3.8, ease.outQuart);
+    css($("#shot"), { opacity: sk, transform: `translateY(${(1 - sk) * 30}px) scale(${lerp(0.95, 1, sk)})` });
+    [2.6, 4.0, 4.7, 5.5, 6.3].forEach((a, i) => { const k = e(t, a, a + 0.5, ease.outBack); const el = $(`#b${i}`); css(el, { opacity: clamp(k), transform: `translateX(${(1 - clamp(k)) * 30}px) scale(${lerp(0.94, 1, clamp(k, 0, 1.05))})` }); });
+    const out = e(t, 14.6, 15.5, ease.inOutCubic);
+    css($("#stage"), { opacity: 1 - 0.0 * out });
+  },
+};
+</script></body></html>

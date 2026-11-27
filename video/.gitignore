@@ -1,0 +1,13 @@
+build/
+out/*
+__pycache__/
+*.pyc
+web/assets/
+web/data.js
+web/fonts.css
+web/glyphs.js
+thumb/f_*.png
+thumb/dial_proof.png
+thumb/wiring.png
+!out/needlepoint-demo-captions.srt
+!out/needlepoint-demo-poster.png

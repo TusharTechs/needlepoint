@@ -1,0 +1,183 @@
+1
+00:00:02,520 --> 00:00:03,821
+Every AI benchmark makes a promise:
+
+2
+00:00:03,821 --> 00:00:05,024
+that its answers are right.
+
+3
+00:00:05,924 --> 00:00:07,145
+NEEDLEPOINT keeps that promise,
+
+4
+00:00:07,145 --> 00:00:09,291
+for every single task.
+
+5
+00:00:11,991 --> 00:00:15,592
+Multimodal models are now trusted to read the physical world:
+
+6
+00:00:15,592 --> 00:00:19,608
+the gauges, displays and wiring an inspection robot sees.
+
+7
+00:00:20,508 --> 00:00:24,132
+But synthetic benchmarks are usually generated, not checked.
+
+8
+00:00:25,132 --> 00:00:28,215
+In our first probe, a frontier model seemed to fail
+
+9
+00:00:28,215 --> 00:00:30,737
+half of all wire traces.
+
+10
+00:00:32,237 --> 00:00:34,728
+Every one of those tasks was ambiguous.
+
+11
+00:00:35,428 --> 00:00:37,902
+The benchmark was wrong, not the model.
+
+12
+00:00:39,803 --> 00:00:42,556
+So NEEDLEPOINT generates ground truth first,
+
+13
+00:00:42,556 --> 00:00:44,307
+renders it deterministically,
+
+14
+00:00:44,307 --> 00:00:47,361
+and asks questions as executable programs.
+
+15
+00:00:48,561 --> 00:00:52,679
+A task ships only if an independent, image-only decoder
+
+16
+00:00:52,679 --> 00:00:54,980
+reads the same answer back from the pixels,
+
+17
+00:00:54,980 --> 00:00:56,621
+and every gate passes.
+
+18
+00:00:59,721 --> 00:01:01,118
+This is the Studio.
+
+19
+00:01:02,018 --> 00:01:07,333
+Pick a family, a difficulty and a seed, and generate.
+
+20
+00:01:10,233 --> 00:01:11,970
+Certified in under a second,
+
+21
+00:01:11,970 --> 00:01:15,769
+and every task reproducible, byte for byte, from its seed.
+
+22
+00:01:20,269 --> 00:01:22,350
+Open any task and press P.
+
+23
+00:01:24,250 --> 00:01:25,202
+This is the proof:
+
+24
+00:01:25,202 --> 00:01:29,569
+the needle, the ticks, and every scale label the decoder read on its own,
+
+25
+00:01:29,569 --> 00:01:32,254
+agreeing with the ground truth within tolerance.
+
+26
+00:01:34,954 --> 00:01:38,308
+Answer-flip twins move one needle across the red line,
+
+27
+00:01:38,308 --> 00:01:40,219
+so the answer must change.
+
+28
+00:01:44,119 --> 00:01:45,630
+But who checks the checker?
+
+29
+00:01:46,330 --> 00:01:49,419
+In the Verifier Lab, we plant defects on purpose.
+
+30
+00:01:50,319 --> 00:01:52,828
+A hidden needle is caught by the visibility gate.
+
+31
+00:01:55,328 --> 00:01:59,264
+Across six defect classes, the gates caught 100%.
+
+32
+00:02:00,764 --> 00:02:03,419
+And a blind human audit found one more flaw,
+
+33
+00:02:03,419 --> 00:02:05,504
+which we turned into a new gate.
+
+34
+00:02:08,004 --> 00:02:12,663
+We evaluated five models on 456 certified tasks.
+
+35
+00:02:13,763 --> 00:02:17,674
+Frontier models have nearly solved instrument reading.
+
+36
+00:02:18,974 --> 00:02:20,204
+Wiring is different:
+
+37
+00:02:20,204 --> 00:02:24,852
+Claude Opus falls from 100% to 38% as crossings grow.
+
+38
+00:02:26,352 --> 00:02:31,609
+Cheaper models invent readings for gauges whose needle is missing.
+
+39
+00:02:33,309 --> 00:02:34,636
+And for every job,
+
+40
+00:02:34,636 --> 00:02:37,633
+the map shows which model is worth paying for.
+
+41
+00:02:40,333 --> 00:02:41,464
+And it ships today:
+
+42
+00:02:41,464 --> 00:02:45,206
+a REST API, the Studio, Harbor and JSONL exports, Docker,
+
+43
+00:02:45,206 --> 00:02:50,262
+and versioned recipes that rebuild our entire dataset, byte for byte.
+
+44
+00:02:55,962 --> 00:02:56,979
+NEEDLEPOINT.
+
+45
+00:02:57,779 --> 00:02:59,656
+Certified visual tasks.
+
+46
+00:03:00,156 --> 00:03:02,766
+Every answer, proven from the pixels.

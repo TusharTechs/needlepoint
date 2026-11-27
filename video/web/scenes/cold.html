@@ -1,0 +1,121 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../common.css">
+<script src="../data.js"></script><script src="../glyphs.js"></script><script src="../engine.js"></script>
+<style>
+  #svg { position: absolute; inset: 0; }
+  .tagline { position: absolute; left: 0; right: 0; text-align: center; font: 700 54px/1.12 var(--sans); letter-spacing: -.015em; }
+  .tagline span { display: inline-block; white-space: pre; }
+  #t1 { top: 548px; color: var(--white); }
+  #t2 { top: 616px; }
+  #black { position: absolute; inset: 0; background: #000; }
+</style></head>
+<body><div id="stage">
+  <div class="bg"></div><div class="grid" id="grid"></div>
+  <svg id="svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+    <defs>
+      <linearGradient id="dialg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient>
+      <linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16233F"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <clipPath id="wclip"><rect id="wclipr" x="140" y="0" width="0" height="128"/></clipPath>
+    </defs>
+    <g id="halo"></g>
+    <g id="lock">
+      <g id="mark">
+        <rect id="mbg" width="128" height="128" rx="30" fill="url(#bgg)" opacity="0"/>
+        <g id="minor"></g>
+        <path id="arc" d="M35.72,98.28 A40,40 0 1 1 103.39,76.95" fill="none" stroke="url(#dialg)" stroke-width="9" stroke-linecap="round"/>
+        <path id="band" d="M102.04,82.36 A40,40 0 0 1 92.28,98.28" fill="none" stroke="#FF4D5E" stroke-width="9" stroke-linecap="round"/>
+        <g id="major" stroke="#F8FAFC" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+          <line x1="44.9" y1="89.1" x2="40.0" y2="94.0"/><line x1="39.1" y1="59.7" x2="32.6" y2="57.0"/><line x1="64.0" y1="43.0" x2="64.0" y2="36.0"/><line x1="88.9" y1="59.7" x2="95.4" y2="57.0"/>
+        </g>
+        <path id="short" d="M46,60 L60,74" fill="none" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
+        <g id="needleg"><path id="needle" d="M60,74 L83.4,44.1" fill="none" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
+          <circle id="ring" cx="83.4" cy="44.1" r="5.5" fill="none" stroke="#22D3EE" stroke-width="1.6"/>
+          <circle id="tip" cx="83.4" cy="44.1" r="5.5" fill="#22D3EE"/></g>
+        <circle id="pivot" cx="60" cy="74" r="4.5" fill="#F8FAFC"/>
+      </g>
+      <g id="word" clip-path="url(#wclip)"><path id="wt" fill="#F8FAFC"/><path id="ws" fill="#22D3EE"/></g>
+    </g>
+  </svg>
+  <div class="tagline" id="t1"></div>
+  <div class="tagline" id="t2"></div>
+  <div class="vignette"></div>
+  <div id="black"></div>
+</div>
+<script>
+const { $, $$, css, e, p, ease, lerp, clamp, draw, S, D } = NP;
+const BIG = 6.2, BIGC = [960, 452];
+const LK = 150 / 128, LOCKW = 537 * LK, LOCK = [960 - LOCKW / 2, 318];
+const words = (el, text, cls = "") => { el.innerHTML = text.split(" ").map((w) => `<span class="${cls}">${w} </span>`).join(""); return $$("span", el); };
+let w1, w2;
+window.SCENE = {
+  id: "cold",
+  init() {
+    $("#wt").setAttribute("d", D.wordmark.title);
+    $("#ws").setAttribute("d", D.wordmark.sub);
+    // minor ticks for the large dial (fade away before the lockup so the final mark is the exact logo)
+    const g = $("#minor");
+    const a0 = 129.5, a1 = 410.5;  // scale sweep in degrees (SVG angles, clockwise)
+    for (let i = 0; i <= 40; i++) {
+      const a = (a0 + (a1 - a0) * i / 40) * Math.PI / 180;
+      const r1 = i % 5 === 0 ? 27.5 : 29.5, r2 = 32;
+      g.appendChild(S("line", { x1: 64 + r1 * Math.cos(a), y1: 64 + r1 * Math.sin(a), x2: 64 + r2 * Math.cos(a), y2: 64 + r2 * Math.sin(a),
+        stroke: "#F8FAFC", "stroke-opacity": i % 5 === 0 ? ".34" : ".18", "stroke-width": i % 5 === 0 ? "1.1" : ".7", "stroke-linecap": "round" }));
+    }
+    w1 = words($("#t1"), "Certified visual tasks.");
+    w2 = words($("#t2"), "Every answer, proven from the pixels.", "grad");
+    // one continuous gradient across the whole line, even though each word animates on its own
+    const L = w2[0].offsetLeft, R = w2[w2.length - 1].offsetLeft + w2[w2.length - 1].offsetWidth;
+    w2.forEach((el) => css(el, { backgroundSize: `${R - L}px 100%`, backgroundPosition: `${L - el.offsetLeft}px 0` }));
+  },
+  render(t) {
+    css($("#black"), { opacity: 1 - e(t, 0, 0.9, ease.outCubic) });
+    css($("#grid"), { transform: `translate(${(-t * 5).toFixed(2)}px, ${(-t * 3).toFixed(2)}px)`, opacity: 0.35 + 0.65 * e(t, 0.2, 1.6) });
+    // dial construction
+    draw($("#arc"), e(t, 0.45, 1.9, ease.outExpo));
+    $$("#major line").forEach((l, i) => { const k = e(t, 0.95 + i * 0.13, 1.35 + i * 0.13, ease.outBack); css(l, { opacity: clamp(k), transform: `scale(${0.6 + 0.4 * k})`, transformOrigin: "64px 64px" }); });
+    const minorOut = 1 - e(t, 5.25, 5.9);
+    $$("#minor line").forEach((l, i) => css(l, { opacity: e(t, 0.8 + i * 0.022, 1.2 + i * 0.022) * minorOut }));
+    draw($("#band"), e(t, 1.65, 2.25, ease.outCubic));
+    // needle: draw in at the start of the scale, sweep with a small overshoot, settle on the check-mark angle
+    const nd = e(t, 1.75, 2.05, ease.outCubic);
+    draw($("#needle"), nd);
+    let th;
+    if (t < 2.05) th = -168;
+    else if (t < 2.85) th = lerp(-168, 11, ease.inOutCubic(p(t, 2.05, 2.85)));
+    else { const u = t - 2.85; th = 11 * Math.exp(-5.2 * u) * Math.cos(7.4 * u); }
+    $("#needleg").setAttribute("transform", `rotate(${th.toFixed(3)} 60 74)`);
+    css($("#tip"), { opacity: e(t, 1.95, 2.15) });
+    css($("#pivot"), { opacity: e(t, 1.75, 1.95) * (1 - e(t, 3.6, 3.9)) });
+    // short stroke completes the check mark
+    draw($("#short"), e(t, 3.7, 4.12, ease.outExpo));
+    const pu = p(t, 4.15, 5.0);
+    $("#ring").setAttribute("r", (5.5 + 18 * ease.outCubic(pu)).toFixed(2));
+    css($("#ring"), { opacity: pu > 0 && pu < 1 ? 0.95 * (1 - pu) : 0 });
+    const tipS = 1 + 0.4 * Math.sin(Math.PI * p(t, 4.15, 4.6));
+    $("#tip").setAttribute("r", (5.5 * tipS).toFixed(2));
+    // glow on the big mark
+    $("#mark").setAttribute("filter", t < 5.8 ? "url(#glow)" : "");
+    // transition into the lockup
+    const k = e(t, 5.2, 6.5, ease.inOutCubic);
+    const s = Math.exp(lerp(Math.log(BIG), Math.log(LK), k));
+    const x = lerp(BIGC[0] - 64 * BIG, LOCK[0], k), y = lerp(BIGC[1] - 64 * BIG, LOCK[1], k);
+    const push = 1 + 0.025 * e(t, 8.5, 11.57, ease.linear);
+    $("#lock").setAttribute("transform", `translate(${960 * (1 - push)} ${470 * (1 - push)}) scale(${push}) translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${s.toFixed(5)})`);
+    css($("#mbg"), { opacity: e(t, 5.7, 6.6) });
+    // wordmark wipe
+    const wk = e(t, 5.85, 6.9, ease.outQuart);
+    $("#wclipr").setAttribute("width", (400 * wk).toFixed(2));
+    $("#word").setAttribute("transform", `translate(${(-14 * (1 - wk)).toFixed(2)} 0)`);
+    css($("#ws"), { opacity: e(t, 6.5, 7.1) });
+    // tagline, word by word
+    [...w1, ...w2].forEach((el, i) => {
+      const a = (i < w1.length ? 7.25 : 7.75) + i * 0.1;
+      NP.reveal(el, e(t, a, a + 0.55, ease.outCubic), 18, 6);
+    });
+    const tg = 1 + 0.025 * e(t, 8.5, 11.57, ease.linear);
+    css($("#t1"), { transform: `scale(${tg})` }); css($("#t2"), { transform: `scale(${tg})` });
+    return { labelK: e(t, 1.2, 2.0) };
+  },
+};
+</script></body></html>

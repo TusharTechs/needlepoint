@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../common.css">
+<script src="../data.js"></script><script src="../glyphs.js"></script><script src="../engine.js"></script>
+<style>
+  #stats { position: absolute; left: 0; right: 0; top: 200px; text-align: center; }
+  #stats .row { display: flex; justify-content: center; gap: 30px; margin-top: 40px; }
+  .st { width: 520px; padding: 34px 26px 30px; border-radius: 24px; background: rgba(13, 21, 38, .92); border: 1px solid rgba(148,163,184,.22);
+    box-shadow: 0 40px 80px -30px rgba(0,0,0,.9); }
+  .st .n { font: 700 100px/1 var(--sans); letter-spacing: -.035em; }
+  .st .l { margin-top: 16px; font: 400 26px/1.3 var(--sans); color: var(--text-2); }
+  #kinds { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 34px auto 0; width: 1300px; }
+  #kinds .chip { font-size: 19px; padding: 9px 16px; }
+  #kinds .chip b { color: var(--teal-text); font-weight: 400; }
+  #audit { position: absolute; left: 330px; top: 210px; width: 1260px; height: 520px; padding: 46px 54px; border-radius: 28px; background: rgba(13, 21, 38, .95);
+    border: 1px solid rgba(148,163,184,.24); box-shadow: 0 50px 100px -30px rgba(0,0,0,.95); display: flex; gap: 56px; align-items: center; }
+  #audit .ill { flex: 0 0 380px; height: 420px; position: relative; }
+  #audit .txt { flex: 1; }
+  #audit .t1 { font: 700 50px/1.12 var(--sans); margin-top: 18px; letter-spacing: -.01em; }
+  #audit .t2 { font: 400 28px/1.4 var(--sans); color: var(--text-2); margin-top: 18px; }
+  #audit .g8 { margin-top: 30px; display: inline-flex; align-items: center; gap: 16px; padding: 14px 20px; border-radius: 14px; background: rgba(34,211,238,.1); border: 1px solid rgba(34,211,238,.5); font: 700 28px/1 var(--sans); }
+  #audit .g8 .id { font: 400 24px/1 var(--mono); background: var(--teal); color: #04212A; padding: 7px 10px; border-radius: 8px; }
+  .gauge { position: absolute; top: 20px; width: 150px; }
+  .gauge .lbl { text-align: center; margin-top: 14px; font: 400 18px/1.3 var(--mono); color: var(--muted); }
+  .xmark { position: absolute; }
+</style></head>
+<body><div id="stage">
+  <div class="bg"></div><div class="grid" id="grid"></div>
+  <div id="win"></div>
+  <div id="stats">
+    <div class="eyebrow">Verifying the verifiers</div>
+    <div class="row">
+      <div class="st"><div class="n">6</div><div class="l">defect classes planted<br>on purpose</div></div>
+      <div class="st"><div class="n grad">100%</div><div class="l">caught, each by<br>its intended gate</div></div>
+      <div class="st"><div class="n">282/282</div><div class="l">answer-checker<br>mutation tests pass</div></div>
+    </div>
+    <div id="kinds"><span class="chip"><b>G3</b> occluded needle</span><span class="chip"><b>G2</b> illegible labels</span><span class="chip"><b>G5</b> near-threshold reading</span>
+      <span class="chip"><b>G4</b> wrong answer key</span><span class="chip"><b>G6</b> answer leaked in question</span><span class="chip"><b>G1</b> missing glyph</span></div>
+  </div>
+  <div id="audit">
+    <div class="ill">
+      <div class="gauge" style="left:10px" id="gA"><svg width="150" height="330" viewBox="0 0 150 330">
+        <rect x="20" y="8" width="110" height="310" rx="10" fill="#F1EFE6"/>
+        <g stroke="#2A3550" stroke-width="2">${''}</g>
+        <rect x="58" y="28" width="34" height="270" rx="3" fill="#fff" stroke="#2A3550" stroke-width="2"/>
+        <rect id="fillA" x="60" y="150" width="30" height="146" fill="#FF4D5E"/>
+        <rect x="100" y="28" width="7" height="60" fill="#FF4D5E"/>
+      </svg><div class="lbl">before</div></div>
+      <div class="gauge" style="left:210px" id="gB"><svg width="150" height="330" viewBox="0 0 150 330">
+        <rect x="20" y="8" width="110" height="310" rx="10" fill="#F1EFE6"/>
+        <rect x="58" y="28" width="34" height="270" rx="3" fill="#fff" stroke="#2A3550" stroke-width="2"/>
+        <rect x="60" y="150" width="30" height="146" fill="#7C5CFF"/>
+        <rect x="100" y="28" width="7" height="60" fill="#FF4D5E"/>
+      </svg><div class="lbl">after G8</div></div>
+      <svg class="xmark" id="xA" width="90" height="90" viewBox="0 0 24 24" style="left:40px;top:160px"><circle cx="12" cy="12" r="11" fill="#0B1220" stroke="#FF4D5E" stroke-width="2"/><path d="M8 8l8 8M16 8l-8 8" stroke="#FF4D5E" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <svg class="xmark" id="cB" width="90" height="90" viewBox="0 0 24 24" style="left:240px;top:160px"><circle cx="12" cy="12" r="11" fill="#0B1220" stroke="#22D3EE" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="txt">
+      <div class="eyebrow">Blind human audit · 30 tasks</div>
+      <div class="t1">1 real generator defect</div>
+      <div class="t2">A red liquid fill looked like an alarm zone.<br>We turned it into a new gate on every task:</div>
+      <div class="g8"><span class="id">G8</span>Red is reserved for alarms</div>
+    </div>
+  </div>
+  <div class="vignette" style="opacity:.6"></div>
+</div>
+<script>
+const { $, $$, css, e, p, ease, lerp, clamp, H, box, evt, union, pad, reveal, env } = NP;
+const S = "lab", PRE = evt(S, "scene_lab").at;
+let L, hlS;
+window.SCENE = {
+  id: "lab",
+  init() {
+    L = NP.liveWindow($("#win"), { clip: S, path: "/#/lab" });
+    const grid = box(S, "box_faultgrid"), imgs = box(S, "box_images"), gates = box(S, "box_gates"), stamp = box(S, "box_stamp");
+    const card = { x: grid.x, y: grid.y, w: (grid.w - 32) / 3, h: 192 };
+    L.cam(2.3, 1.2, pad(card, 30, 24))
+     .cam(5.55, 0.9, "rest")
+     .cam(6.45, 1.0, pad(union(imgs, gates), 12))
+     .cam(8.5, 1.0, { x: 420, y: 96, w: 820, h: stamp.y + stamp.h + 16 - 96 })
+     .cam(10.6, 1.1, "rest");
+    hlS = H("div", { class: "hl" }); css(hlS, { left: `${stamp.x - 8}px`, top: `${stamp.y - 8}px`, width: `${stamp.w + 16}px`, height: `${stamp.h + 16}px`, borderColor: "#FF4D5E", boxShadow: "0 0 0 4px rgba(255,77,94,.15), 0 0 26px rgba(255,77,94,.4)" });
+    L.ov.append(hlS);
+    return L.ready;
+  },
+  async render(t) {
+    css($("#grid"), { transform: `translate(${(-t * 4).toFixed(2)}px, 0)` });
+    css(hlS, { opacity: env(t, 9.3, 10.9, 0.3, 0.4) });
+    // overlays: stats, then the human audit
+    const statsK = env(t, 11.7, 16.9, 0.6, 0.5);
+    const auditK = env(t, 17.1, 23.3, 0.6, 0.5);
+    const dim = Math.max(statsK, auditK);
+    css(L.dim, { opacity: 0.88 * dim });
+    css($("#stats"), { opacity: statsK > 0 ? 1 : 0 });
+    const so = 1 - e(t, 16.4, 16.9, ease.inOutCubic);
+    reveal($("#stats .eyebrow"), e(t, 11.8, 12.3) * so, 10, 0);
+    $$("#stats .st").forEach((el, i) => { const k = e(t, 12.1 + i * 0.45, 12.8 + i * 0.45, ease.outQuart); reveal(el, k * so, 40, 8, 0.94); });
+    // count-up for 282/282 and 100%
+    const c3 = e(t, 13.0, 14.1, ease.outCubic);
+    $$("#stats .st .n")[2].textContent = `${Math.round(282 * c3)}/282`;
+    const c2 = e(t, 12.55, 13.6, ease.outCubic);
+    $$("#stats .st .n")[1].textContent = `${Math.round(100 * c2)}%`;
+    $$("#kinds .chip").forEach((el, i) => reveal(el, e(t, 13.9 + i * 0.12, 14.4 + i * 0.12) * so, 10, 0));
+    css($("#audit"), { opacity: auditK, transform: `translateY(${(1 - e(t, 17.1, 17.8, ease.outQuart)) * 40}px) scale(${lerp(0.97, 1, e(t, 17.1, 17.8))})` });
+    reveal($("#audit .eyebrow"), e(t, 17.4, 17.9), 8, 0);
+    reveal($("#audit .t1"), e(t, 17.6, 18.2), 14, 6);
+    reveal($("#audit .t2"), e(t, 18.4, 19.0), 10, 0);
+    reveal($("#gA"), e(t, 17.6, 18.2), 16, 0);
+    const xk = e(t, 18.9, 19.3, ease.outBack); css($("#xA"), { opacity: clamp(xk), transform: `scale(${clamp(xk, 0, 1.2)})` });
+    reveal($("#gB"), e(t, 20.1, 20.7), 16, 0);
+    const ck = e(t, 20.6, 21.0, ease.outBack); css($("#cB"), { opacity: clamp(ck), transform: `scale(${clamp(ck, 0, 1.2)})` });
+    const gk = e(t, 20.3, 20.9, ease.outBack); css($("#audit .g8"), { opacity: clamp(gk), transform: `scale(${lerp(0.9, 1, clamp(gk, 0, 1.1))})`, transformOrigin: "0 50%" });
+    await L.render(t, PRE + t, { scaleMul: 1 - 0.03 * dim });
+  },
+};
+</script></body></html>

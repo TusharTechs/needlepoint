@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "NP Sans"; src: url("../../studio/static/fonts/np-sans-bold.woff2") format("woff2"); font-weight: 800; }
+@font-face { font-family: "NP Mono"; src: url("../../studio/static/fonts/np-mono.woff2") format("woff2"); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; background: #0B1220; }
+.t { position: relative; width: 1280px; height: 720px; overflow: hidden; font-family: "NP Sans", sans-serif; color: #F8FAFC;
+  background: radial-gradient(900px 600px at 78% 40%, #1d2f57 0%, #0B1220 62%); }
+.grid { position: absolute; inset: 0; opacity: .35;
+  background-image: linear-gradient(#22D3EE14 1px, transparent 1px), linear-gradient(90deg, #22D3EE14 1px, transparent 1px);
+  background-size: 48px 48px; }
+.brand { position: absolute; left: 44px; top: 38px; display: flex; align-items: center; gap: 14px; }
+.brand img { width: 62px; height: 62px; }
+.brand span { font-size: 30px; letter-spacing: 3px; }
+.chip { position: absolute; left: 44px; bottom: 40px; font: 600 22px "NP Mono", monospace; letter-spacing: 2px;
+  color: #22D3EE; background: #22D3EE14; border: 2px solid #22D3EE55; padding: 10px 18px; border-radius: 12px; }
+/* A */
+.a .img { position: absolute; right: 26px; top: 92px; width: 690px; height: 437px; border-radius: 24px; overflow: hidden;
+  box-shadow: 0 30px 80px #000a, 0 0 0 3px #22D3EE66; transform: rotate(2deg); background: #121c30; }
+.a .img img { width: 100%; height: 100%; object-fit: contain; }
+.a h1 { position: absolute; left: 44px; top: 150px; font-size: 118px; line-height: .98; letter-spacing: -2px; text-transform: uppercase; }
+.a h1 .g { background: linear-gradient(90deg, #22D3EE, #7C5CFF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.a .sub { position: absolute; left: 48px; top: 515px; font: 600 30px "NP Mono", monospace; color: #cbd5e1; }
+.a .sub b { color: #22D3EE; }
+.check { position: absolute; left: 520px; top: 430px; width: 120px; height: 120px; border-radius: 50%; background: #0B1220;
+  border: 5px solid #22D3EE; display: grid; place-items: center; box-shadow: 0 0 40px #22D3EE88; }
+/* B */
+.b .img { position: absolute; left: 40px; top: 150px; width: 460px; height: 344px; border-radius: 24px; overflow: hidden;
+  box-shadow: 0 30px 80px #000a, 0 0 0 3px #7C5CFF66; transform: rotate(-2deg); }
+.b .img img { width: 100%; height: 100%; object-fit: cover; }
+.b .stat { position: absolute; right: 48px; top: 150px; text-align: right; }
+.b .stat .who { font: 600 30px "NP Mono", monospace; color: #F8FAFC; letter-spacing: 2px; }
+.b .stat .big { font-size: 118px; line-height: 1; letter-spacing: -3px; margin-top: 10px; white-space: nowrap; }
+.b .stat .big .lo { color: #FF4D5E; }
+.b .stat .arrow { color: #94a3b8; font-size: 74px; }
+.b .stat .cap { font-size: 50px; margin-top: 14px; text-transform: uppercase; letter-spacing: -1px; }
+.b .stat .cap .g { background: linear-gradient(90deg, #22D3EE, #7C5CFF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.b .brand { top: 32px; }
+.b .chip { left: auto; right: 48px; }
+</style></head>
+<body>
+<div class="t" id="root"></div>
+<script>
+const v = new URLSearchParams(location.search).get("v") || "a";
+const root = document.getElementById("root");
+root.classList.add(v);
+const brand = `<div class="grid"></div><div class="brand"><img src="../../studio/static/brand/logo-mark.svg" alt=""><span>NEEDLEPOINT</span></div>`;
+if (v === "a") {
+  root.innerHTML = brand + `
+    <div class="img"><img src="dial_proof.png" alt=""></div>
+    <h1>Every<br>answer<br><span class="g">proven</span></h1>
+    <div class="sub">from the <b>pixels</b>, not trusted</div>
+    <div class="chip">INNODATA AI HACKATHON · TRACK 2</div>`;
+} else {
+  root.innerHTML = brand + `
+    <div class="img"><img src="wiring.png" alt=""></div>
+    <div class="stat">
+      <div class="who">CLAUDE OPUS 5.5 · WIRING</div>
+      <div class="big">100%<span class="arrow"> → </span><span class="lo">38%</span></div>
+      <div class="cap">as wires <span class="g">get harder</span></div>
+    </div>
+    <div class="chip">456 CERTIFIED TASKS · 5 MODELS</div>`;
+}
+</script>
+</body></html>

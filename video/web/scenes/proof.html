@@ -1,0 +1,88 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../common.css">
+<script src="../data.js"></script><script src="../glyphs.js"></script><script src="../engine.js"></script>
+<style>
+  .lead { position: absolute; height: 2px; background: var(--teal); transform-origin: 0 50%; box-shadow: 0 0 8px rgba(34,211,238,.6); }
+  .pin { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; border: 3px solid var(--teal); background: rgba(11,18,32,.6); }
+  .tag.r { background: var(--red); color: #fff; }
+  #key { position: absolute; }
+</style></head>
+<body><div id="stage">
+  <div class="bg"></div><div class="grid" id="grid"></div>
+  <div id="win"></div>
+  <div class="keycap" id="key">P</div>
+  <div class="vignette" style="opacity:.6"></div>
+</div>
+<script>
+const { $, $$, css, e, p, ease, lerp, clamp, H, box, evt, union, pad, reveal, env, D } = NP;
+const S = "factory_proof", PRE = evt(S, "scene_proof").at;
+const PR = D.proof.proof;
+let L, labels = [], hlV, hlG, tagL, tagR;
+// image px -> Studio px inside the proof stage (object-fit: contain, 4:3 image in a 4:3 stage)
+const st = box(S, "box_stage", 1);
+const K = st.w / PR.width;
+const I = (x, y) => [st.x + x * K, st.y + (st.h - PR.height * K) / 2 + y * K];
+function label(text, ax, ay, dx, dy, cls = "") {
+  const tag = H("div", { class: `tag ${cls}` }, text), lead = H("div", { class: "lead" }), pin = H("div", { class: "pin" });
+  const tx = ax + dx, ty = ay + dy;
+  const len = Math.hypot(dx, dy), ang = Math.atan2(dy, dx) * 180 / Math.PI;
+  css(lead, { left: `${ax}px`, top: `${ay}px`, width: `${len}px`, transform: `rotate(${ang}deg)` });
+  css(pin, { left: `${ax}px`, top: `${ay}px` });
+  css(tag, { left: `${tx + (dx < 0 ? -8 : 8)}px`, top: `${ty - 13}px`, transform: dx < 0 ? "translateX(-100%)" : "none" });
+  L.ov.append(lead, pin, tag);
+  return { tag, lead, pin, dx };
+}
+window.SCENE = {
+  id: "proof",
+  init() {
+    L = NP.liveWindow($("#win"), { clip: S, path: `/#/task/${D.proof.run}/${D.proof.task}` });
+    const ver = box(S, "box_verdicts"), gates = box(S, "box_gates"), cert = box(S, "box_cert"), tw = box(S, "box_twin"), tws = box(S, "box_twinstage");
+    L.cam(3.55, 1.2, pad(st, 10))
+     .cam(10.75, 1.1, { x: st.x, y: st.y + st.h * 0.45, w: st.w, h: ver.y + ver.h - st.y - st.h * 0.45 + 12 })
+     .cam(13.75, 1.1, { x: cert.x - 6, y: cert.y - 6, w: cert.w + 12, h: 720 - cert.y })
+     .cam(15.45, 0.9, "rest")
+     .cam(16.75, 1.1, pad(tw, 8))
+     .cam(23.4, 1.3, "rest");
+    const nd = PR.shapes.find((s) => s.role === "needle");
+    const tick = PR.shapes.filter((s) => s.role === "tick");
+    const ocr = PR.shapes.filter((s) => s.role === "ocr");
+    const tip = I(nd.x2, nd.y2);
+    labels.push(label("needle angle", tip[0] + 6, tip[1] + 4, -40, 70));
+    const tk = tick.reduce((a, b) => (b.cy < a.cy ? b : a));          // top-most tick
+    const tkp = I(tk.cx, tk.cy);
+    labels.push(label("ticks", tkp[0], tkp[1], 120, -18));
+    const ob = ocr.reduce((a, b) => (b.x > a.x ? b : a));            // right-most label
+    const op = I(ob.x + ob.w, ob.y + ob.h / 2);
+    labels.push(label(`scale labels, read by OCR`, op[0] + 4, op[1], 70, 40));
+    hlV = H("div", { class: "hl" }); css(hlV, { left: `${ver.x - 4}px`, top: `${ver.y - 4}px`, width: `${ver.w + 8}px`, height: `${ver.h + 8}px` });
+    hlG = H("div", { class: "hl" }); css(hlG, { left: `${gates.x - 6}px`, top: `${gates.y - 6}px`, width: `${gates.w + 12}px`, height: `${720 - gates.y}px` });
+    tagL = H("div", { class: "tag" }, `this task · answer: ${D.proof.answer}`); css(tagL, { left: `${tws.x + 12}px`, top: `${tws.y + tws.h - 40}px` });
+    tagR = H("div", { class: "tag r" }, `twin · in alarm · answer: ${D.proof.twin_answer}`); css(tagR, { left: `${tws.x + tws.w - 12}px`, top: `${tws.y + tws.h - 40}px`, transform: "translateX(-100%)" });
+    L.ov.append(hlV, hlG, tagL, tagR);
+    return L.ready;
+  },
+  async render(t) {
+    css($("#grid"), { transform: `translate(${(-t * 4).toFixed(2)}px, 0)` });
+    // keycap: pressed P
+    const kp = evt(S, "press_p").t - PRE;
+    const kk = env(t, kp - 0.45, kp + 1.1, 0.3, 0.35, ease.outBack);
+    const press = 1 - 0.1 * Math.sin(Math.PI * p(t, kp - 0.05, kp + 0.2));
+    const [fx, fy] = L.toFrame(t, 300, 117);
+    css($("#key"), { left: `${fx}px`, top: `${fy - 44}px`, opacity: clamp(kk), transform: `scale(${(0.7 + 0.3 * clamp(kk, 0, 1.1)) * press})` });
+    labels.forEach((l, i) => {
+      const a = 6.4 + i * 1.05, k = env(t, a, 10.9, 0.5, 0.4);
+      css(l.lead, { opacity: k, transform: `${l.lead.style.transform.replace(/ scaleX\([^)]*\)/, "")} scaleX(${e(t, a, a + 0.4)})` });
+      css(l.pin, { opacity: k });
+      css(l.tag, { opacity: k });
+    });
+    css(hlV, { opacity: env(t, 11.6, 13.8, 0.4, 0.3) });
+    css(hlG, { opacity: env(t, 14.6, 15.6, 0.4, 0.3) });
+    // twin tags follow the wipe direction (drag left reveals the twin, drag right reveals this task)
+    const ds = evt(S, "drag_start").t - PRE;
+    reveal(tagR, env(t, ds + 0.9, ds + 3.0, 0.35, 0.35), 8, 0);
+    reveal(tagL, env(t, ds + 3.2, ds + 5.4, 0.35, 0.35), 8, 0);
+    tagR.style.transform += " translateX(-100%)";
+    await L.render(t, PRE + t);
+  },
+};
+</script></body></html>

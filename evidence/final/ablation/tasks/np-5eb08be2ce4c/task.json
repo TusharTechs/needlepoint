@@ -1,0 +1,7 @@
+{
+  "task_id": "np-5eb08be2ce4c",
+  "image": "image.png",
+  "question": "What is the reading of PT-406, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

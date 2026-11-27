@@ -1,0 +1,16 @@
+{
+  "task_id": "np-af4e60ca5ba7",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- ST-918: needle at about 17 (rpm \u00d7100), red zone starts around 32+. Not in alarm.\n- ST-458: bar fill at about 14-15, red marker at top near 40 (alarm limit line). Fill below alarm. Not in alarm.\n- TT-948: fill at about 60, red marker at ~270-300 region. Not in alarm.\n- ET-512: needle at about 130-140 V, red zone starts around 270+. Not in alarm.\n\nNone are in alarm.\n\n{\"answer\": 0, \"confidence\": 0.9}",
+  "answer": 0,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 194,
+  "cost_usd": 0.000218,
+  "latency_s": 1.5,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,373 @@
+{
+  "task_id": "np-db40398bd879",
+  "op": "THRESH",
+  "trace": [
+    "READ O2 CYL G -> 210",
+    "in alarm band -> yes"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000001
+  },
+  "spec_hash": "sha256:79104d0476400bb7c6409de2172aba924bdd5ce50a588c22d6f76fa5960153d9",
+  "image_sha256": "055c660f5226be4f091a04cc841d0f148b1c2f3746b91df0729c9575259f462b",
+  "dhash": "cccecccc5c58b8cc",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "O2 CYL G": {
+      "ok": true,
+      "value": 209.68674402894496,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "healthcare",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:180.0:5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.11229349618084468
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 16
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.5831671039367836
+      },
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 16
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-ef0ad2815bb5",
+    "twin_of": null
+  },
+  "targets": [
+    "O2 CYL G"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000001",
+    "seed": 20261207000001,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "O2 CYL G",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 250.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 210.0,
+        "bands": [
+          {
+            "lo": 180.0,
+            "hi": 250.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.11229349618084468
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "TEMP-611",
+        "scale": {
+          "vmin": 30.0,
+          "vmax": 45.0,
+          "major_step": 1.0,
+          "minor_per": 5,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 38.2,
+        "bands": [
+          {
+            "lo": 30.0,
+            "hi": 32.4
+          },
+          {
+            "lo": 41.6,
+            "hi": 45.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.13277568834061781,
+          "len_frac": 0.7885995401899389
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 16
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "O2 FLOW H",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 15.0,
+          "major_step": 1.0,
+          "minor_per": 1,
+          "unit": "L/min",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 13.0,
+        "bands": [
+          {
+            "lo": 11.1,
+            "hi": 15.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.5831671039367836
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "BP-211",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 20.0,
+          "minor_per": 10,
+          "unit": "mmHg",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 276.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 38.0
+          },
+          {
+            "lo": 254.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.125625125250913,
+          "len_frac": 0.7915448949806575
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 16
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-afc8cbf4e019",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 300 and 400 marks, closer to 400. The 400 label is at about angle position; tick marks between 400 and 500 are minor ticks every 25 kPa likely. Needle points at roughly 415-420 kPa.\n\nEstimating: The needle tip at (683, 163), center (512, 368). Angle: dx=171, dy=205 \u2192 angle from vertical \u2248 atan(171/205)=39.8\u00b0. The 0 mark at angle -225\u00b0 (bottom-left) and 600 at bottom-right... Scale spans 270\u00b0 over 0\u2013600 kPa? Let's check: 300 at top (0\u00b0), so 100 kPa per 45\u00b0? 0 at -135\u00b0, 600 at +135\u00b0, so 600 kPa per 270\u00b0, 2.222 kPa per degree. Needle at +39.8\u00b0 \u2192 300 + 39.8\u00d72.222 \u2248 388 kPa.\n\nCheck 400 tick: 400 corresponds to 45.0\u00b0, the tick at (699,210) relative: dx=187, dy=158 \u2192 angle 49.8\u00b0, giving 300+49.8\u00d72.22=411 \u2014 close enough; the labeled tick positions are approximate. Using needle at 39.8\u00b0 gives ~388.\n\n{\"answer\": 388, \"confidence\": 0.6}",
+  "answer": 388,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 413,
+  "cost_usd": 0.000324,
+  "latency_s": 2.69,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

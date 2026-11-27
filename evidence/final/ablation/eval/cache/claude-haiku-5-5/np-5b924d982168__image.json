@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5b924d982168",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Gauge scale: 0 at bottom-left (~225\u00b0 from top... ), 120 at bottom-right area. Major ticks: 0 at angle near (377,545) relative to center (512,368). Vector (-135,177): angle from vertical... 0 position is at ~-127\u00b0 from top (counterclockwise). 40 at (355,237): vector (-157,-131), angle ~ -50\u00b0 from top. 80 at (668,237): vector (156,-131), angle ~50\u00b0. 120 at (634,545): vector (122,177), angle ~ 127\u00b0.\n\nSo scale spans -127\u00b0 to 127\u00b0 (254\u00b0 for 120 units?) Check: 0 to 40 spans 77\u00b0, 40 to 80 spans 100\u00b0... inconsistent; likely 0 at -127? Let's assume linear: 40 at -50, 80 at +50 gives 100\u00b0/40 units = 2.5\u00b0/unit. Then 0 at -100\u00b0, 120 at +200? Not matching 127. Use the outer tick positions: the 0 major tick at (377,600) vs the 120 tick at (647,600), roughly symmetric around 0 at bottom... the scale is about 240\u00b0 total: start -120\u00b0, end +120\u00b0, 2\u00b0/unit with 0 at -120\u00b0 and 120 at +120. Check 40: -120+80 = -40\u00b0, close to -50 observed. 80: +40\u00b0, observed +50. Roughly fine.\n\nNeedle: from center (512,368) to tip (350,155): vector (-162,-213), angle = atan2(-162,213)... angle from vertical: atan(162/213)=37.3\u00b0, to the left \u2192 -37\u00b0. Value = (-37+120)/2 = 41.5.\n\nUsing the 40 label position estimate, the needle is slightly past 40, around 42.\n\n{\"answer\": 42, \"confidence\": 0.6}",
+  "answer": 42,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 584,
+  "cost_usd": 0.000409,
+  "latency_s": 3.77,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

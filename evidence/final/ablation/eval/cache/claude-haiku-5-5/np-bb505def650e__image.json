@@ -1,0 +1,16 @@
+{
+  "task_id": "np-bb505def650e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge has 0 at lower-left (around 225\u00b0 from top going clockwise... ) and 160 at lower-right. Major ticks: 0, 40, 80, 120, 160 with minor ticks between. The scale spans from about 225\u00b0 (0) clockwise to about -45\u00b0 (160+...). Let's compute: 0 at angle 225\u00b0 (measured clockwise from top), 80 at 0\u00b0 (top), 160 at about 135\u00b0. So 80 psi spans 225\u00b0, i.e., 2.8125\u00b0/psi... Actually 0\u219280 spans 225\u00b0 across 80 psi \u2192 2.8125\u00b0 per psi. 160 would then be at 225+225=450=90\u00b0 (right side). But 160 label is at lower right, at about 135\u00b0. Check: 0 at 225\u00b0, 40 at 135\u00b0-ish? The 40 label is at upper-left (~ 300\u00b0 from top clockwise... ). Let's use the tick positions: major ticks at 225\u00b0 (0), 270\u00b0? The tick at left horizontal (~270\u00b0) is at 40+... Horizontal left tick corresponds to 40 position? The 40 label sits near angle ~ 300\u00b0, the major tick at (257,220)-(300,245) is ~ 300\u00b0. So 40 at 300\u00b0, 80 at 360\u00b0: 60\u00b0 per 40 psi \u2192 1.5\u00b0/psi. Then 0 at 240\u00b0, and 160 at 240+240=480=120\u00b0, consistent with lower-right tick at ~120\u00b0.\n\nNeedle points to upper-right, from center (512,368) to (765,222): dx=253, dy=-146 \u2192 angle from top clockwise = atan2(253, 146) \u2248 60\u00b0. Value = (60+360-240... ) compute: angle from 0 position: 60\u00b0 corresponds to 360+60=420; 420-240=180\u00b0, /1.5 = 120 psi.\n\n{\"answer\": 120, \"confidence\": 0.9}",
+  "answer": 120,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 601,
+  "cost_usd": 0.000418,
+  "latency_s": 5.54,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

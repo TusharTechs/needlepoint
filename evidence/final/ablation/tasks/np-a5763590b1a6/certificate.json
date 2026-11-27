@@ -1,0 +1,182 @@
+{
+  "task_id": "np-a5763590b1a6",
+  "op": "READ",
+  "trace": [
+    "READ PT-714 -> -0.85 bar"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261209000033
+  },
+  "spec_hash": "sha256:08a87cfa9d7373ec5101b150a6e115e097de53582c9dae47c570eaf2e79cd758",
+  "image_sha256": "6f7daa26d311c3ef8b046f8e7edc09719f12d63fc2e30cd6073036c9ab32d697",
+  "dhash": "3271e8c8e8e97132",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-714": {
+      "ok": true,
+      "value": -0.8510091980539632,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 1,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:240.0:5:2"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.11953562351043003
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-714"
+  ],
+  "spec": {
+    "panel_id": "np-20261209000033",
+    "seed": 20261209000033,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "PT-714",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": -0.85,
+        "bands": [
+          {
+            "lo": 2.3,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 2,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.11953562351043003
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "task_id": "np-27d8a049d6bc",
+  "op": "COMPARE",
+  "trace": [
+    "READ PT-799 -> 0.15",
+    "READ PT-880 -> 1.225",
+    "max -> PT-880"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000218
+  },
+  "spec_hash": "sha256:689a2314a30656709e1d79e4bcfd2d1a7ec5dd79d17c85f7e1f177420160a007",
+  "image_sha256": "aaeb04577322075be2f943d37397f536a6bb8ae4df262dac15f45a95644d9e2c",
+  "dhash": "33ccccaa8eccccd4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-799": {
+      "ok": true,
+      "value": 0.1512436326309668,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "PT-880": {
+      "ok": true,
+      "value": 1.22585641257287,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COMPARE",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 2,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:270.0:4:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.11806863251718906
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10199501391251387
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-799",
+    "PT-880"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000218",
+    "seed": 20261206000218,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "PT-880",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 1.6,
+          "major_step": 0.2,
+          "minor_per": 4,
+          "unit": "MPa",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 1.225,
+        "bands": [
+          {
+            "lo": 1.4,
+            "hi": 1.6
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.11806863251718906
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-799",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 1.6,
+          "major_step": 0.2,
+          "minor_per": 4,
+          "unit": "MPa",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 0.15,
+        "bands": [
+          {
+            "lo": 1.4,
+            "hi": 1.6
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10199501391251387
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

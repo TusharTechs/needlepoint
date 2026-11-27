@@ -1,0 +1,7 @@
+{
+  "task_id": "np-404f60e1bc7d",
+  "image": "image.png",
+  "question": "What is the reading of PT-248, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

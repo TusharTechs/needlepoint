@@ -1,0 +1,7 @@
+{
+  "task_id": "np-7ac301f29387",
+  "image": "image.png",
+  "question": "What is the reading of PT-382, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

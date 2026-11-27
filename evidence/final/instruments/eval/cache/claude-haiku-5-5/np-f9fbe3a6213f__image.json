@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f9fbe3a6213f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The LT-863 gauge needle points slightly below the 80 mark, toward about 78-79.\n\n{\"answer\": 78, \"confidence\": 0.7}",
+  "answer": 78,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 52,
+  "cost_usd": 0.000143,
+  "latency_s": 0.79,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

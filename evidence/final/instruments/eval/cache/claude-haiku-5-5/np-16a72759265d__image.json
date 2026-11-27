@@ -1,0 +1,16 @@
+{
+  "task_id": "np-16a72759265d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TT-924 gauge scale: 0 at y\u2248599, 120 at y\u2248105. Green fill top at y\u2248404. Value = (599-404)/(599-105)*120 = 195/494*120 \u2248 47.4.\n\n{\"answer\": 47.4, \"confidence\": 0.85}",
+  "answer": 47.4,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 98,
+  "cost_usd": 0.000166,
+  "latency_s": 1.06,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

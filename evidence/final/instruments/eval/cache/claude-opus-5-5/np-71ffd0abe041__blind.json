@@ -1,0 +1,16 @@
+{
+  "task_id": "np-71ffd0abe041",
+  "model": "claude-opus-5-5",
+  "mode": "blind",
+  "raw": "{\"answer\": \"TT-437\", \"confidence\": 0.5}",
+  "answer": "TT-437",
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 184,
+  "output_tokens": 43,
+  "cost_usd": 0.001596,
+  "latency_s": 0.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-cf3c2e2ee8b5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left (about 225\u00b0 from top clockwise... ) to 300 at lower-right, with 100 at upper-left and 200 at upper-right. The needle points toward the left-lower region, between 0 and 100 but closer to the middle-low area.\n\nGeometry: center at (512, 368). Needle tip at (266, 468). Vector: dx = -246, dy = 100 (downward). Angle below horizontal-left: atan(100/246) \u2248 22\u00b0.\n\nScale: 0 at (303,576): dx=-209, dy=208 \u2192 angle below horizontal \u2248 45\u00b0. 300 at (720,576): 45\u00b0 below horizontal on right. So the scale spans 270\u00b0 total from -225\u00b0 (0) to +45\u00b0 (300) going through the top. Each 100 V = 90\u00b0.\n\nNeedle at 22\u00b0 below horizontal on left, i.e., angle from the left horizontal = 22\u00b0 below. The 0 mark is at 45\u00b0 below left horizontal. So the reading = (45\u221222)/90\u00b7100 \u2248 25.6 V.\n\n{\"answer\": 26, \"confidence\": 0.6}",
+  "answer": 26,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 365,
+  "cost_usd": 0.0003,
+  "latency_s": 2.74,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

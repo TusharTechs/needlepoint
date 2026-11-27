@@ -1,0 +1,16 @@
+{
+  "task_id": "np-fe91b2c127d6",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower left (about 225\u00b0 from top) to 30+ at the lower right, with 15 at top. The needle points between 20 and 25, closer to 20. The needle angle: center (512,368), tip at (683,163). dx=171, dy=-205, angle from vertical \u2248 atan(171/205) \u2248 39.8\u00b0 clockwise from top.\n\nScale: 15 at 0\u00b0 (top), 0 at -135\u00b0ish... Let's check: 0 at tick (365,622): dx=-147, dy=254 \u2192 angle \u2248 -30\u00b0 from downward, i.e., -150\u00b0 from top. 30 at (634,578): dx=122, dy=210 \u2192 angle \u2248 150\u00b0 from top. So span 300\u00b0 for 0\u201330 kW, 10\u00b0 per kW... 0 at -150\u00b0, 30 at +150\u00b0, so 10 deg per kW. Needle at 39.8\u00b0 \u2192 (39.8+150)/10 \u2248 19.0 kW.\n\n{\"answer\": 19.0, \"confidence\": 0.6}",
+  "answer": 19.0,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 335,
+  "cost_usd": 0.000285,
+  "latency_s": 2.47,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

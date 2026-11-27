@@ -1,0 +1,16 @@
+{
+  "task_id": "np-cd729a0a3414",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at the left (about 180\u00b0) to 1.6 at the right (about 0\u00b0), with 0.8 at top center. The needle points toward upper-left, between 0.4 and 0.8. Its angle: the needle tip at about (387, 133) from center (512, 368). dx = -125, dy = -235 (up). Angle from horizontal-right: atan2(235, -125) \u2248 118\u00b0. The 0.0 position is at 180\u00b0, 1.6 at 0\u00b0, so each unit of 1.6 spans 180\u00b0, i.e., 112.5\u00b0 per MPa... more precisely 180\u00b0/1.6 = 112.5\u00b0 per MPa. Value = (180 - 118)/112.5 \u2248 0.55.\n\n{\"answer\": 0.55, \"confidence\": 0.7}",
+  "answer": 0.55,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 263,
+  "cost_usd": 0.000249,
+  "latency_s": 1.78,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

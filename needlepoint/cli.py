@@ -24,14 +24,16 @@ app = typer.Typer(add_completion=False, help="Proof-carrying instrument-reading 
 def generate(out: Path = typer.Option(..., help="Run directory"), n: int = 100, seed: int = 0,
              family: str = typer.Option("instruments", help="instruments | wiring"),
              profile: str = "industrial", no_twins: bool = False,
-             levels: str = typer.Option("1,2,3,4,5,6", help="wiring difficulty levels")):
+             levels: str = typer.Option("1,2,3,4,5,6", help="wiring difficulty levels"),
+             difficulties: str = typer.Option("1,2,3,4", help="instrument difficulty levels to sample (1-5)")):
     """Generate certified tasks (all gates must pass). For wiring, N is tasks per level."""
     if family == "wiring":
         from .wiring import generate as wgen
         wgen(out, per_level=n, levels=tuple(int(x) for x in levels.split(",")), seed=seed)
     else:
         from .factory import generate as gen
-        gen(out, n, seed=seed, profile=profile, twins=not no_twins)
+        gen(out, n, seed=seed, profile=profile, twins=not no_twins,
+            difficulties=tuple(int(x) for x in difficulties.split(",")))
 
 
 @app.command()

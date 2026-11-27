@@ -1,0 +1,89 @@
+{
+  "seed": 20261206,
+  "profile": "industrial",
+  "requested": 300,
+  "accepted": 300,
+  "candidates": 310,
+  "acceptance_rate": 0.8219,
+  "rejections": 65,
+  "rejections_by_gate": {
+    "G4_decoder": 58,
+    "G5_margin": 7,
+    "G7_duplicate": 1
+  },
+  "ops": {
+    "COMPARE": 35,
+    "READ": 43,
+    "THRESH": 114,
+    "DIFF": 30,
+    "BIND": 25,
+    "COUNT_ALARM": 22,
+    "ABSTAIN": 26,
+    "SCALE": 5
+  },
+  "twins": 55,
+  "seconds": 39.81,
+  "tasks_per_second": 7.54,
+  "balance_skips": 67,
+  "answer_balance": {
+    "COMPARE/k2": {
+      "0": 13,
+      "1": 15
+    },
+    "THRESH": {
+      "yes": 57,
+      "no": 57
+    },
+    "READ/scale_quartile": {
+      "0": 10,
+      "1": 12,
+      "2": 11,
+      "3": 10
+    },
+    "DIFF/sign": {
+      "True": 14,
+      "False": 16
+    },
+    "COUNT_ALARM/n4": {
+      "0": 4,
+      "1": 5,
+      "2": 5,
+      "3": 3,
+      "4": 5
+    },
+    "BIND/scale_quartile": {
+      "0": 7,
+      "1": 6,
+      "2": 7,
+      "3": 5
+    },
+    "COUNT_ALARM/n6": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "COMPARE/k3": {
+      "0": 2,
+      "1": 3,
+      "2": 2
+    },
+    "SCALE/scale_quartile": {
+      "0": 1,
+      "1": 0,
+      "2": 2,
+      "3": 2
+    },
+    "COUNT_ALARM/n5": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    }
+  }
+}

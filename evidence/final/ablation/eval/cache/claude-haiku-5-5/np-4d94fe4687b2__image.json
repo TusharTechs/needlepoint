@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4d94fe4687b2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left (about 225\u00b0 from top) to 400 at lower-right, with 200 at top. The needle points toward upper-right, between 300 and 350 but closer to 300. Estimating: the needle angle from center (512,368) to tip (737,225): dx=225, dy=-143, angle above horizontal \u2248 32.4\u00b0. The 300 label direction: 300 tick near (700,270)-ish; the scale spans 225\u00b0 for 0\u2013400 (about 0.5625\u00b0/unit... actually 400 units over 270\u00b0? Check: 0 at angle -135\u00b0 (lower-left), 200 at 90\u00b0 top, so 200 units = 225\u00b0, i.e., 1.125\u00b0 per unit). Needle at 32.4\u00b0 above horizontal = 90\u221232.4 = 57.6\u00b0 from top clockwise \u2192 value = 200 + 57.6/1.125 \u2248 200 + 51.2 \u2248 251... that conflicts with label placement; recheck: 200 at top (90\u00b0 angle), 300 would be at 90\u2212112.5=\u221222.5\u00b0 (below horizontal, right side). So the scale is 1.125\u00b0/unit clockwise from top: value = 200 + (90\u2212\u03b8)/1.125 where \u03b8 is the standard angle. \u03b8=32.4 \u2192 (57.6)/1.125 = 51.2 \u2192 251.\n\nChecking the 250 tick at (640,140): angle from center: dx=128, dy=228 \u2192 \u03b8\u224860.7\u00b0, value = 200+ (29.3/1.125)=226... inconsistent with label 250, so the scale is not uniform in that way. Using the labeled ticks instead: 250 tick near angle \u03b8\u2248 60\u00b0, 300 tick near (700,260): dx=188, dy=108 \u2192 \u03b8\u224830\u00b0. So 50 units \u2248 30\u00b0, and the needle at \u03b8\u224832\u00b0 lies just under 300, around 296.\n\n{\"answer\": 296, \"confidence\": 0.6}",
+  "answer": 296,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 625,
+  "cost_usd": 0.00043,
+  "latency_s": 3.9,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

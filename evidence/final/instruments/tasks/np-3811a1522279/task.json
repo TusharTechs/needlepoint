@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3811a1522279",
+  "image": "image.png",
+  "question": "What is the reading of FT-901 minus the reading of FT-307, in m\u00b3/h?",
+  "answer_type": "number",
+  "unit": "m\u00b3/h"
+}

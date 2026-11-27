@@ -1,0 +1,186 @@
+{
+  "task_id": "np-940843d9ffca",
+  "op": "READ",
+  "trace": [
+    "READ TT-499 -> 150 \u00b0F"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261209000085
+  },
+  "spec_hash": "sha256:d83bc8b479d4776537e68016eccd100391d689fed220100434af91067d432e07",
+  "image_sha256": "8768dfa760dea3d641c5ec77e8a369356119c109e038be815be353ff3a9dc9db",
+  "dhash": "327169e8e8697112",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "TT-499": {
+      "ok": true,
+      "value": 149.82650944160048,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 1,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:180.0:2:2"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.10538130912201567
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "TT-499"
+  ],
+  "spec": {
+    "panel_id": "np-20261209000085",
+    "seed": 20261209000085,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "TT-499",
+        "scale": {
+          "vmin": 30.0,
+          "vmax": 230.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "\u00b0F",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 150.0,
+        "bands": [
+          {
+            "lo": 30.0,
+            "hi": 70.0
+          },
+          {
+            "lo": 190.0,
+            "hi": 230.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 2,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.10538130912201567
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

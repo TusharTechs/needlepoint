@@ -1,0 +1,16 @@
+{
+  "task_id": "np-54092c738b0f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at the lower-left to 5.0 at the lower-right, with major ticks every 1.0 and minor ticks likely every 0.1 (subdivided). The needle points from center (512,368) toward (760,264). Angle: dx=248, dy=-104 \u2192 angle \u2248 22.7\u00b0 above horizontal.\n\nScale: 0.0 at about angle 225\u00b0 (lower-left, at (300,490) direction from center: dx=-212, dy=122 \u2192 angle \u2248 210\u00b0 in standard math coords... let's compute properly).\n\nUsing standard angles: 0.0 tick at (257,515) from center: dx=-255, dy=-147 (up positive) \u2192 angle \u2248 210\u00b0. 5.0 tick at (723,490): dx=211, dy=-122 \u2192 angle \u2248 -30\u00b0 (330\u00b0). Sweep from 210\u00b0 down to -30\u00b0 = 240\u00b0 for 5 units \u2192 48\u00b0 per unit.\n\nNeedle angle 22.7\u00b0: from 210\u00b0 going clockwise to 22.7\u00b0 is 187.3\u00b0 \u2192 187.3/48 \u2248 3.90.\n\nCheck with 4.0 label at roughly angle 0\u00b0... 4.0 would be at 210\u2212192 = 18\u00b0, needle at 22.7\u00b0 \u2192 slightly less than 4.0, about 3.9.\n\n{\"answer\": 3.9, \"confidence\": 0.8}",
+  "answer": 3.9,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 440,
+  "cost_usd": 0.000337,
+  "latency_s": 2.58,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

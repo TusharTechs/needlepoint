@@ -1,0 +1,455 @@
+{
+  "task_id": "np-da0f4bf21257",
+  "op": "THRESH",
+  "trace": [
+    "READ LT-559 -> 93",
+    "in alarm band -> yes"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000040
+  },
+  "spec_hash": "sha256:5430e366617bde44982b8b0c60a7e5b00d5c0272bc6ae8acb70f6afdcddeb43f",
+  "image_sha256": "8525dd9655be52fcccf6a3071a54047e4bc0347f5cdea55d1b6eda7c32711e94",
+  "dhash": "363676b6b2b3b3b3",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "LT-559": {
+      "ok": true,
+      "value": 92.95073179626363,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 5,
+    "n_instruments": 5,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:300.0:5:2"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.5752673820085851
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.11369145719379083
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.0953957111944138
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 14
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 17
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-5a48921a5442",
+    "twin_of": null
+  },
+  "targets": [
+    "LT-559"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000040",
+    "seed": 20261206000040,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "TT-459",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 400.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 339.7,
+        "bands": [
+          {
+            "lo": 318.3,
+            "hi": 400.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.5752673820085851
+        },
+        "box": [
+          14,
+          14,
+          336,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "LT-559",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 5,
+          "unit": "%",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 93.0,
+        "bands": [
+          {
+            "lo": 72.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "sweep": 300.0,
+          "start": 240.0,
+          "label_every": 2,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.11369145719379083
+        },
+        "box": [
+          350,
+          14,
+          673,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-625",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 1.6,
+          "major_step": 0.2,
+          "minor_per": 4,
+          "unit": "MPa",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 0.625,
+        "bands": [
+          {
+            "lo": 1.35,
+            "hi": 1.6
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 2,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.0953957111944138
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "FT-590",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 5,
+          "unit": "m\u00b3/h",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 87.0,
+        "bands": [
+          {
+            "lo": 66.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.11493650470506245,
+          "len_frac": 0.7460650504945313
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 14
+        },
+        "box": [
+          14,
+          391,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-540",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 75.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 30.0
+          },
+          {
+            "lo": 110.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.14799921034035388,
+          "len_frac": 0.7466674079637959
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 17
+        },
+        "box": [
+          350,
+          391,
+          673,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {
+      "blur": 0.46,
+      "noise": 5.9,
+      "jpeg": 63,
+      "light": 0.15,
+      "light_dir": 314.0,
+      "noise_seed": 458320121
+    },
+    "generator_version": "0.1.0"
+  }
+}

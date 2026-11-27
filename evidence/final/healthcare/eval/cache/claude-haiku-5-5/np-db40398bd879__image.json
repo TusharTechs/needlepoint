@@ -1,0 +1,16 @@
+{
+  "task_id": "np-db40398bd879",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The O2 CYL G gauge needle points at roughly 215-220 bar, which is within the red zone (red starts around 200 bar and extends to 250+).\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1226,
+  "output_tokens": 73,
+  "cost_usd": 0.000159,
+  "latency_s": 0.9,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

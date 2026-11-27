@@ -1,0 +1,16 @@
+{
+  "task_id": "np-bef1b5dbbc94",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"ST-874\",\"confidence\":1}",
+  "answer": "ST-874",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1032,
+  "output_tokens": 15,
+  "cost_usd": 0.008856,
+  "latency_s": 4.55,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

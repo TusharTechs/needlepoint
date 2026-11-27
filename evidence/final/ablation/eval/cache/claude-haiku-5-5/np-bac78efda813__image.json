@@ -1,0 +1,16 @@
+{
+  "task_id": "np-bac78efda813",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 225\u00b0 position) to 30 at the right. The needle points between 15 and 20, closer to 20. Major ticks at 0,5,10,15,20,25,30 with minor ticks every 1 kW (or 0.5). The needle angle: center at (512,368), tip at (580,112). Angle from vertical: dx=68, dy=256 \u2192 about 14.9\u00b0 right of vertical. Full scale 30 kW spans 270\u00b0, so 15\u00b0 per... 270\u00b0/30 = 9\u00b0 per kW. 14.9\u00b0/9 \u2248 1.66 kW above 15 \u2192 \u2248 16.7.\n\n{\"answer\": 16.7, \"confidence\": 0.7}",
+  "answer": 16.7,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 231,
+  "cost_usd": 0.000233,
+  "latency_s": 1.75,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c2fcb6c4d16b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left to 30+ at the lower-right, with major ticks at 0, 10, 20, 30 and minor ticks every 2 kW (between 20 and 30 there are 4 minor divisions, so each minor tick is 2 kW... let's check: between 20 and 30 there are ticks at 22, 24, 26, 28 roughly).\n\nThe needle points just past the 20 major tick, slightly toward 22. The needle tip is at about (653, 143), center at (512, 368). Angle: dx=141, dy=-225, angle from vertical \u2248 32\u00b0. The scale spans from about -135\u00b0 (at 0) to +135\u00b0 (at 40 or so). Using 0 at -135\u00b0, 10 at -90\u00b0... The major tick 10 is at about (355,180) \u2192 angle \u2248 -45\u00b0 from vertical; 20 at (322,142)? Actually 20 label at (643,211) \u2192 tick near (700,145)... The 20 tick is at roughly 22\u00b0 from vertical, and 30 at about 110\u00b0. So 10 kW \u2248 33\u00b0-ish per 10 kW... Using 20 at ~+22\u00b0 and 30 at ~+112\u00b0? That gives 9\u00b0 per kW? Inconsistent; the needle at +32\u00b0 corresponds to about 20 + (32-22)/9 \u2248 21.1.\n\nEstimate \u2248 21.\n\n{\"answer\": 21, \"confidence\": 0.6}",
+  "answer": 21,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 467,
+  "cost_usd": 0.000351,
+  "latency_s": 2.95,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

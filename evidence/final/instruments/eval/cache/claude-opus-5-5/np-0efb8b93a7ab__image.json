@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0efb8b93a7ab",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "Reading the PT-700 display: the digits show \"135.5\" (the first digit is unlit, then 1, 3, 5, a decimal point, and 5). The printed alarm limit is 108.9. Since 135.5 is above 108.9, PT-700 is in its alarm range.\n\n{\"answer\": \"yes\", \"confidence\": 0.9}",
+  "answer": "yes",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1226,
+  "output_tokens": 113,
+  "cost_usd": 0.007164,
+  "latency_s": 1.94,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

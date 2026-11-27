@@ -1,0 +1,16 @@
+{
+  "task_id": "np-fb9602269d33",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": \"cannot determine\", \"confidence\": 0.85}",
+  "answer": "cannot determine",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 66,
+  "cost_usd": 0.006024,
+  "latency_s": 1.39,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

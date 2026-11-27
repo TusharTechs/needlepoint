@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1bfc17d8c598",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left to 10 at lower-right, with major ticks every 1 unit. The needle points toward the \"10\" label region, slightly past it toward the red zone start. The needle tip is near the 10 label, slightly beyond it (the red arc begins just after 10).\n\nEstimating the needle position: the 10 label is at about (613, 545), and the needle tip is at about (659, 621). The center is at (512, 368). The needle angle is atan2(253, 147) \u2248 59.8\u00b0 below horizontal to the right. The 0 tick is at about angle 225\u00b0 (lower-left) and 10 at about -45\u00b0 (lower-right)... Scale: 0 at (-225\u00b0) equivalent, major ticks 36\u00b0 apart... Checking: 5 at top (90\u00b0), 0 at lower-left (~-130\u00b0 i.e. 230\u00b0), 10 at lower-right (~-50\u00b0). Span 280\u00b0 over 10 units \u2192 28\u00b0 per unit. Needle at -59.8\u00b0 corresponds to 10 \u2212 (59.8\u221250)/28 \u2248 10 \u2212 0.35 \u2248 9.65.\n\n{\"answer\": 9.7, \"confidence\": 0.8}",
+  "answer": 9.7,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 382,
+  "cost_usd": 0.000308,
+  "latency_s": 2.56,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

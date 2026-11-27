@@ -1,0 +1,16 @@
+{
+  "task_id": "np-040cb782a3e5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading each gauge:\n- PT-773: needle points toward ~1.75 bar (between 1.5 and 2.0).\n- PT-565: needle points toward ~1.4 bar.\n- PT-765: needle points toward ~1.1 bar.\n\nHighest is PT-773.\n\n{\"answer\": \"PT-773\", \"confidence\": 0.85}",
+  "answer": "PT-773",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1202,
+  "output_tokens": 117,
+  "cost_usd": 0.000179,
+  "latency_s": 0.97,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

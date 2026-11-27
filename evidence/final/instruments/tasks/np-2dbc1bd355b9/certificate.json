@@ -1,0 +1,195 @@
+{
+  "task_id": "np-2dbc1bd355b9",
+  "op": "ABSTAIN",
+  "trace": [
+    "IT-675 indicator absent -> cannot determine"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000267
+  },
+  "spec_hash": "sha256:c19655901ae8ded17dd06d2f7a4d1e4a09f92fcf65d21c9c3b56e869340a503b",
+  "image_sha256": "fbcb93eb9a02728aba600620288efef375274bd98ffd8ec3c13b4d79e15fde50",
+  "dhash": "28115535358123d4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "IT-675": {
+      "ok": true,
+      "value": null,
+      "alarm": null,
+      "reason": "no_reading"
+    }
+  },
+  "variation_signature": {
+    "op": "ABSTAIN",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 2,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.6125943818305318
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.7211845435701384
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "IT-675"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000267",
+    "seed": 20261206000267,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "TT-424",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 400.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 394.9,
+        "bands": [
+          {
+            "lo": 249.5,
+            "hi": 400.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.6125943818305318
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "IT-675",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "A",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 0.0,
+        "bands": [
+          {
+            "lo": 45.0,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "n_digits": 2
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.7211845435701384
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": true
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

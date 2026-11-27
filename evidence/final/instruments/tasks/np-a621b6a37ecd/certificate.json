@@ -1,0 +1,357 @@
+{
+  "task_id": "np-a621b6a37ecd",
+  "op": "ABSTAIN",
+  "trace": [
+    "PT-713 indicator absent -> cannot determine"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000036
+  },
+  "spec_hash": "sha256:05e82378ba736c32d0d876e01bcff2bb4c213d2bc3c8ab9dd657315b6a40fbe5",
+  "image_sha256": "86057ea3d81d027aa9473e14c15fc9874e41e8967480a8d91c1dbb1d30a6f58b",
+  "dhash": "cccccccc333333c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-713": {
+      "ok": false,
+      "value": null,
+      "alarm": null,
+      "reason": "needle_not_visible"
+    }
+  },
+  "variation_signature": {
+    "op": "ABSTAIN",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:240.0:2:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.11278830606844394
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.10760829489703612
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.6187479311900695
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.5630777171107275
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-713"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000036",
+    "seed": 20261206000036,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "PT-843",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 10.0,
+          "major_step": 1.0,
+          "minor_per": 2,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 4.75,
+        "bands": [
+          {
+            "lo": 7.5,
+            "hi": 10.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 2,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.11278830606844394
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-713",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 600.0,
+          "major_step": 100.0,
+          "minor_per": 2,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 25.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "lo": 500.0,
+            "hi": 600.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.10760829489703612
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": true
+      },
+      {
+        "kind": "digital",
+        "tag": "ET-448",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 272.4,
+        "bands": [
+          {
+            "lo": 262.7,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.6187479311900695
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "LT-497",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "%",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 27.0,
+        "bands": [
+          {
+            "lo": 75.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.5630777171107275
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

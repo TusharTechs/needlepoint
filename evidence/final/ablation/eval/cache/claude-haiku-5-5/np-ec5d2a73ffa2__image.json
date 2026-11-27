@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ec5d2a73ffa2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left (about 225\u00b0 position) to 50 at bottom-right, with 25 at top. The needle points toward between 35 and 40, closer to 40. The needle angle: center at (512,368), tip at (771,300). Angle from horizontal: dy=68, dx=259 \u2192 about 14.7\u00b0 above horizontal. Scale: 0 at -135\u00b0 (lower-left), 50 at -45\u00b0 (lower-right)... actually 25 at top (90\u00b0), so 0 at 225\u00b0 and 50 at -45\u00b0, spanning 270\u00b0 for 50 units, 5.4\u00b0 per unit. Needle at 14.7\u00b0: value = (225-14.7)/5.4 = 210.3/5.4 \u2248 38.9.\n\n{\"answer\": 39, \"confidence\": 0.8}",
+  "answer": 39,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 260,
+  "cost_usd": 0.000247,
+  "latency_s": 1.77,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

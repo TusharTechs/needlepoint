@@ -1,0 +1,16 @@
+{
+  "task_id": "np-79d2fc638a61",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Looking at BP-322 gauge: scale labels 0, 40, 80, 120, 160, 200, 240, 280, 300. Needle is not visible clearly; there is no needle on BP-322 dial visible in the image (only a center pivot). Cannot determine.\n\n{\"answer\": \"cannot determine\", \"confidence\": 0.3}",
+  "answer": "cannot determine",
+  "confidence": 0.3,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 113,
+  "cost_usd": 0.000174,
+  "latency_s": 1.2,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

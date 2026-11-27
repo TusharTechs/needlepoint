@@ -1,0 +1,16 @@
+{
+  "task_id": "np-01207ffc5dba",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-478 needle points at about 40\u00b0C... the needle is at roughly 38-40 on the scale, with red zone from about 52 to 60+ and also -20 to -5 on the left. The needle at ~40 is not in red.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 94,
+  "cost_usd": 0.000169,
+  "latency_s": 2.56,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

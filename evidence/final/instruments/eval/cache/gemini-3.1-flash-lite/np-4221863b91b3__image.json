@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4221863b91b3",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"PT-958\", \"confidence\": 1.0}",
+  "answer": "PT-958",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 154,
+  "cost_usd": 0.000179,
+  "latency_s": 2.46,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

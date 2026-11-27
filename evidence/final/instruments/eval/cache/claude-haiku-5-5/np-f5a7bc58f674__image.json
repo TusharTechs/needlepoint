@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f5a7bc58f674",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading PT-597 scale: 0 at y\u2248612, 160 at y\u2248105. Fill top at y\u2248406. Value = (612-406)/(612-105)*160 = 206/507*160 \u2248 65.0.\n\n{\"answer\": 65, \"confidence\": 0.85}",
+  "answer": 65,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 94,
+  "cost_usd": 0.000164,
+  "latency_s": 0.97,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

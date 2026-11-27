@@ -1,0 +1,182 @@
+{
+  "task_id": "np-3873f475580a",
+  "op": "READ",
+  "trace": [
+    "READ TT-990 -> 35 \u00b0F"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261209000035
+  },
+  "spec_hash": "sha256:465897ae590f1513f5b1552444f563f04f1b1ac712409b9bc8c9d63bc8f6949a",
+  "image_sha256": "00a732dd51dbe46fb778629a7efd06f1207c53c27f4b5f130060296dcd398454",
+  "dhash": "3271e8e8c8f17132",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "TT-990": {
+      "ok": true,
+      "value": 34.859400691572574,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 1,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:300.0:4:2"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.09856507008876747
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "TT-990"
+  ],
+  "spec": {
+    "panel_id": "np-20261209000035",
+    "seed": 20261209000035,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "TT-990",
+        "scale": {
+          "vmin": 30.0,
+          "vmax": 230.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "\u00b0F",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 35.0,
+        "bands": [
+          {
+            "lo": 190.0,
+            "hi": 230.0
+          }
+        ],
+        "geom": {
+          "sweep": 300.0,
+          "start": 240.0,
+          "label_every": 2,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.09856507008876747
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

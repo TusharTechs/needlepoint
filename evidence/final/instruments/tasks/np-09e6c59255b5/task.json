@@ -1,0 +1,7 @@
+{
+  "task_id": "np-09e6c59255b5",
+  "image": "image.png",
+  "question": "What is the reading of ET-420, in V?",
+  "answer_type": "number",
+  "unit": "V"
+}

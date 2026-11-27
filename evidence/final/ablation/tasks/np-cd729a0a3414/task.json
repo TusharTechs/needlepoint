@@ -1,0 +1,7 @@
+{
+  "task_id": "np-cd729a0a3414",
+  "image": "image.png",
+  "question": "What is the reading of PT-870, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

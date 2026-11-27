@@ -1,0 +1,16 @@
+{
+  "task_id": "np-83e8a3ff2c64",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-858 is a vertical bar gauge reading about 500 kPa (fill top near 500). The red marker on the right side is at around 500-575 range (red bar from ~y=57 to ~113, which corresponds to roughly 600 down to ~500). The fill top at ~y=97 corresponds to about 500 kPa, which is at the bottom edge of the red zone. The red zone spans approximately 500 to 600 kPa based on the marker position (y=57 to 113 \u2192 values ~600 to ~495). The fill top is at ~y=97, which is ~505 kPa, within the red zone's lower boundary.\n\nThis is borderline; the reading is roughly at the edge of the alarm range, slightly inside it.\n\n{\"answer\": \"no\", \"confidence\": 0.55}",
+  "answer": "no",
+  "confidence": 0.55,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 254,
+  "cost_usd": 0.000249,
+  "latency_s": 2.33,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

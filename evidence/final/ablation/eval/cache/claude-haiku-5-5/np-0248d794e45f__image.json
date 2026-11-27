@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0248d794e45f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points straight up, which corresponds to the midpoint between 40 and 60 labels, i.e., 50.\n\n{\"answer\": 50, \"confidence\": 0.9}",
+  "answer": 50,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 58,
+  "cost_usd": 0.000146,
+  "latency_s": 0.93,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

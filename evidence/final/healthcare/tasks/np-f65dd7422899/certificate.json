@@ -1,0 +1,186 @@
+{
+  "task_id": "np-f65dd7422899",
+  "op": "READ",
+  "trace": [
+    "READ O2 CYL A -> 110 kgf/cm\u00b2"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000049
+  },
+  "spec_hash": "sha256:c4f64f6ecbccee5c06b13f34087bf461a9c78832336eeedb99648e36e16db8e6",
+  "image_sha256": "eda2b68ddce8d1834a2c02c24947bd0e055d318f4d79697afa460490594aaf24",
+  "dhash": "3271e8e8e8697132",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "O2 CYL A": {
+      "ok": true,
+      "value": 109.85637942810713,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "healthcare",
+    "difficulty": 1,
+    "n_instruments": 1,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:240.0:5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.10057945568196773
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "O2 CYL A"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000049",
+    "seed": 20261207000049,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "O2 CYL A",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 200.0,
+          "major_step": 25.0,
+          "minor_per": 5,
+          "unit": "kgf/cm\u00b2",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 110.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 45.0
+          },
+          {
+            "lo": 135.0,
+            "hi": 200.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.10057945568196773
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

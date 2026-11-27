@@ -1,0 +1,16 @@
+{
+  "task_id": "np-71d571877500",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 100 and 120, closer to 100. The scale: 0 at lower-left, 20 at left, 40, 60, 80 at top, 100 at upper-right, 120, 140, 160. Major ticks every 20 with minor ticks every 10. The needle tip at (675,157) from center (512,368): dx=163, dy=-211, angle from vertical \u2248 atan(163/211)\u224837.7\u00b0 clockwise from up. Scale: 80 at top (0\u00b0), 100 tick at (634,157) direction: dx=122,dy=-211 \u2192 angle \u224830\u00b0. So 20 psi \u2248 30\u00b0, 1.5\u00b0/psi... check 120 tick at (723,245): dx=211, dy=-123 \u2192 angle \u224859.8\u00b0, which is 40 psi over 30\u00b0 difference \u2192 60\u00b0 for 40 psi, 1.5\u00b0/psi. Needle at 37.7\u00b0 \u2192 80 + 37.7/1.5 \u2248 80+25 = 105.\n\n{\"answer\": 105, \"confidence\": 0.8}",
+  "answer": 105,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 339,
+  "cost_usd": 0.000287,
+  "latency_s": 2.3,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

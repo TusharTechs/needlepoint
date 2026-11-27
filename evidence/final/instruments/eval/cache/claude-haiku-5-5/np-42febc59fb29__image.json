@@ -1,0 +1,16 @@
+{
+  "task_id": "np-42febc59fb29",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-744 digital display reads \"00\" (or similar) with alarm limit 1.0. The displayed value is about 0.0 MPa, which is below 1.0, so not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 81,
+  "cost_usd": 0.000163,
+  "latency_s": 1.73,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

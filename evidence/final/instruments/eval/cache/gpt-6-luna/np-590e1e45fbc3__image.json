@@ -1,0 +1,16 @@
+{
+  "task_id": "np-590e1e45fbc3",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"JT-293\",\"confidence\":0.99}",
+  "answer": "JT-293",
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1028,
+  "output_tokens": 51,
+  "cost_usd": 0.000128,
+  "latency_s": 2.56,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

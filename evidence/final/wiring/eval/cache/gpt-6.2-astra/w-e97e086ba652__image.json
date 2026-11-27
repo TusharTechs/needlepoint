@@ -1,0 +1,16 @@
+{
+  "task_id": "w-e97e086ba652",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"R3\",\"confidence\":0.99}",
+  "answer": "R3",
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1036,
+  "output_tokens": 84,
+  "cost_usd": 0.011648,
+  "latency_s": 6.14,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-ea206d37c4a5",
+  "image": "image.png",
+  "question": "What is the reading of PT-428, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d952783c7262",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-560 is a vertical bar gauge with scale 0-40 rpm\u00d7100. The fill (teal) reaches about 5. There is a red marker at the top right near 30-40 range, which is a red bar on the right side at around 35-30, but the red bar is a separate indicator (alarm limit marker) rather than the current value. The current value is the teal fill at ~5, which is not in the red zone. The red segment at top right spans from ~40 down to ~30, which is the alarm range. The reading (~5) is not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 192,
+  "cost_usd": 0.000218,
+  "latency_s": 1.55,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

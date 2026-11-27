@@ -1,0 +1,264 @@
+{
+  "task_id": "np-81fac5dddf11",
+  "op": "THRESH",
+  "trace": [
+    "READ O2 CYL H -> 183.1",
+    "in alarm band -> yes"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000022
+  },
+  "spec_hash": "sha256:458650e677ede2af3a683b5d0009838a7f52b42023174bd287879d806fcd495b",
+  "image_sha256": "fc6c4f70a480939dd2d4b1132ed6e09bbb9f25656a8429d19ea4206eec1256a9",
+  "dhash": "9893939b91909996",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "O2 CYL H": {
+      "ok": true,
+      "value": 183.1,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "healthcare",
+    "difficulty": 2,
+    "n_instruments": 3,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 17
+      },
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.5848640392782072
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6916470037695459
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-0413247e0835",
+    "twin_of": null
+  },
+  "targets": [
+    "O2 CYL H"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000022",
+    "seed": 20261207000022,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "O2 CYL B",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 250.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 115.0,
+        "bands": [
+          {
+            "lo": 190.0,
+            "hi": 250.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.13547594326884038,
+          "len_frac": 0.7452923665189846
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 17
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "O2 CYL H",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 200.0,
+          "major_step": 25.0,
+          "minor_per": 1,
+          "unit": "kgf/cm\u00b2",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 183.1,
+        "bands": [
+          {
+            "lo": 143.1,
+            "hi": 200.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.5848640392782072
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "SUCTION-919",
+        "scale": {
+          "vmin": -100.0,
+          "vmax": 0.0,
+          "major_step": 20.0,
+          "minor_per": 1,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": -93.5,
+        "bands": [
+          {
+            "lo": -33.5,
+            "hi": 0.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6916470037695459
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

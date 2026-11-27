@@ -1,0 +1,307 @@
+{
+  "task_id": "np-a220c87f6b8a",
+  "op": "ABSTAIN",
+  "trace": [
+    "FT-479 indicator absent -> cannot determine"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000373
+  },
+  "spec_hash": "sha256:480a12be3d31447dd7632ba46297ac8c38e1808bdad6529894301b0f4a501132",
+  "image_sha256": "e57e5eef4dfd471ab9381e8111e819110ccb7f8eb289153a13fa06cb9236586e",
+  "dhash": "0069767636364996",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "FT-479": {
+      "ok": false,
+      "value": null,
+      "alarm": null,
+      "reason": "needle_not_visible"
+    }
+  },
+  "variation_signature": {
+    "op": "ABSTAIN",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 3,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:270.0:2:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "styles": [
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.5729438356531883
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.11861976937086542
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10550437737073658
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "FT-479"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000373",
+    "seed": 20261206000373,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "TT-491",
+        "scale": {
+          "vmin": -20.0,
+          "vmax": 60.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 29.3,
+        "bands": [
+          {
+            "lo": 29.5,
+            "hi": 60.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.5729438356531883
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "FT-479",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 2,
+          "unit": "m\u00b3/h",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 97.5,
+        "bands": [
+          {
+            "lo": 75.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.11861976937086542
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": true
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-517",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 600.0,
+          "major_step": 100.0,
+          "minor_per": 5,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 410.0,
+        "bands": [
+          {
+            "lo": 440.0,
+            "hi": 600.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10550437737073658
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

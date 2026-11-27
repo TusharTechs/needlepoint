@@ -1,0 +1,16 @@
+{
+  "task_id": "np-626cd88b93c4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at lower-left (about 225\u00b0) to 1.6 at lower-right (about -45\u00b0... ), with major ticks every 0.2. The needle points toward upper-left, between 0.4 and 0.6, closer to 0.6 side.\n\nLet me estimate angles: center at (512,368). Needle tip at about (334,170): dx=-178, dy=198 (up). Angle from vertical-up: atan2(-178, 198) \u2248 -42\u00b0. Scale: 0.0 at about -135\u00b0 (from up), 1.6 at +135\u00b0... check 0.8 at top (0\u00b0). So 270\u00b0 spans 1.6 MPa, i.e., 168.75\u00b0 per MPa... precisely 270/1.6 = 168.75\u00b0/MPa. Needle at -42\u00b0 \u2192 (\u221242+135)/168.75 \u2248 0.551 ... wait: value = (angle+135)/168.75 = 93/168.75 \u2248 0.55.\n\n{\"answer\": 0.55, \"confidence\": 0.8}",
+  "answer": 0.55,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 335,
+  "cost_usd": 0.000285,
+  "latency_s": 3.26,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

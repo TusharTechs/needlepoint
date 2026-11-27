@@ -1,0 +1,625 @@
+{
+  "task_id": "np-d3fa4d49a333",
+  "op": "COMPARE",
+  "trace": [
+    "READ ST-392 -> 11",
+    "READ ST-661 -> 23.5",
+    "READ ST-813 -> 12",
+    "max -> ST-661"
+  ],
+  "steps": 4,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000355
+  },
+  "spec_hash": "sha256:08f1046d42ce24a60eaa7e479a12809021a1c63944c3ec2c161ad4b21c36e95d",
+  "image_sha256": "82e6e1621f4e3c0aaeb5c068a20eb83b6f32cbf1dacdb2ca2b6b3a5dc73a693d",
+  "dhash": "9696969696969696",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "ST-392": {
+      "ok": true,
+      "value": 11.034257381913944,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "ST-661": {
+      "ok": true,
+      "value": 23.46818950214084,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "ST-813": {
+      "ok": true,
+      "value": 12.05281719454423,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COMPARE",
+    "profile": "industrial",
+    "difficulty": 4,
+    "n_instruments": 6,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:270.0:5:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 4
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.11652773342612707
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.10630540936261504
+      },
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.09988212179253103
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.11308439733299928
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.1195157250118026
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.10398617189560856
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "ST-392",
+    "ST-661",
+    "ST-813"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000355",
+    "seed": 20261206000355,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "ST-392",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 11.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 7.0
+          },
+          {
+            "lo": 32.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.11652773342612707
+        },
+        "box": [
+          14,
+          14,
+          336,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "ST-247",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 11.5,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 7.0
+          },
+          {
+            "lo": 32.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.10630540936261504
+        },
+        "box": [
+          350,
+          14,
+          673,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "ST-661",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 23.5,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 7.0
+          },
+          {
+            "lo": 32.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.09988212179253103
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "ST-813",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 12.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 7.0
+          },
+          {
+            "lo": 32.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.11308439733299928
+        },
+        "box": [
+          14,
+          391,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "ST-548",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 19.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 7.0
+          },
+          {
+            "lo": 32.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.1195157250118026
+        },
+        "box": [
+          350,
+          391,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "ST-229",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 10.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 7.0
+          },
+          {
+            "lo": 32.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.10398617189560856
+        },
+        "box": [
+          687,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {
+      "blur": 0.6,
+      "noise": 6.1,
+      "jpeg": 63,
+      "light": 0.16,
+      "light_dir": 153.5,
+      "noise_seed": 275753732
+    },
+    "generator_version": "0.1.0"
+  }
+}

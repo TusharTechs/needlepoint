@@ -1,0 +1,16 @@
+{
+  "task_id": "np-9b059b9a5000",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans 0 to 300 V over a 270\u00b0 arc. The needle points from center (512,368) toward (770,299). Angle: dx=258, dy=69 upward, so angle above horizontal \u2248 atan(69/258) \u2248 15\u00b0. The zero is at 180\u00b0 (left), 300 at 0\u00b0 (right). Needle at 15\u00b0 above horizontal corresponds to 15/270 of the sweep from the right end... Let's compute: scale runs from 180\u00b0 (0 V) clockwise over top to 0\u00b0... Actually 0 V is at left horizontal (180\u00b0), 300 V at right horizontal (0\u00b0), sweeping through 90\u00b0 at top (150 V). Each V = 270/300 = 0.9\u00b0. Needle at 15\u00b0 corresponds to 300 \u2212 15/0.9 \u2248 300 \u2212 16.7 \u2248 283.\n\n{\"answer\": 283, \"confidence\": 0.8}",
+  "answer": 283,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 294,
+  "cost_usd": 0.000264,
+  "latency_s": 1.95,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-2c6d9fce33f0",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge ranges from 0 at the lower-left to 300 at the lower-right, spanning about 270 degrees. The needle points toward the lower-left, near the 0 mark but slightly above it. The needle angle: center at (512,368), tip at about (293,520). Angle from vertical-down... vector (-219, 152). Angle below horizontal-left: atan(152/219) \u2248 34.8\u00b0. The 0 mark is at about (378,600) relative to center: (-134, 232), angle below horizontal \u2248 60\u00b0. The 300 mark at (647,600): (135,232), angle \u2248 60\u00b0 on the right. So the scale spans from 60\u00b0 below horizontal on the left... total sweep 240\u00b0, from -60\u00b0 (below left) through top to 240\u00b0 equivalent. Each 300 V = 240\u00b0, so 1 V = 0.8\u00b0.\n\nNeedle at 34.8\u00b0 below horizontal-left corresponds to angle from the 0 mark: 60 \u2212 34.8 = 25.2\u00b0, so value \u2248 25.2 / 0.8 \u2248 31.5 V.\n\n{\"answer\": 32, \"confidence\": 0.6}",
+  "answer": 32,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 371,
+  "cost_usd": 0.000303,
+  "latency_s": 2.51,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c494b4b32ac5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-751 shows a vertical bar with a purple fill up to about 10 psi. The red markers are at the top (~150 psi) and bottom (~10 psi) on the scale edges, but the alarm zone is indicated by red markers as limits. The fill level is at ~10, near the bottom red marker at ~10. Fill is purple (not red zone). The red marker at bottom is at approximately y=655, and the purple fill top is at ~655, so the value is at the low alarm limit, not clearly in the alarm range.\n\nRed zone on analog instruments: the red ticks are markers at limits, not zones shaded. The current value ~10 is at the boundary. Typically the answer would be \"no\" since the value is not beyond the limit.\n\n{\"answer\": \"no\", \"confidence\": 0.6}",
+  "answer": "no",
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 258,
+  "cost_usd": 0.000251,
+  "latency_s": 1.97,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

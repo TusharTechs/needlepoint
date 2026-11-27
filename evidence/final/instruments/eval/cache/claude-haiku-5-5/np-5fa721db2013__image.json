@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5fa721db2013",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- PT-888: needle at ~5 bar, red zone starts around 14-16. Not in alarm.\n- PT-546: needle at about -0.7, red zone near 2.5-3.0. Not in alarm.\n- ST-847: needle at about 27 (\u00d7100 rpm), red zone starts around 35-40. Not in alarm.\n- TT-497: temperature bar at ~205\u00b0F; red marker at about 200-215 region on the side indicator. The red bar on the right side spans roughly from ~200 to ~215, and the liquid level reaches ~205, which is within the red alarm range indicator.\n\nGiven the TT-497 fill level sits at the alarm marker, it is likely in alarm.\n\n{\"answer\": 1, \"confidence\": 0.6}",
+  "answer": 1,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 257,
+  "cost_usd": 0.000249,
+  "latency_s": 1.89,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

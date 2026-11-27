@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a646d8c6db5b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-751 shows a purple fill reaching about 85 psi on a 0\u2013160 scale. Red alarm markers are at the top (~155-160 region) and bottom (~0-10 region), and the fill at ~85 is not in those zones.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 99,
+  "cost_usd": 0.000172,
+  "latency_s": 1.03,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

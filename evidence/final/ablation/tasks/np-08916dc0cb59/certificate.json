@@ -1,0 +1,182 @@
+{
+  "task_id": "np-08916dc0cb59",
+  "op": "READ",
+  "trace": [
+    "READ PT-373 -> 3 bar"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261209000072
+  },
+  "spec_hash": "sha256:b841fdf7874b01accf2c9b0dbd222e2975d5b8399de5ab046b7c24484a7e4fe6",
+  "image_sha256": "74e8ad0a3102b5563e142bd7505143a1ff8acc49758b23f6219832ffb7c69d03",
+  "dhash": "3171f0c8e8e87132",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-373": {
+      "ok": true,
+      "value": 3.001803770088948,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 1,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:240.0:5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10186609344672203
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-373"
+  ],
+  "spec": {
+    "panel_id": "np-20261209000072",
+    "seed": 20261209000072,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "PT-373",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 10.0,
+          "major_step": 1.0,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 3.0,
+        "bands": [
+          {
+            "lo": 9.0,
+            "hi": 10.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10186609344672203
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

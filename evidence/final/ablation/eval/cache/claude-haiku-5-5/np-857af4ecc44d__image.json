@@ -1,0 +1,16 @@
+{
+  "task_id": "np-857af4ecc44d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at the lower-left (about 225\u00b0 from top going clockwise... ) to 2.0 at lower-right. Labeled ticks: 0.0 at bottom-left, 0.4, 0.8 at top, 1.2, 1.6 at lower-right. Major ticks appear every 0.4 with minor ticks in between (each 0.1 likely, with 4 minor divisions).\n\nThe needle points toward a position between the 1.2 tick (at about upper-right, angle ~ 30\u00b0 above horizontal) and the 1.6 tick (about 45\u00b0 below horizontal). The needle is at roughly 10\u00b0 above horizontal on the right side... Let's compute: center (512,368). Needle tip at (778,342): angle = atan(26/266) \u2248 5.6\u00b0 above horizontal.\n\nTick 1.2 at (738,273) to (784,255): direction from center to (760,264): dx=248, dy=104 \u2192 angle \u2248 22.7\u00b0 above horizontal. Tick 1.6 at (686,541)-(720,576): around (703,558): dx=191, dy=-190 \u2192 angle \u2248 -45\u00b0 (below horizontal).\n\nSpan from 1.2 (22.7\u00b0) to 1.6 (-45\u00b0) = 67.7\u00b0 for 0.4 MPa \u2192 169\u00b0/MPa.\nNeedle at 5.6\u00b0: from 1.2, difference 17.1\u00b0 \u2192 0.101 MPa lower... 17.1/169 \u2248 0.10 \u2192 value \u2248 1.1.\n\n{\"answer\": 1.1, \"confidence\": 0.7}",
+  "answer": 1.1,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 515,
+  "cost_usd": 0.000375,
+  "latency_s": 3.45,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

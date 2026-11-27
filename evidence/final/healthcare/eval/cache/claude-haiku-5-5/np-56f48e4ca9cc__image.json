@@ -1,0 +1,16 @@
+{
+  "task_id": "np-56f48e4ca9cc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "O2 FLOW F shows a bar filled to about 14.7 L/min. The red marker on the right side starts at about 13 and extends upward to 15, indicating the alarm zone. The bar top (~14.7) is within the red zone range (13 to 15), so it is in alarm.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1227,
+  "output_tokens": 114,
+  "cost_usd": 0.00018,
+  "latency_s": 1.13,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

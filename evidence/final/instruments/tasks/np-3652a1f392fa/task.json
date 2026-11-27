@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3652a1f392fa",
+  "image": "image.png",
+  "question": "What is the reading of FT-949, in L/min?",
+  "answer_type": "number",
+  "unit": "L/min"
+}

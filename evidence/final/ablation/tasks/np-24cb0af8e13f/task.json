@@ -1,0 +1,7 @@
+{
+  "task_id": "np-24cb0af8e13f",
+  "image": "image.png",
+  "question": "What is the reading of LT-139, in m?",
+  "answer_type": "number",
+  "unit": "m"
+}

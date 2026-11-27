@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3b9595bc4b4c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0 at upper-left (~ angle), 20 at top, 40 at upper-right, 60 at lower-right. The needle points between 0 and 20, closer to 20-ish? Let's estimate: the needle tip at (435,115) from center (512,368). Angle: dx=-77, dy=-253 (up). Angle from vertical: atan(77/253)\u224817\u00b0, to the left. The 20 tick is at vertical (0\u00b0). The 0 tick at around (262,290) relative to center: dx=-250, dy=-78, angle from vertical \u2248 72.6\u00b0 left. So 20 at 0\u00b0, 0 at -72.6\u00b0, spacing 20 units per 72.6\u00b0, i.e., 3.63\u00b0/unit. Needle at -17\u00b0 \u2192 20 - 17/3.63 \u2248 20 - 4.7 \u2248 15.3.\n\n{\"answer\": 15.3, \"confidence\": 0.7}",
+  "answer": 15.3,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 306,
+  "cost_usd": 0.00027,
+  "latency_s": 1.91,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

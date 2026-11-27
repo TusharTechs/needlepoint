@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3b8a87cbe95a",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"O2 CYL F\",\"confidence\":1}",
+  "answer": "O2 CYL F",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1032,
+  "output_tokens": 17,
+  "cost_usd": 0.008936,
+  "latency_s": 2.95,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

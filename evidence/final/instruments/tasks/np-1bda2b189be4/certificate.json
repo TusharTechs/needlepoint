@@ -1,0 +1,183 @@
+{
+  "task_id": "np-1bda2b189be4",
+  "op": "THRESH",
+  "trace": [
+    "READ TT-813 -> 55",
+    "in alarm band -> yes"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000365
+  },
+  "spec_hash": "sha256:424ef8d63c60d5396a98740778b8bfd6e0d23182eb2c5df88719a24d06e8970a",
+  "image_sha256": "e5f32628bbe871e667a58a8eff53a63067a9ac228957e5bdfbda5d903d58f0fe",
+  "dhash": "3271e0e8e8e87132",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "TT-813": {
+      "ok": true,
+      "value": 54.9888150391865,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 1,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:240.0:2:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.09860366907719825
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": "np-62e5254071cc"
+  },
+  "targets": [
+    "TT-813"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000365",
+    "seed": 20261206000365,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "TT-813",
+        "scale": {
+          "vmin": -20.0,
+          "vmax": 60.0,
+          "major_step": 10.0,
+          "minor_per": 2,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 55.0,
+        "bands": [
+          {
+            "lo": 50.0,
+            "hi": 60.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.09860366907719825
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

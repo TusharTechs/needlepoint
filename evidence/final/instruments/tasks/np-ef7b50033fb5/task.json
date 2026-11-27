@@ -1,0 +1,7 @@
+{
+  "task_id": "np-ef7b50033fb5",
+  "image": "image.png",
+  "question": "What is the reading of LT-296 minus the reading of LT-963, in m?",
+  "answer_type": "number",
+  "unit": "m"
+}

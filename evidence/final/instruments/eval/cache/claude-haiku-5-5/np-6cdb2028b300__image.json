@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6cdb2028b300",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points to about -15\u00b0C, well away from the red zone (which starts around 53\u00b0C on the right side).\n\n{\"answer\": \"no\", \"confidence\": 0.97}",
+  "answer": "no",
+  "confidence": 0.97,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 53,
+  "cost_usd": 0.000149,
+  "latency_s": 1.16,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-9b8193812add",
+  "image": "image.png",
+  "question": "What is the reading of SUCTION-432 minus the reading of SUCTION-624, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

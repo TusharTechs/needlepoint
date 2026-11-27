@@ -1,0 +1,544 @@
+{
+  "task_id": "np-725ac828ca01",
+  "op": "READ",
+  "trace": [
+    "READ TT-541 -> 55 \u00b0C"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000112
+  },
+  "spec_hash": "sha256:39637dcc069807167f0540ecdd39f129f59e1fa54a9b230d6ab1cfb214e947de",
+  "image_sha256": "f5f45f97ba046d30e2985958fd567a321b2b3ecc6a55db85fc3d1356c418d416",
+  "dhash": "8e8e8e9696b6b696",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "TT-541": {
+      "ok": true,
+      "value": 55.02277666171755,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "industrial",
+    "difficulty": 4,
+    "n_instruments": 6,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:180.0:2:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.11860077767786074
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6574332104822092
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10677521557585777
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 14
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.09857531072421584
+      },
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.11399159989756423
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "TT-541"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000112",
+    "seed": 20261206000112,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "ET-910",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 185.0,
+        "bands": [
+          {
+            "lo": 210.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "sweep": 300.0,
+          "start": 240.0,
+          "label_every": 2,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.11860077767786074
+        },
+        "box": [
+          14,
+          14,
+          336,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "ET-610",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 54.0,
+        "bands": [
+          {
+            "lo": 263.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6574332104822092
+        },
+        "box": [
+          350,
+          14,
+          673,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "JT-168",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 16.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 7.0
+          },
+          {
+            "lo": 25.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 2,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10677521557585777
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-436",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 600.0,
+          "major_step": 100.0,
+          "minor_per": 2,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 550.0,
+        "bands": [
+          {
+            "lo": 500.0,
+            "hi": 600.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.1379490880079395,
+          "len_frac": 0.7292706782186186
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 14
+        },
+        "box": [
+          14,
+          391,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "ST-209",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 40.0,
+        "bands": [
+          {
+            "lo": 33.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 2,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.09857531072421584
+        },
+        "box": [
+          350,
+          391,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "TT-541",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 120.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 55.0,
+        "bands": [
+          {
+            "lo": 90.0,
+            "hi": 120.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 1,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.11399159989756423
+        },
+        "box": [
+          687,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {
+      "blur": 0.77,
+      "noise": 3.2,
+      "jpeg": 56,
+      "light": 0.04,
+      "light_dir": 355.3,
+      "noise_seed": 477786844
+    },
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a88380263a7d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-360 gauge: scale 0 to 40 (\u00d7100 rpm). Needle points between 20 and 30... Let's estimate: 0 at left (~225\u00b0 position), 40 at right bottom. The needle points up-right at roughly 30-ish. The major labels: 10 at about upper-left, 20 at top, 30 at upper-right, 40 at right. Needle tip is near the 30 label, slightly beyond it toward 40 \u2014 around 32.\n\nValue \u2248 32 \u00d7 100 = 3200 rpm.\n\n{\"answer\": 3200, \"confidence\": 0.6}",
+  "answer": 3200,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1194,
+  "output_tokens": 193,
+  "cost_usd": 0.000216,
+  "latency_s": 2.6,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

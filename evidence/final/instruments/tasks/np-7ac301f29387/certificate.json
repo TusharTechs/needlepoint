@@ -1,0 +1,269 @@
+{
+  "task_id": "np-7ac301f29387",
+  "op": "READ",
+  "trace": [
+    "READ PT-382 -> 6.75 bar"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000039
+  },
+  "spec_hash": "sha256:e4edd4e49affd7f1006986455b760f14b3b872e1ac8fd48adeaad6cf3e0e8e9b",
+  "image_sha256": "72da8da1e1d3b1cf24a7256f3e47c2e52c1c49d87461ad66eff78adbed349c54",
+  "dhash": "33cccc8a8eccc4d4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-382": {
+      "ok": true,
+      "value": 6.741018725922013,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 2,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:270.0:2:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.11439564534410919
+      },
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.10147191301841273
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-382"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000039",
+    "seed": 20261206000039,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "PT-382",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 10.0,
+          "major_step": 1.0,
+          "minor_per": 2,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 6.75,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 2.0
+          },
+          {
+            "lo": 7.5,
+            "hi": 10.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.11439564534410919
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-742",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 10.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 30.0
+          },
+          {
+            "lo": 130.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.10147191301841273
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

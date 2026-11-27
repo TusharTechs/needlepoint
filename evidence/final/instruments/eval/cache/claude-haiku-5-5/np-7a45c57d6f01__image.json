@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7a45c57d6f01",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-744 digital display reads \"18\" (or similar, with decimal) and alarm limit is 1.0. The display shows \"1.8\" roughly... the digits appear as \"1.8\" with decimal point at bottom. Reading: first digit 1, second 8 with decimal point. Value 1.8 \u2265 1.0 alarm limit, so in alarm.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 139,
+  "cost_usd": 0.000192,
+  "latency_s": 1.19,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

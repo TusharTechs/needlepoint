@@ -1,0 +1,7 @@
+{
+  "task_id": "np-c66618d5f865",
+  "image": "image.png",
+  "question": "What is the reading of PT-874, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

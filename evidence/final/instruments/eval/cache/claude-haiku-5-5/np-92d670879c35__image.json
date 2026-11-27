@@ -1,0 +1,16 @@
+{
+  "task_id": "np-92d670879c35",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ET-663 is a vertical bar gauge with scale 0-300 V. The bar reads about 235 V. The red marker zones are at the top (around 235-270? the red mark near top spans roughly 240-300) and bottom (roughly 40-70). The bar top at ~235 is just below the top red marker which starts around y=57px... Let's check: the top red bar spans from about y=57 to y=118 pixels, corresponding to values about 300 down to ~240. The bar fill top is at y\u2248107, corresponding to ~235 V. So the fill is below the red zone at ~240. Not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.7}",
+  "answer": "no",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 218,
+  "cost_usd": 0.000231,
+  "latency_s": 2.45,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

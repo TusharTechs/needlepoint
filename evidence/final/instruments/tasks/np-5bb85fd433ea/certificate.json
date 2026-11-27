@@ -1,0 +1,229 @@
+{
+  "task_id": "np-5bb85fd433ea",
+  "op": "THRESH",
+  "trace": [
+    "READ PT-669 -> 12.75",
+    "in alarm band -> yes"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000330
+  },
+  "spec_hash": "sha256:f87ea81e74dcb3b48d8dd011826b5d699020a466136ecbdc99f740adba6a8895",
+  "image_sha256": "315f4f5f5a5107c8e78c186ab5fbb885865963fc43e1aea0b57c3026e06a6599",
+  "dhash": "a35c5c5a1e8c24d4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-669": {
+      "ok": true,
+      "value": 12.762297078372598,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 2,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:270.0:4:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.5798810366266395
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.11773290040728769
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": "np-44e6bd7d9dde"
+  },
+  "targets": [
+    "PT-669"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000330",
+    "seed": 20261206000330,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "FT-176",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "m\u00b3/h",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 14.9,
+        "bands": [
+          {
+            "lo": 65.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.5798810366266395
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-669",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 16.0,
+          "major_step": 2.0,
+          "minor_per": 4,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 12.75,
+        "bands": [
+          {
+            "lo": 11.0,
+            "hi": 16.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.11773290040728769
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

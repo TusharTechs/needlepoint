@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e80798a8a9ab",
+  "model": "gpt-6.2-astra",
+  "mode": "blind",
+  "raw": "{\"answer\":\"cannot determine\",\"confidence\":1}",
+  "answer": "cannot determine",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 113,
+  "output_tokens": 14,
+  "cost_usd": 0.001464,
+  "latency_s": 3.08,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

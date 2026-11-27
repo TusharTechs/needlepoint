@@ -1,0 +1,16 @@
+{
+  "task_id": "np-af88c704e5c7",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge IT-949 has scale 0 to 50, with 0 at bottom-left (~225\u00b0) and 50 at bottom-right. The needle points toward between 30 and 40, closer to 30+. Tick at 30 is around (213,283) direction; needle tip at (215,253). Center at (175,368). Needle angle: dx=40, dy=-115, angle from vertical \u2248 19\u00b0 clockwise. Scale spans 270\u00b0 over 50 units, so 5.4\u00b0 per unit. 19/5.4 \u2248 3.5 units above 25? Vertical (12 o'clock) corresponds to 25. So value \u2248 25 + 3.5 \u2248 28.5.\n\n{\"answer\": 28.5, \"confidence\": 0.7}",
+  "answer": 28.5,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 248,
+  "cost_usd": 0.000241,
+  "latency_s": 1.8,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

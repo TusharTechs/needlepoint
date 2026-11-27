@@ -1,0 +1,7 @@
+{
+  "task_id": "np-cf4a65b539de",
+  "image": "image.png",
+  "question": "What is the reading of JT-918, in kW?",
+  "answer_type": "number",
+  "unit": "kW"
+}

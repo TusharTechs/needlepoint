@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a8ab13ac31d6",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans from 30 at the left (about 180\u00b0 sweep) to 230 at the right. The needle points between 170 and 210 labels region, roughly at 180 part way... Let's estimate: the needle angle from center (512,368) to tip (728,210): dx=216, dy=158, angle \u2248 36\u00b0 above horizontal. The scale: 30 at 180\u00b0 (left, horizontal), 230 at 0\u00b0 (right, horizontal). So fraction from left = (180-36)/180 = 0.8. Value = 30 + 0.8*200 = 190.\n\n{\"answer\": 190, \"confidence\": 0.8}",
+  "answer": 190,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 202,
+  "cost_usd": 0.000218,
+  "latency_s": 1.65,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-bdf3aea345da",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at left (about 180\u00b0 position) to 120 at right (about 0\u00b0). Major ticks at 0, 40, 80, 120 with minor ticks between. The span is 270\u00b0 across 0\u2013120? Let's check: 0 at angle 180\u00b0 (left horizontal), 120 at angle 0\u00b0 (right horizontal) \u2014 that's a 180\u00b0 sweep for 120 units, but the top tick at center is 60, which is at 90\u00b0, consistent with 180\u00b0 sweep (60 units = 90\u00b0). So 1 unit = 1.5\u00b0.\n\nNeedle: center at (512, 368), tip at about (766, 222). Vector dx=254, dy=146 (upward). Angle = atan(146/254) \u2248 29.9\u00b0. From 0 at 180\u00b0, value = (180\u221229.9)/1.5 \u2248 100.\n\n{\"answer\": 100, \"confidence\": 0.9}",
+  "answer": 100,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 286,
+  "cost_usd": 0.00026,
+  "latency_s": 1.99,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

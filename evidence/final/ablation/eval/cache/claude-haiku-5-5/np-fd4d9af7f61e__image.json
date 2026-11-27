@@ -1,0 +1,16 @@
+{
+  "task_id": "np-fd4d9af7f61e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the bottom-left to 30 at the bottom-right, spanning about 270 degrees. The needle points toward a position between 5 and 0... let's estimate: the needle points to the left, slightly above horizontal. The tick for 5 is at roughly upper-left; the needle is slightly below the 5 label direction, near 4.\n\nPivot at (512, 368). Needle tip at (247, 340). Angle: dx = -265, dy = -28 (up). Angle from positive x-axis \u2248 180 - 6 = 174\u00b0.\n\nThe 0 tick is at about (258, 513) relative to center: dx=-254, dy=-145 (down), angle \u2248 180+29.7 = 209.7\u00b0 (measured counterclockwise from +x with y up: angle = atan2(-145, -254) \u2248 -150.3\u00b0 i.e. 209.7\u00b0). The 30 tick at (767, 513): dx=255, dy=-145, angle \u2248 -29.6\u00b0 (330.4\u00b0). So the sweep goes from 209.7\u00b0 down through 90\u00b0 to -29.6\u00b0, total 240\u00b0, with 30 units \u2192 8\u00b0 per unit.\n\nNeedle at 174\u00b0: from 209.7\u00b0, difference 35.7\u00b0 \u2192 35.7/8 \u2248 4.5.\n\n{\"answer\": 4.5, \"confidence\": 0.7}",
+  "answer": 4.5,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 437,
+  "cost_usd": 0.000336,
+  "latency_s": 2.77,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

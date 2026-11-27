@@ -1,0 +1,419 @@
+{
+  "task_id": "np-86dee9eac92a",
+  "op": "BIND",
+  "trace": [
+    "READ JT-211 -> 15 kW"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000089
+  },
+  "spec_hash": "sha256:6cdf19516390464a19522b8f86e8d9435ad5b7cdf34c28759c5af91d07c3f3ad",
+  "image_sha256": "3934b54e98142d2260841192b719383e71f30da0198c743608b5927422716494",
+  "dhash": "ccccccccccccccc4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "JT-211": {
+      "ok": true,
+      "value": 14.957288654294306,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "BIND",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:270.0:5:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.10337809622320283
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.1061139361927139
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10633104383177991
+      },
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.10906524605058783
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "JT-211"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000089",
+    "seed": 20261206000089,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "JT-505",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 29.5,
+        "bands": [
+          {
+            "lo": 24.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.10337809622320283
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "JT-443",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 0.5,
+        "bands": [
+          {
+            "lo": 24.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.1061139361927139
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "JT-951",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 28.0,
+        "bands": [
+          {
+            "lo": 24.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10633104383177991
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "JT-211",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 15.0,
+        "bands": [
+          {
+            "lo": 24.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.10906524605058783
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

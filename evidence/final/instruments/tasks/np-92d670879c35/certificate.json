@@ -1,0 +1,568 @@
+{
+  "task_id": "np-92d670879c35",
+  "op": "THRESH",
+  "trace": [
+    "READ ET-663 -> 235",
+    "in alarm band -> yes"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000258
+  },
+  "spec_hash": "sha256:befd067def9d9191e5b3a1f87d6a5df898bcea4f8d22852218fb3c23e9a116ca",
+  "image_sha256": "dc44340541e8f61e293f3493e1204e5b350fedf22458ea9e6c134c636b337e6e",
+  "dhash": "9296b692b6b296b6",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "ET-663": {
+      "ok": true,
+      "value": 233.76233020027252,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 5,
+    "n_instruments": 6,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:2"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "plate": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 13
+      },
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.09905356772707609
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.11266653584280542
+      },
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.11134436940876849
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 14
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-c9d5d7bf0707",
+    "twin_of": null
+  },
+  "targets": [
+    "ET-663"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000258",
+    "seed": 20261206000258,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "IT-375",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 10.0,
+          "minor_per": 2,
+          "unit": "A",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 25.0,
+        "bands": [
+          {
+            "lo": 35.0,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1318678477025131,
+          "len_frac": 0.7957272227716834
+        },
+        "style": {
+          "plate": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 17
+        },
+        "box": [
+          14,
+          14,
+          336,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ET-663",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 235.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 60.0
+          },
+          {
+            "lo": 220.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.11544806717203408,
+          "len_frac": 0.7165058312919971
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 13
+        },
+        "box": [
+          350,
+          14,
+          673,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-508",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 1.6,
+          "major_step": 0.2,
+          "minor_per": 4,
+          "unit": "MPa",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 0.75,
+        "bands": [
+          {
+            "lo": 1.05,
+            "hi": 1.6
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 2,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.09905356772707609
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-607",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 600.0,
+          "major_step": 100.0,
+          "minor_per": 5,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 440.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 140.0
+          },
+          {
+            "lo": 400.0,
+            "hi": 600.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 2,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.11266653584280542
+        },
+        "box": [
+          14,
+          391,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "PT-695",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 157.5,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 35.0
+          },
+          {
+            "lo": 135.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 2,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.11134436940876849
+        },
+        "box": [
+          350,
+          391,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "LT-665",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 2,
+          "unit": "%",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 60.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 20.0
+          },
+          {
+            "lo": 85.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.12878963991068532,
+          "len_frac": 0.7854943055432206
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 14
+        },
+        "box": [
+          687,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {
+      "blur": 0.52,
+      "noise": 3.7,
+      "jpeg": 58,
+      "light": 0.02,
+      "light_dir": 4.8,
+      "noise_seed": 89341864
+    },
+    "generator_version": "0.1.0"
+  }
+}

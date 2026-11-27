@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0a350fa41329",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "O2 CYL C reading: fill top at about y=532. Scale: 0 at y=652, 250 at y=105. So 250 bar = 547 px, 1 bar \u2248 2.188 px. (652-532)/2.188 \u2248 54.8 \u2192 ~55 bar.\n\nO2 CYL F reading: fill top at about y=619. (652-619)/2.188 \u2248 15.1 \u2192 ~15 bar.\n\nDifference \u2248 55 - 15 = 40.\n\n{\"answer\": 40, \"confidence\": 0.6}",
+  "answer": 40,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1190,
+  "output_tokens": 181,
+  "cost_usd": 0.000209,
+  "latency_s": 1.26,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-1560de58c6f5",
+  "image": "image.png",
+  "question": "What is the reading of LT-875, in %?",
+  "answer_type": "number",
+  "unit": "%"
+}

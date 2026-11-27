@@ -1,0 +1,16 @@
+{
+  "task_id": "np-db27ca4765eb",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": 4, \"confidence\": 0.72}",
+  "answer": 4,
+  "confidence": 0.72,
+  "parsed": true,
+  "input_tokens": 1210,
+  "output_tokens": 612,
+  "cost_usd": 0.01708,
+  "latency_s": 8.31,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

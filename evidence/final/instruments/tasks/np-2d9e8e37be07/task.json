@@ -1,0 +1,7 @@
+{
+  "task_id": "np-2d9e8e37be07",
+  "image": "image.png",
+  "question": "What is the actual value shown by ST-294, in rpm? Apply any multiplier printed on the instrument.",
+  "answer_type": "number",
+  "unit": "rpm"
+}

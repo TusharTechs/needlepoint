@@ -1,0 +1,7 @@
+{
+  "task_id": "w-48ad931b68f1",
+  "image": "image.png",
+  "question": "Follow the wire that starts at terminal L3. At which right-side terminal does it end? Answer with that terminal's label.",
+  "answer_type": "tag",
+  "unit": ""
+}

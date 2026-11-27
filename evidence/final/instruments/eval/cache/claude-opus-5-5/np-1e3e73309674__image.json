@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1e3e73309674",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "Reading PT-398 from its pixel scale: 0 kPa sits at y=599 and 600 kPa at y=105, giving 494 px per 600 kPa (about 0.823 px per kPa). The fill top is at y\u2248510, which is 89 px above zero. That works out to 89 / 0.823 \u2248 108 kPa.\n\n{\"answer\": 108, \"confidence\": 0.82}",
+  "answer": 108,
+  "confidence": 0.82,
+  "parsed": true,
+  "input_tokens": 1177,
+  "output_tokens": 133,
+  "cost_usd": 0.007368,
+  "latency_s": 2.04,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

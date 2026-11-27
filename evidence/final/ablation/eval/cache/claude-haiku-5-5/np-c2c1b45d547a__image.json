@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c2c1b45d547a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left to 100 at the lower-right, with 50 at top. The needle points from center (512,368) toward (774,419). Angle: dx=262, dy=51 (downward). Angle below horizontal \u2248 atan(51/262) \u2248 11\u00b0.\n\nThe 0 mark is at about (303,576) from center: dx=-209, dy=208 \u2192 225\u00b0 (lower-left). The 100 mark at (720,576): dx=208, dy=208 \u2192 -45\u00b0 (lower-right). So the scale spans 270\u00b0 from 0 at 225\u00b0 going clockwise through top to 100 at -45\u00b0. Each unit = 2.7\u00b0.\n\nNeedle angle in standard position: -11\u00b0 (i.e., 11\u00b0 below right horizontal). Value = (225 - (-11)) / 2.7 ... measured clockwise from 225\u00b0: needle at 360+(-11)=349 in the direction going from 225 decreasing toward -45. Difference from 225 to 349 going downward through 180? Let's compute: scale decreases angle from 225 \u2192 90 (top) \u2192 -45. Needle at -11 equals 349 in standard... Going from 225 clockwise (decreasing) to -11: 225 - (-11) = 236\u00b0. 236/2.7 \u2248 87.4.\n\nReading \u2248 87.\n\n{\"answer\": 87, \"confidence\": 0.8}",
+  "answer": 87,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 448,
+  "cost_usd": 0.000342,
+  "latency_s": 2.8,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

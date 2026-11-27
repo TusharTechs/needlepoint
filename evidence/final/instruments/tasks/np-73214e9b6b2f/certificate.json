@@ -1,0 +1,459 @@
+{
+  "task_id": "np-73214e9b6b2f",
+  "op": "DIFF",
+  "trace": [
+    "READ ST-844 -> 5",
+    "READ ST-925 -> 10.5",
+    "subtract -> -5.5"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000343
+  },
+  "spec_hash": "sha256:7b925c5d5a3791430c2e972287c6093ce6e33572366972136a38c45f7d74f687",
+  "image_sha256": "30d8fc2ba0906fecd2f7e7ce522f79973878bedc5459ebacd8d84d7774ba827f",
+  "dhash": "9696b6b6b2b2b2b2",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "ST-844": {
+      "ok": true,
+      "value": 4.868732860023108,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "ST-925": {
+      "ok": true,
+      "value": 10.587393576868301,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "DIFF",
+    "profile": "industrial",
+    "difficulty": 5,
+    "n_instruments": 5,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:2"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 16
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 16
+      },
+      {
+        "plate": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 14
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "ST-844",
+    "ST-925"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000343",
+    "seed": 20261206000343,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "ST-925",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 10.5,
+        "bands": [
+          {
+            "lo": 31.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.13876202419370207,
+          "len_frac": 0.7964825506219347
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 16
+        },
+        "box": [
+          14,
+          14,
+          336,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ST-888",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 30.5,
+        "bands": [
+          {
+            "lo": 31.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.13876202419370207,
+          "len_frac": 0.7964825506219347
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 17
+        },
+        "box": [
+          350,
+          14,
+          673,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ST-844",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 5.0,
+        "bands": [
+          {
+            "lo": 31.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.13876202419370207,
+          "len_frac": 0.7964825506219347
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 17
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ST-335",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 2.5,
+        "bands": [
+          {
+            "lo": 31.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.13876202419370207,
+          "len_frac": 0.7964825506219347
+        },
+        "style": {
+          "plate": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 16
+        },
+        "box": [
+          14,
+          391,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ST-702",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 25.0,
+        "bands": [
+          {
+            "lo": 31.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.13876202419370207,
+          "len_frac": 0.7964825506219347
+        },
+        "style": {
+          "plate": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 14
+        },
+        "box": [
+          350,
+          391,
+          673,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {
+      "blur": 0.87,
+      "noise": 3.4,
+      "jpeg": 77,
+      "light": 0.24,
+      "light_dir": 102.3,
+      "noise_seed": 112835648
+    },
+    "generator_version": "0.1.0"
+  }
+}

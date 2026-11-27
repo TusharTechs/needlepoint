@@ -1,0 +1,7 @@
+{
+  "task_id": "np-ff423a98ca47",
+  "image": "image.png",
+  "question": "What is the reading of JT-816, in kW?",
+  "answer_type": "number",
+  "unit": "kW"
+}

@@ -1,0 +1,375 @@
+{
+  "task_id": "np-3652a1f392fa",
+  "op": "BIND",
+  "trace": [
+    "READ FT-949 -> 2 L/min"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000288
+  },
+  "spec_hash": "sha256:a38c6f5e40fa881a190f0774a012d0b2643f94f05c4a1189ee048e23ecd4b75e",
+  "image_sha256": "dcd4722f701e85f2fd8213e33a1cf1c50b604cd3ba1394cfd0c2f7d445546eca",
+  "dhash": "8caeaccc8caeaecc",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "FT-949": {
+      "ok": true,
+      "value": 2.058365474745301,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "BIND",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 14
+      },
+      {
+        "plate": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 14
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 14
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "FT-949"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000288",
+    "seed": 20261206000288,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "FT-326",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "L/min",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 40.0,
+        "bands": [
+          {
+            "lo": 42.0,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14633765103390328,
+          "len_frac": 0.7129780928060673
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 14
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "FT-681",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "L/min",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 6.5,
+        "bands": [
+          {
+            "lo": 42.0,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14633765103390328,
+          "len_frac": 0.7129780928060673
+        },
+        "style": {
+          "plate": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 14
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "FT-324",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "L/min",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 34.0,
+        "bands": [
+          {
+            "lo": 42.0,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14633765103390328,
+          "len_frac": 0.7129780928060673
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 17
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "FT-949",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "L/min",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 2.0,
+        "bands": [
+          {
+            "lo": 42.0,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14633765103390328,
+          "len_frac": 0.7129780928060673
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 14
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

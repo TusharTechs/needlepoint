@@ -1,0 +1,425 @@
+{
+  "task_id": "np-311702013897",
+  "op": "COUNT_ALARM",
+  "trace": [
+    "IT-678 alarm=True",
+    "ST-765 alarm=True",
+    "LT-799 alarm=True",
+    "TT-239 alarm=False",
+    "count -> 3"
+  ],
+  "steps": 5,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000138
+  },
+  "spec_hash": "sha256:7cd795ce0cdaa9706593b082cd18ee2eb415560ec0e36fbd607833ad4b776faa",
+  "image_sha256": "663d7e05efab8aff0dbb6314307f720f9af351378eaca8054600ba5bbc395ffb",
+  "dhash": "ccccccccacacaccc",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "IT-678": {
+      "ok": true,
+      "value": 38.98400394406346,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "ST-765": {
+      "ok": true,
+      "value": 38.43597871546671,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "LT-799": {
+      "ok": true,
+      "value": 5.010869565217391,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "TT-239": {
+      "ok": true,
+      "value": 85.3630181269605,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COUNT_ALARM",
+    "profile": "industrial",
+    "difficulty": 2,
+    "n_instruments": 4,
+    "target_kinds": [
+      "dial",
+      "linear"
+    ],
+    "scale_family": [
+      "dial:180.0:5:1",
+      "linear::2:1",
+      "linear::5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 5
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.09893133081619082
+      },
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.09760004659546186
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 15
+      },
+      {
+        "plate": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 14
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "IT-678",
+    "ST-765",
+    "LT-799",
+    "TT-239"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000138",
+    "seed": 20261206000138,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "IT-678",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 10.0,
+          "minor_per": 5,
+          "unit": "A",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 39.0,
+        "bands": [
+          {
+            "lo": 34.0,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 1,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.09893133081619082
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "ST-765",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 38.5,
+        "bands": [
+          {
+            "lo": 32.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 1,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.09760004659546186
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "LT-799",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 5.0,
+          "major_step": 0.5,
+          "minor_per": 5,
+          "unit": "m",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 5.0,
+        "bands": [
+          {
+            "lo": 4.2,
+            "hi": 5.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1340913459324298,
+          "len_frac": 0.7061434678445521
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 15
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "TT-239",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 120.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 85.0,
+        "bands": [
+          {
+            "lo": 110.0,
+            "hi": 120.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14000484141240266,
+          "len_frac": 0.7614367321936262
+        },
+        "style": {
+          "plate": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 14
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

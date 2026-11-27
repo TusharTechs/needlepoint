@@ -1,0 +1,149 @@
+{
+  "task_id": "np-a704a55cc162",
+  "op": "READ",
+  "trace": [
+    "READ O2 CYL B -> 105.3 kgf/cm\u00b2"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000031
+  },
+  "spec_hash": "sha256:f692b6bf6231f3c2a4dd647a4b4c6b51549b437d38a0d503e092d126fc7c9cb9",
+  "image_sha256": "dee98ee60bc97a91d2f6bc2cf1a532bd5f50a5f120581c5e22a88b83dc954424",
+  "dhash": "d423232b33174830",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "O2 CYL B": {
+      "ok": true,
+      "value": 105.3,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "healthcare",
+    "difficulty": 1,
+    "n_instruments": 1,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6482936107806805
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "O2 CYL B"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000031",
+    "seed": 20261207000031,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "O2 CYL B",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 200.0,
+          "major_step": 25.0,
+          "minor_per": 1,
+          "unit": "kgf/cm\u00b2",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 105.3,
+        "bands": [
+          {
+            "lo": 167.6,
+            "hi": 200.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6482936107806805
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

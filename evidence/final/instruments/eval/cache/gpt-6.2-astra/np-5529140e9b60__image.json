@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5529140e9b60",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"LT-541\",\"confidence\":1}",
+  "answer": "LT-541",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1032,
+  "output_tokens": 15,
+  "cost_usd": 0.008856,
+  "latency_s": 4.43,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

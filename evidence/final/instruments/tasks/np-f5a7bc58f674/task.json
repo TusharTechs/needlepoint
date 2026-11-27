@@ -1,0 +1,7 @@
+{
+  "task_id": "np-f5a7bc58f674",
+  "image": "image.png",
+  "question": "What is the reading of PT-597, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

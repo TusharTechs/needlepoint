@@ -1,0 +1,7 @@
+{
+  "task_id": "np-94fbb356a470",
+  "image": "image.png",
+  "question": "What is the reading of SUCTION-568, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

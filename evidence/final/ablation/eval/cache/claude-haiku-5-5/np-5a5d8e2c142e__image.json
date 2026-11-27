@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5a5d8e2c142e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 40 and 50, closer to 45. Scale: 0 at bottom-left (225\u00b0 from top?), 100 at bottom-right. The 50 tick is at top center. The 40 tick is at about 40/100 of the sweep. The needle is at roughly 44-45 on the scale.\n\nEstimating: needle angle from center (512,368) to tip (448,105): dx=-64, dy=-263, angle \u2248 13.7\u00b0 left of vertical. Each 10 units spans 27\u00b0 (270\u00b0 over 100 units \u2192 2.7\u00b0 per unit, but 0 to 100 spans 270\u00b0? Check: 50 at 0\u00b0, 0 at -135\u00b0, so 2.7\u00b0 per unit). 13.7\u00b0/2.7 \u2248 5.1 units left of 50 \u2192 about 45.\n\n{\"answer\": 45, \"confidence\": 0.8}",
+  "answer": 45,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 274,
+  "cost_usd": 0.000255,
+  "latency_s": 2.11,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

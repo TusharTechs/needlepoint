@@ -1,0 +1,320 @@
+{
+  "task_id": "np-c507d6169123",
+  "op": "ABSTAIN",
+  "trace": [
+    "O2 CYL F indicator absent -> cannot determine"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000037
+  },
+  "spec_hash": "sha256:cb42374f73cb10fd1a5aca267408c9fe25fd2d7ac46c49a7753e1818c9c447b1",
+  "image_sha256": "d40a31e9442a62afc3617c870b34621d6648c09bbbf4cc21e1efa115c994fd5f",
+  "dhash": "5c5c1ccc5353a3c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "O2 CYL F": {
+      "ok": true,
+      "value": null,
+      "alarm": null,
+      "reason": "no_reading"
+    }
+  },
+  "variation_signature": {
+    "op": "ABSTAIN",
+    "profile": "healthcare",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.7478091957656964
+      },
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.10618387826533383
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.5664712772347505
+      },
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.6317909758321506
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "O2 CYL F"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000037",
+    "seed": 20261207000037,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "PUMP-746",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 999.9,
+          "major_step": 100.0,
+          "minor_per": 1,
+          "unit": "mL/h",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 703.9,
+        "bands": [
+          {
+            "lo": 609.4,
+            "hi": 999.9
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.7478091957656964
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "SUCTION-231",
+        "scale": {
+          "vmin": -100.0,
+          "vmax": 0.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": -75.0,
+        "bands": [
+          {
+            "lo": -30.0,
+            "hi": 0.0
+          }
+        ],
+        "geom": {
+          "sweep": 300.0,
+          "start": 240.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.10618387826533383
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "O2 CYL E",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 200.0,
+          "major_step": 25.0,
+          "minor_per": 1,
+          "unit": "kgf/cm\u00b2",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 20.0,
+        "bands": [
+          {
+            "lo": 160.0,
+            "hi": 200.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.5664712772347505
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "O2 CYL F",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 250.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 148.0,
+        "bands": [
+          {
+            "lo": 156.0,
+            "hi": 250.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.6317909758321506
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": true
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

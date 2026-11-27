@@ -1,0 +1,430 @@
+{
+  "task_id": "np-434395267764",
+  "op": "COUNT_ALARM",
+  "trace": [
+    "SUCTION-424 alarm=True",
+    "O2 FLOW D alarm=True",
+    "BP-107 alarm=True",
+    "TEMP-292 alarm=True",
+    "count -> 4"
+  ],
+  "steps": 5,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000046
+  },
+  "spec_hash": "sha256:55f77e8027361c343d2256a6e1c23e4162724596fefe4abe32894f9d7a13dc76",
+  "image_sha256": "64145a9f1234d893d425cfce1f040aef4bfa62d2e22730c95c1cd649eedaf251",
+  "dhash": "8cacac8cccc8c8cc",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "SUCTION-424": {
+      "ok": true,
+      "value": -9.915273220285716,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "O2 FLOW D": {
+      "ok": true,
+      "value": 13.024180667058163,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "BP-107": {
+      "ok": true,
+      "value": 285.9640701055701,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "TEMP-292": {
+      "ok": true,
+      "value": 45.05006311732178,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COUNT_ALARM",
+    "profile": "healthcare",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "dial",
+      "linear"
+    ],
+    "scale_family": [
+      "dial:180.0:2:2",
+      "dial:240.0:2:1",
+      "linear::4:1",
+      "linear::5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 5
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 13
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.09602211171894223
+      },
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.09878507894894811
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 17
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "SUCTION-424",
+    "O2 FLOW D",
+    "BP-107",
+    "TEMP-292"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000046",
+    "seed": 20261207000046,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "SUCTION-424",
+        "scale": {
+          "vmin": -100.0,
+          "vmax": 0.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": -10.0,
+        "bands": [
+          {
+            "lo": -100.0,
+            "hi": -75.0
+          },
+          {
+            "lo": -20.0,
+            "hi": 0.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.11406092002147135,
+          "len_frac": 0.7561868044483873
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 13
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "O2 FLOW D",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 15.0,
+          "major_step": 1.0,
+          "minor_per": 2,
+          "unit": "L/min",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 13.0,
+        "bands": [
+          {
+            "lo": 11.0,
+            "hi": 15.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.09602211171894223
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "BP-107",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "mmHg",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 285.0,
+        "bands": [
+          {
+            "lo": 250.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 2,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.09878507894894811
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "TEMP-292",
+        "scale": {
+          "vmin": 30.0,
+          "vmax": 45.0,
+          "major_step": 1.0,
+          "minor_per": 5,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 45.0,
+        "bands": [
+          {
+            "lo": 43.0,
+            "hi": 45.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.13595445603627584,
+          "len_frac": 0.7510723668005558
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 17
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

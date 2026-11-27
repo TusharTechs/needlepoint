@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3b8a87cbe95a",
+  "image": "image.png",
+  "question": "Which of these instruments shows the highest reading: O2 CYL F, O2 CYL B? Answer with the tag.",
+  "answer_type": "tag",
+  "unit": ""
+}

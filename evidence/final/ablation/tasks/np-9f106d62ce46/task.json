@@ -1,0 +1,7 @@
+{
+  "task_id": "np-9f106d62ce46",
+  "image": "image.png",
+  "question": "What is the reading of PT-638, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

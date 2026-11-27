@@ -1,0 +1,16 @@
+{
+  "task_id": "np-bf0916f8969d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": \"cannot determine\", \"confidence\": 0.85}",
+  "answer": "cannot determine",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 24,
+  "cost_usd": 0.000129,
+  "latency_s": 1.03,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

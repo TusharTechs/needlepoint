@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0e7cd3f90074",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-231 needle points around 250 kPa on scale 0\u2013600 with major ticks at 0, 200, 400, 600. The red zone starts around 530-ish and extends to 600. The needle is at roughly 180-200 region... Actually the needle points toward upper-left near 200 label, well below red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.93}",
+  "answer": "no",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 121,
+  "cost_usd": 0.000183,
+  "latency_s": 1.36,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

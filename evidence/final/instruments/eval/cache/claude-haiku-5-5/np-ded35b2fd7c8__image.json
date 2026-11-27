@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ded35b2fd7c8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-987 needle points near 150-160 range (close to 150 label, slightly past). TT-931 needle points toward ~55 (left side, around 50). So TT-987 is higher.\n\n{\"answer\": \"TT-987\", \"confidence\": 0.95}",
+  "answer": "TT-987",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 84,
+  "cost_usd": 0.000162,
+  "latency_s": 1.11,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

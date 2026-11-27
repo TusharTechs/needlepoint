@@ -1,0 +1,16 @@
+{
+  "task_id": "np-56480af8c525",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- PT-581 (analog, MPa): needle at about 0.25 MPa? Let's see: needle points toward lower-left, near 0.2 region. Red zone starts around 1.2+. Needle is not in red \u2192 not alarm.\n- JT-280 (digital, kW): reads \"18.x\"? Display shows \"1.8\"-ish digits... The digits read approximately 18.8 or 16.8? Alarm limit 25.4; value is below 25.4 \u2192 not alarm.\n- JT-585 (analog, kW): needle at about 22-23, red zone starts around 26 \u2192 not in alarm.\n- PT-104 (digital, bar): reads \"20.8\"? Alarm limit 2.4; displayed value 2.0x... The display shows \"20.8\" style with digits \"2.0 8\"; the value is about 2.08 which is below 2.4 \u2192 not alarm.\n\nNone are in alarm.\n\n{\"answer\": 0, \"confidence\": 0.7}",
+  "answer": 0,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 320,
+  "cost_usd": 0.000281,
+  "latency_s": 2.05,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

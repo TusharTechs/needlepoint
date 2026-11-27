@@ -1,0 +1,16 @@
+{
+  "task_id": "np-27d8a049d6bc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-880 needle points near 1.2 MPa; PT-799 points near 0.2-0.3 MPa. PT-880 is higher.\n\n{\"answer\": \"PT-880\", \"confidence\": 0.95}",
+  "answer": "PT-880",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 71,
+  "cost_usd": 0.000155,
+  "latency_s": 2.16,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

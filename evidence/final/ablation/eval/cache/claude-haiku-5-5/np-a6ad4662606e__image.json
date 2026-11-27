@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a6ad4662606e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (around 225\u00b0 position) to 160 at the right. The needle points between 120 and 140, closer to 140ish. Let's estimate: center at (512,368). Needle tip at about (746,242). Angle: dx=234, dy=126 up \u2192 angle from horizontal \u2248 atan(126/234) \u2248 28.3\u00b0. The 0 mark is at (267,368) direction left (180\u00b0), 160 mark at (757,368) direction right (0\u00b0). So the scale spans 180\u00b0 over 160 psi, i.e., 1.125\u00b0 per psi, measured from the left. Needle angle from left = 180 \u2212 28.3 = 151.7\u00b0. Value = 151.7/1.125 \u2248 134.8.\n\n{\"answer\": 135, \"confidence\": 0.7}",
+  "answer": 135,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 259,
+  "cost_usd": 0.000247,
+  "latency_s": 1.79,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-1f6ab2abceba",
+  "image": "image.png",
+  "question": "What is the reading of PT-826, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

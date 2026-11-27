@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a07225cb393c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points straight up, at the 1.0 mark position. The scale: 0.0 at left-ish (about 285\u00b0 position?), labels go 0.0 at upper-left, 0.5, 1.0 at top, 1.5, 2.0, 2.5, 3.0 lower right, -0.5, -1.0 lower left. The needle is at top, which aligns with the \"1.0\" label.\n\n{\"answer\": 1.0, \"confidence\": 0.85}",
+  "answer": 1.0,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 149,
+  "cost_usd": 0.000192,
+  "latency_s": 1.75,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

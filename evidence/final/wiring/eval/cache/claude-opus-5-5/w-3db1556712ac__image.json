@@ -1,0 +1,16 @@
+{
+  "task_id": "w-3db1556712ac",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": \"R4\", \"confidence\": 0.9}",
+  "answer": "R4",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1214,
+  "output_tokens": 115,
+  "cost_usd": 0.007156,
+  "latency_s": 2.23,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

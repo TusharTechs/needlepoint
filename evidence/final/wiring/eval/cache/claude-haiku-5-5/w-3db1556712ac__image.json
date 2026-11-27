@@ -1,0 +1,16 @@
+{
+  "task_id": "w-3db1556712ac",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Tracing L1: starts at L1, curves down crossing to the lower path at y\u2248293, goes horizontally to x\u2248520, then curves down to y\u2248475 at x\u2248690, then continues down to R4 at y\u2248658.\n\n{\"answer\": \"R4\", \"confidence\": 0.85}",
+  "answer": "R4",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1212,
+  "output_tokens": 94,
+  "cost_usd": 0.000168,
+  "latency_s": 1.48,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

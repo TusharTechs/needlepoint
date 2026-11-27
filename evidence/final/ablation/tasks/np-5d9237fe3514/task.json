@@ -1,0 +1,7 @@
+{
+  "task_id": "np-5d9237fe3514",
+  "image": "image.png",
+  "question": "What is the reading of PT-280, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

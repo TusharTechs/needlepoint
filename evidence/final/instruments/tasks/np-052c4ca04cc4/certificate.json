@@ -1,0 +1,322 @@
+{
+  "task_id": "np-052c4ca04cc4",
+  "op": "READ",
+  "trace": [
+    "READ PT-364 -> 410 kPa"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000184
+  },
+  "spec_hash": "sha256:c282ab75f69d24a89f5253a4214567ae2a22f0af4bcdfc845abc2e2e73225d8c",
+  "image_sha256": "05f313e4b9a838770be89a729bd11e0abd8cea9a6fd33e21f0edfc4556f039ae",
+  "dhash": "969696b696968e92",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-364": {
+      "ok": true,
+      "value": 410.3658536585367,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "industrial",
+    "difficulty": 2,
+    "n_instruments": 3,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 14
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.10961127447546246
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 16
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-364"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000184",
+    "seed": 20261206000184,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "TT-921",
+        "scale": {
+          "vmin": -20.0,
+          "vmax": 60.0,
+          "major_step": 10.0,
+          "minor_per": 5,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 2.0,
+        "bands": [
+          {
+            "lo": -20.0,
+            "hi": -14.0
+          },
+          {
+            "lo": 36.0,
+            "hi": 60.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.13822972145084528,
+          "len_frac": 0.7857743439323236
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 14
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "LT-123",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 5.0,
+          "major_step": 0.5,
+          "minor_per": 5,
+          "unit": "m",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 1.25,
+        "bands": [
+          {
+            "lo": 4.0,
+            "hi": 5.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 1,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.10961127447546246
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-364",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 600.0,
+          "major_step": 100.0,
+          "minor_per": 5,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 410.0,
+        "bands": [
+          {
+            "lo": 520.0,
+            "hi": 600.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14047074610274163,
+          "len_frac": 0.7010689540605395
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 16
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

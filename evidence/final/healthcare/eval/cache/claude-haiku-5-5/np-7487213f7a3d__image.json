@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7487213f7a3d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The O2 FLOW A needle points at approximately 14.5 L/min, which lies within the red zone (the red arc begins around 13.5-14 and extends to 15).\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1227,
+  "output_tokens": 77,
+  "cost_usd": 0.000161,
+  "latency_s": 1.04,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-24b3ff3de860",
+  "image": "image.png",
+  "question": "What is the reading of LT-214, in %?",
+  "answer_type": "number",
+  "unit": "%"
+}

@@ -1,0 +1,250 @@
+{
+  "task_id": "np-f903b6dfc83a",
+  "op": "DIFF",
+  "trace": [
+    "READ PT-553 -> -0.2",
+    "READ PT-643 -> 0.7",
+    "subtract -> -0.9"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000280
+  },
+  "spec_hash": "sha256:4042920b28582fba1e8edad963ecb76b7084382004b2fafcf3ad9e29071e83bf",
+  "image_sha256": "b98ca9ebac03cdda61b8a381bc963ef2463adcbfa6c6cd369c4c3c2c50d2c7f9",
+  "dhash": "618a8a2969004996",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-553": {
+      "ok": true,
+      "value": -0.2,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "PT-643": {
+      "ok": true,
+      "value": 0.7,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "DIFF",
+    "profile": "industrial",
+    "difficulty": 2,
+    "n_instruments": 3,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "styles": [
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6913181221322581
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.6233317236990443
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.690453621992661
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-553",
+    "PT-643"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000280",
+    "seed": 20261206000280,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "PT-553",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": -0.2,
+        "bands": [
+          {
+            "lo": 1.6,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6913181221322581
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PT-567",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 2.1,
+        "bands": [
+          {
+            "lo": 1.6,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.6233317236990443
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PT-643",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 0.7,
+        "bands": [
+          {
+            "lo": 1.6,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.690453621992661
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

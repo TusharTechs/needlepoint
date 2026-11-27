@@ -1,0 +1,7 @@
+{
+  "task_id": "np-02bf15789504",
+  "image": "image.png",
+  "question": "Is IT-724 currently in its alarm range? (The alarm range is the red zone on analog instruments, or at/above the printed ALARM LIMIT on digital displays.) Answer yes or no.",
+  "answer_type": "yesno",
+  "unit": ""
+}

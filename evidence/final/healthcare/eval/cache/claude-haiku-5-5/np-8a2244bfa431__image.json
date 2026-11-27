@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8a2244bfa431",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading O2 CYL H: fill top at about y=575; scale 0 at y=662, 250 at y=434. Scale: 228 px per 250 bar \u2192 0.912 px/bar. (662-575)/0.912 \u2248 95 bar.\n\nReading O2 CYL C: fill top at y=525. (662-525)/0.912 \u2248 150 bar.\n\nDifference: 95 - 150 = -55.\n\n{\"answer\": -55, \"confidence\": 0.6}",
+  "answer": -55,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1190,
+  "output_tokens": 160,
+  "cost_usd": 0.000199,
+  "latency_s": 1.15,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

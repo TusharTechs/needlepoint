@@ -1,0 +1,16 @@
+{
+  "task_id": "w-73880a2cee1c",
+  "model": "claude-opus-5-5",
+  "mode": "blind",
+  "raw": "{\"answer\": \"cannot determine\", \"confidence\": 0.1}",
+  "answer": "cannot determine",
+  "confidence": 0.1,
+  "parsed": true,
+  "input_tokens": 199,
+  "output_tokens": 66,
+  "cost_usd": 0.002116,
+  "latency_s": 1.62,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-617636ff4863",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-629 needle points at about 0.8 bar... the red zone starts around 2.8-3.0 bar. Needle is at roughly 1.0 region, not in red.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 77,
+  "cost_usd": 0.000161,
+  "latency_s": 1.07,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

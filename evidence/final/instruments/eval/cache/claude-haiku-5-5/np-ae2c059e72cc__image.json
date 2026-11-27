@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ae2c059e72cc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- TT-872: needle at ~350, red zone starts around 320 \u2192 in alarm.\n- TT-918: needle at ~100, red zone starts around 110 \u2192 not in alarm (needle at ~100-105, red begins near 105-110). Needle appears just below red zone start \u2192 not in alarm.\n- IT-217: digital reads 0.00? Display shows \"408\" approx ... digits read \"008\" or \"408\"? The alarm limit is 39.45. The display shows \"0.08\"-ish, below 39.45 \u2192 not in alarm.\n- JT-453: needle at ~31, red zone starts around 28 \u2192 in alarm.\n\nCount = 2.\n\n{\"answer\": 2, \"confidence\": 0.7}",
+  "answer": 2,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 236,
+  "cost_usd": 0.000239,
+  "latency_s": 1.6,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

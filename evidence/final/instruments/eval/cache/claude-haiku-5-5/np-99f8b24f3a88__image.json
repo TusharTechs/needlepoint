@@ -1,0 +1,16 @@
+{
+  "task_id": "np-99f8b24f3a88",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-782 needle points at about 35 L/min. The red zone on its scale starts around 40 (red arc from ~40 to 50) and also at the low end 0-5. The needle at ~35 is in the white region, not red.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 93,
+  "cost_usd": 0.000169,
+  "latency_s": 1.86,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

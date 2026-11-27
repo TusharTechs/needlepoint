@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ccce3c03009e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The ST-692 gauge needle is not visible; the red zone starts around 30-32 and extends to 40+. The gauge shows red arc from ~31 to ~42, and there's no needle visible on ST-692. Reading cannot be determined.\n\n{\"answer\": \"cannot determine\", \"confidence\": 0.8}",
+  "answer": "cannot determine",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1178,
+  "output_tokens": 104,
+  "cost_usd": 0.00017,
+  "latency_s": 2.44,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5fff0e70d972",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points slightly below the 350 mark toward the right. Scale: 0 at bottom-left (~225\u00b0 from top... ), 400 at bottom-right. The needle is at about 10\u00b0 below horizontal on the right side. The 300 mark is at ~ -30\u00b0 (above horizontal?) Let's estimate: 300 label at angle near right slightly above horizontal, 350 near lower right. Needle is nearly horizontal, slightly below, placed between 300 and 350 tick marks, around 335.\n\n{\"answer\": 335, \"confidence\": 0.6}",
+  "answer": 335,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 182,
+  "cost_usd": 0.000208,
+  "latency_s": 1.44,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

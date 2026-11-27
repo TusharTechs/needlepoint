@@ -1,0 +1,275 @@
+{
+  "task_id": "np-42febc59fb29",
+  "op": "THRESH",
+  "trace": [
+    "READ PT-744 -> 0",
+    "in alarm band -> no"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000369
+  },
+  "spec_hash": "sha256:98c4b4e32bc3bbb8aa93623e25ff393679123b3c0105c4c4f2698030df8d4011",
+  "image_sha256": "aaed63c4e8fbc1699f484fcda6d53ac72a32f3cba14593ae7b672cf919aec8e7",
+  "dhash": "080297958d8c6196",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-744": {
+      "ok": true,
+      "value": 0.0,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 3,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "styles": [
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10436645083050403
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.7440592725739752
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6666940557976011
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-7a45c57d6f01",
+    "twin_of": null
+  },
+  "targets": [
+    "PT-744"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000369",
+    "seed": 20261206000369,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "LT-590",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 5.0,
+          "major_step": 0.5,
+          "minor_per": 5,
+          "unit": "m",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 3.2,
+        "bands": [
+          {
+            "lo": 4.1,
+            "hi": 5.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10436645083050403
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PT-744",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 1.6,
+          "major_step": 0.2,
+          "minor_per": 1,
+          "unit": "MPa",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 0.0,
+        "bands": [
+          {
+            "lo": 1.0,
+            "hi": 1.6
+          }
+        ],
+        "geom": {
+          "n_digits": 2
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.7440592725739752
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "TT-378",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 120.0,
+          "major_step": 20.0,
+          "minor_per": 1,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 9.4,
+        "bands": [
+          {
+            "lo": 102.9,
+            "hi": 120.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6666940557976011
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

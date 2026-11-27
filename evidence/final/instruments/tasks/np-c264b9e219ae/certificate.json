@@ -1,0 +1,241 @@
+{
+  "task_id": "np-c264b9e219ae",
+  "op": "BIND",
+  "trace": [
+    "READ LT-704 -> 1.4 m"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000196
+  },
+  "spec_hash": "sha256:16979391ea76b186ef6c5f2ed84374de7e4a06c2d0c33fe6aae52b4c374f1bfa",
+  "image_sha256": "c774dbd80e6631a6701f333c2ae57616774e9d2e17b068e665ec6f244344cbda",
+  "dhash": "49acb6a86d610896",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "LT-704": {
+      "ok": true,
+      "value": 1.4,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "BIND",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 3,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6867063230123563
+      },
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.5991459634504096
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.664484153634747
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "LT-704"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000196",
+    "seed": 20261206000196,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "LT-750",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 5.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "m",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 1.0,
+        "bands": [
+          {
+            "lo": 3.5,
+            "hi": 5.0
+          }
+        ],
+        "geom": {
+          "n_digits": 2
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6867063230123563
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "LT-704",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 5.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "m",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 1.4,
+        "bands": [
+          {
+            "lo": 3.5,
+            "hi": 5.0
+          }
+        ],
+        "geom": {
+          "n_digits": 2
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.5991459634504096
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "LT-300",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 5.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "m",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 3.4,
+        "bands": [
+          {
+            "lo": 3.5,
+            "hi": 5.0
+          }
+        ],
+        "geom": {
+          "n_digits": 2
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.664484153634747
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

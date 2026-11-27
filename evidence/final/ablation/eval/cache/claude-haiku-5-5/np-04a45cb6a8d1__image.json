@@ -1,0 +1,16 @@
+{
+  "task_id": "np-04a45cb6a8d1",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left to 300 at bottom-right, with 200 at upper right and 100 at upper left. Major ticks are at 0, 50 (left horizontal), 100, 150 (top), 200, 250 (right horizontal), 300.\n\nThe needle points from center (512,368) toward (266,468). Angle: dx=-246, dy=100 (down). Angle below horizontal-left: atan(100/246) \u2248 22.2\u00b0.\n\nThe left horizontal tick (50 V) is at 180\u00b0 (horizontal left). The 0 tick is at about 225\u00b0 (bottom-left, down-left at 45\u00b0). So the scale spans from 225\u00b0 (0 V) to -45\u00b0 (300 V), i.e., 270\u00b0 over 300 V, 0.9\u00b0 per V.\n\nNeedle angle: 180\u00b0 + 22.2\u00b0 = 202.2\u00b0 measured counterclockwise from the positive x-axis. Value = (225 \u2212 202.2)/0.9 \u2248 25.3 V.\n\n{\"answer\": 25, \"confidence\": 0.8}",
+  "answer": 25,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 342,
+  "cost_usd": 0.000288,
+  "latency_s": 2.21,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

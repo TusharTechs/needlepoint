@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c48da4f7cc94",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-205 reads about 44 L/min. FT-396 reads about 29 L/min. Difference \u2248 15.\n\n{\"answer\": 15, \"confidence\": 0.7}",
+  "answer": 15,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1186,
+  "output_tokens": 61,
+  "cost_usd": 0.000149,
+  "latency_s": 0.84,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

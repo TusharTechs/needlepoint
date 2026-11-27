@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0f3f9a720573",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 0 and 10, close to 10. Scale: 0 at angle near upper-left, 10 at the label \"10\", 20 at top. Needle tip at (410,122) from center (512,368): dx=-102, dy=-246. Angle from vertical: atan(102/246)\u224822.5\u00b0 to the left. Tick spacing: 20 at top (0\u00b0), 10 at roughly -27\u00b0 (label at 410,190: dx=-102, dy=-178, angle \u2248 29.8\u00b0). So 10 corresponds to ~30\u00b0, meaning 1\u00b0 \u2248 0.33 units... Let's check 0 at label (335,266): dx=-177, dy=-102, angle from vertical \u2248 60\u00b0. So 20\u21920\u00b0, 10\u219230\u00b0, 0\u219260\u00b0, so 3\u00b0 per unit. Needle at 22.5\u00b0 \u2192 value = 20 - 22.5/3 = 20 - 7.5 = 12.5.\n\n{\"answer\": 12.5, \"confidence\": 0.7}",
+  "answer": 12.5,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 321,
+  "cost_usd": 0.000278,
+  "latency_s": 2.09,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

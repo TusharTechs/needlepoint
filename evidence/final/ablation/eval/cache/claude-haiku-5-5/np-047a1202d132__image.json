@@ -1,0 +1,16 @@
+{
+  "task_id": "np-047a1202d132",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points toward the region between 10 and the bottom-right, specifically at the tick just past 10 (around 10.2-10.3 region). The scale runs 0 at lower-left (about -135\u00b0) to 10 at around 45\u00b0 below horizontal... The needle is at the 10 tick region, slightly beyond it toward the red zone. Estimating the reading at about 10.4.\n\n{\"answer\": 10.4, \"confidence\": 0.6}",
+  "answer": 10.4,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 143,
+  "cost_usd": 0.000189,
+  "latency_s": 1.42,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

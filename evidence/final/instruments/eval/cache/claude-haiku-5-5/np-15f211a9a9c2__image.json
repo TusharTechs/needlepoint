@@ -1,0 +1,16 @@
+{
+  "task_id": "np-15f211a9a9c2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Estimate PT-459 reading: needle points toward about 2.4 bar (between 2.0 and 2.5, closer to 2.5). Let's estimate ~2.35.\n\nPT-676 reading: needle points toward about -0.7 (between -0.5 and -1.0, roughly -0.75).\n\nDifference: 2.35 - (-0.75) = 3.10.\n\n{\"answer\": 3.1, \"confidence\": 0.5}",
+  "answer": 3.1,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1185,
+  "output_tokens": 145,
+  "cost_usd": 0.000191,
+  "latency_s": 1.11,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6ba3459def3c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left (about 225\u00b0 from top) to 300 at lower-right... let's map angles. Center at (512,368). Label 0 at (410,545), 100 at (355,237), 200 at (668,237), 300 at (613,545). The needle points toward (730,216): dx=218, dy=-152, angle from vertical \u2248 atan2(218,152) \u2248 55\u00b0 clockwise from top.\n\nScale: 0 at about -135\u00b0 (lower-left), 300 at +135\u00b0, spanning 270\u00b0 for 300 V, so 0.9\u00b0 per V. Needle at 55\u00b0 \u2192 (55+135)/0.9 = 211 V.\n\n{\"answer\": 211, \"confidence\": 0.8}",
+  "answer": 211,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 235,
+  "cost_usd": 0.000235,
+  "latency_s": 1.76,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-59f75f6baaf2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0.0 at lower-left (about 225\u00b0 from top clockwise... ), 0.4 at left, 0.8 at top, 1.2 at right-upper, 1.6 at lower-right. Major ticks appear every 0.4 MPa with minor ticks between.\n\nNeedle points from center (512,368) toward (318,186). Angle: dx=-194, dy=-182 (up). Angle from vertical-up measured counterclockwise: atan2(-194, 182) \u2192 about 46.8\u00b0 to the left of top. The 0.8 mark is at top (0\u00b0), 0.4 at about -54\u00b0? Let's check: 0.4 label at (314,316) relative to center (-198, -52) \u2192 angle about -75\u00b0 from top... The tick at 0.4 is at (250,298)/(290,300) region; tick at (345,153) is at about -36\u00b0 from top corresponding to 0.4? Tick positions: top 0.8 at 0\u00b0, tick at (345,153): dx=-167, dy=-215 \u2192 angle -38\u00b0. Major ticks at 0.4 intervals spaced ~ 53.6\u00b0? Between 0.0 at (377,600): dx=-135, dy=232 \u2192 angle -150\u00b0. From 0.0 (-150\u00b0) to 0.8 (0\u00b0) is 150\u00b0 for 0.8 MPa, so 187.5\u00b0/MPa... wait 150\u00b0/0.8 = 187.5\u00b0/MPa. Then 0.4 would be at -75\u00b0, consistent with the label location. The tick at -38\u00b0 corresponds to 0.6 MPa? Ticks at -150, -112(?), -75, -37.5, 0. So -37.5\u00b0 \u2192 0.6 MPa.\n\nNeedle at -46.8\u00b0: value = (\u221246.8+150)/187.5 = 103.2/187.5 \u2248 0.55 MPa.\n\n{\"answer\": 0.55, \"confidence\": 0.6}",
+  "answer": 0.55,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 609,
+  "cost_usd": 0.000422,
+  "latency_s": 3.68,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

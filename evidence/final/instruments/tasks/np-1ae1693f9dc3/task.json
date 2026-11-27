@@ -1,0 +1,7 @@
+{
+  "task_id": "np-1ae1693f9dc3",
+  "image": "image.png",
+  "question": "What is the reading of FT-284, in L/min?",
+  "answer_type": "number",
+  "unit": "L/min"
+}

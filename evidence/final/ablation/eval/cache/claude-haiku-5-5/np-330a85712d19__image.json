@@ -1,0 +1,16 @@
+{
+  "task_id": "np-330a85712d19",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about -135\u00b0 from vertical... actually 0 at ~225\u00b0 angle) to 300 at the right. The needle points toward between 200 and 300, closer to 200 side. Labeled ticks: 0 at left (180\u00b0 position horizontally left), 100 at upper-left, 200 at upper-right, 300 at right horizontal.\n\nCenter at (512, 368). Needle tip at about (656, 146). Vector: dx=144, dy=-222. Angle from vertical: atan(144/222) \u2248 33\u00b0. Scale: 0 at -90\u00b0 (left horizontal), 300 at +90\u00b0 (right horizontal), so 180\u00b0 spans 300 units, 1.667 per degree. Needle at 33\u00b0 from vertical \u2192 33\u00d71.667 \u2248 55 units above 150 \u2192 205.\n\nChecking: 200 label at about x=613, the tick at 200 is near (647,135) direction: dx=135, dy=-233 \u2192 angle 30\u00b0, which gives 200 at 30\u00b0, so 33\u00b0 gives ~205.\n\n{\"answer\": 205, \"confidence\": 0.8}",
+  "answer": 205,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 359,
+  "cost_usd": 0.000297,
+  "latency_s": 2.39,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

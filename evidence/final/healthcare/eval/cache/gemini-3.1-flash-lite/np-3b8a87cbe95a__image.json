@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3b8a87cbe95a",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"O2 CYL F\", \"confidence\": 1.0}",
+  "answer": "O2 CYL F",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 168,
+  "cost_usd": 0.000185,
+  "latency_s": 2.34,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

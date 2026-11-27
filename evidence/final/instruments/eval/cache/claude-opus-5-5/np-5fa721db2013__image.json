@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5fa721db2013",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": 1, \"confidence\": 0.8}",
+  "answer": 1,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1210,
+  "output_tokens": 408,
+  "cost_usd": 0.013,
+  "latency_s": 5.18,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

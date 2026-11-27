@@ -1,0 +1,250 @@
+{
+  "task_id": "np-d7203a6df856",
+  "op": "DIFF",
+  "trace": [
+    "READ ET-575 -> 202",
+    "READ ET-854 -> 215",
+    "subtract -> -13"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000320
+  },
+  "spec_hash": "sha256:2e6915a125671949f4daa2b5561473dc158e7b8985bca93246e25864d776f488",
+  "image_sha256": "fd526588b0e6d9b12feceebc689e3ec41fd9a7b45fa76bc8cda1650736140652",
+  "dhash": "493636656d004996",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "ET-575": {
+      "ok": true,
+      "value": 202.0,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "ET-854": {
+      "ok": true,
+      "value": 215.0,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "DIFF",
+    "profile": "industrial",
+    "difficulty": 2,
+    "n_instruments": 3,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.6908420496428156
+      },
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.6871158918997666
+      },
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.6241248349801719
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "ET-575",
+    "ET-854"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000320",
+    "seed": 20261206000320,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "ET-854",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 215.0,
+        "bands": [
+          {
+            "lo": 244.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.6908420496428156
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "ET-697",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 209.0,
+        "bands": [
+          {
+            "lo": 244.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.6871158918997666
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "ET-575",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 202.0,
+        "bands": [
+          {
+            "lo": 244.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.6241248349801719
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

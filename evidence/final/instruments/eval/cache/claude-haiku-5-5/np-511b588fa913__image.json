@@ -1,0 +1,16 @@
+{
+  "task_id": "np-511b588fa913",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-409 is a vertical bar gauge with scale -1.0 to 3.0 bar. The blue fill reaches about 2.25, and the red zone marker is at about 1.7 to 3.0 range (red bar on right from ~1.7 upward). The fill top at ~2.25 lies within the red zone range (1.7 to 3.0), so it is in alarm.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 144,
+  "cost_usd": 0.000194,
+  "latency_s": 1.6,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

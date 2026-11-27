@@ -1,0 +1,296 @@
+{
+  "task_id": "np-99c6e9561884",
+  "op": "COMPARE",
+  "trace": [
+    "READ PT-363 -> 2",
+    "READ PT-748 -> -0.1",
+    "max -> PT-363"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000357
+  },
+  "spec_hash": "sha256:eb78d8b85e0840a8e63983d06403436f9fe66d9798b44e133022789841f69e81",
+  "image_sha256": "5c052324aa7fb00a6fb0f0275b34e0577809d4b2db0a5c50a6a65b3c146fc428",
+  "dhash": "333333cc313333c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-363": {
+      "ok": true,
+      "value": 2.0,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "PT-748": {
+      "ok": true,
+      "value": -0.1,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COMPARE",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "styles": [
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.5799397889113735
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6045177910661541
+      },
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.674736543853342
+      },
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.6912616994482204
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-363",
+    "PT-748"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000357",
+    "seed": 20261206000357,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "PT-868",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 2.9,
+        "bands": [
+          {
+            "lo": 1.4,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.5799397889113735
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PT-363",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 2.0,
+        "bands": [
+          {
+            "lo": 1.4,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6045177910661541
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PT-748",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": -0.1,
+        "bands": [
+          {
+            "lo": 1.4,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.674736543853342
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PT-462",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": -0.8,
+        "bands": [
+          {
+            "lo": 1.4,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.6912616994482204
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "task_id": "np-1a1ae5675401",
+  "op": "THRESH",
+  "trace": [
+    "READ IT-976 -> 18.2",
+    "in alarm band -> no"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000246
+  },
+  "spec_hash": "sha256:c6b0287cf425a0a36329fbc774ea684ecbc6141d080b1a249f2903073a681940",
+  "image_sha256": "4146005f2428205c8feee7bc4c80b863bef693757f9b7d49e546ee3b9973b89b",
+  "dhash": "44332333330f0f70",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "IT-976": {
+      "ok": true,
+      "value": 18.2,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 1,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.7348999451332063
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": "np-b70d60574c10"
+  },
+  "targets": [
+    "IT-976"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000246",
+    "seed": 20261206000246,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "IT-976",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "A",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 18.2,
+        "bands": [
+          {
+            "lo": 33.2,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.7348999451332063
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

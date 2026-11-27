@@ -1,0 +1,16 @@
+{
+  "task_id": "np-70412937727d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0 at lower-left (~225\u00b0 from top... ), 100 at lower-right. Major ticks at 0, 20, 40, 60, 80, 100. The needle points between 60 and 80, closer to 60. Needle angle: from center (512,368) to tip (594,115). Angle from vertical: dx=82, dy=-253, angle \u2248 18\u00b0 clockwise from top.\n\nScale: 0 at about -135\u00b0 (from top, counterclockwise), 100 at about +135\u00b0... check: 0 tick at (258,515)-(300,490) direction; center (512,368), tick at (280,503): dx=-232, dy=135, angle from top = atan2(-232, -135)... Using standard: angle from top clockwise = atan2(dx, -dy) = atan2(-232, -135) \u2248 -120\u00b0. So 0 at -120\u00b0, 100 at +120\u00b0, span 240\u00b0 for 100 units \u2192 2.4\u00b0 per unit. Needle at 18\u00b0 \u2192 18/2.4 = 7.5 \u2192 value \u2248 50+7.5 = 57.5.\n\nCheck with 60 tick: tick at (611,143)-(632,99)? The 60 major tick near (620,120): dx=108, dy=-248, angle = atan2(108,248)\u224823.5\u00b0 \u2192 value = 50 + 23.5/2.4 \u2248 59.8. Good, consistent. Needle at 18\u00b0 \u2192 \u224857.5.\n\n{\"answer\": 57.5, \"confidence\": 0.8}",
+  "answer": 57.5,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 483,
+  "cost_usd": 0.000359,
+  "latency_s": 2.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

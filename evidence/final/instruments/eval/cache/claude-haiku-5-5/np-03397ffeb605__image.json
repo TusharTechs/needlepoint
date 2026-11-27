@@ -1,0 +1,16 @@
+{
+  "task_id": "np-03397ffeb605",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TT-484 display shows \"00000\" with some segments... The digits appear to read 0.0.0.0.0 style\u2014the display shows lit segments mostly as middle bars, likely \"--\" or \"0.0.0.0\". Reading the 5 digit positions: each shows only middle segment lit, which corresponds to a dash \"-\". So the display reads \"-----\", meaning cannot determine.\n\n{\"answer\": \"cannot determine\", \"confidence\": 0.5}",
+  "answer": "cannot determine",
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 148,
+  "cost_usd": 0.000191,
+  "latency_s": 1.38,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

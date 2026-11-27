@@ -1,0 +1,16 @@
+{
+  "task_id": "np-940843d9ffca",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge ranges from 30 at the left to 230 at the right, with major ticks at 30, 70, 110, 150, 190, 230 (spacing 40). The needle points between 150 and 190, closer to 150. The needle angle: center at (512,368), tip at about (594,115). Angle from vertical: dx=82, dy=-253, angle \u2248 18\u00b0 right of vertical.\n\nThe scale spans from 30 at about -120\u00b0 (left, 225\u00b0 from top... ) to 230 at +120\u00b0 from vertical. Total 240\u00b0 for 200 units, so 1.2\u00b0/unit. Vertical (top) corresponds to midpoint 130. 18\u00b0/1.2 = 15 units \u2192 130+15 = 145.\n\nChecking tick at 150: tick at top-right near (594,100) corresponds to ~150 region; the needle at 145 is slightly left of that tick, consistent.\n\n{\"answer\": 145, \"confidence\": 0.8}",
+  "answer": 145,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 304,
+  "cost_usd": 0.000269,
+  "latency_s": 2.43,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

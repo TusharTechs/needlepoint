@@ -1,0 +1,405 @@
+{
+  "task_id": "np-b26dcd445e68",
+  "op": "COUNT_ALARM",
+  "trace": [
+    "PT-541 alarm=False",
+    "FT-113 alarm=False",
+    "ST-854 alarm=False",
+    "PT-254 alarm=False",
+    "count -> 0"
+  ],
+  "steps": 5,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000028
+  },
+  "spec_hash": "sha256:a0436c366f3ae93d3393d3345e9df6414ece1f4d43bd9dc23713d7045a5d1d1e",
+  "image_sha256": "92bf28d3ac432ec94c96764bf3cf72b3362f301aa091c107585c85aa10b2db2b",
+  "dhash": "ccceccccc1c3c9c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-541": {
+      "ok": true,
+      "value": 0.20036126286923064,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "FT-113": {
+      "ok": true,
+      "value": 9.246871941098831,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "ST-854": {
+      "ok": true,
+      "value": -0.011829049634912839,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "PT-254": {
+      "ok": true,
+      "value": 33.0,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COUNT_ALARM",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 4,
+    "target_kinds": [
+      "dial",
+      "digital",
+      "linear"
+    ],
+    "scale_family": [
+      "dial:240.0:2:1",
+      "dial:270.0:5:1",
+      "digital::1:1",
+      "linear::5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 5
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.10166823264669336
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 14
+      },
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.11513096235539153
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.5701379092913712
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-541",
+    "FT-113",
+    "ST-854",
+    "PT-254"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000028",
+    "seed": 20261206000028,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "PT-541",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 1.6,
+          "major_step": 0.2,
+          "minor_per": 2,
+          "unit": "MPa",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 0.2,
+        "bands": [
+          {
+            "lo": 1.2,
+            "hi": 1.6
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.10166823264669336
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "FT-113",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "L/min",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 9.0,
+        "bands": [
+          {
+            "lo": 38.0,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14921668277226996,
+          "len_frac": 0.7398913054113277
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 14
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "ST-854",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 40.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "rpm \u00d7100",
+          "factor": 100.0,
+          "decimals": 0
+        },
+        "value": 0.0,
+        "bands": [
+          {
+            "lo": 27.0,
+            "hi": 40.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.11513096235539153
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PT-254",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 600.0,
+          "major_step": 100.0,
+          "minor_per": 1,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 33.0,
+        "bands": [
+          {
+            "lo": 383.0,
+            "hi": 600.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.5701379092913712
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

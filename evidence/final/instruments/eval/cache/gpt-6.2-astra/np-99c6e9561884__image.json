@@ -1,0 +1,16 @@
+{
+  "task_id": "np-99c6e9561884",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"PT-363\",\"confidence\":1}",
+  "answer": "PT-363",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1028,
+  "output_tokens": 15,
+  "cost_usd": 0.008824,
+  "latency_s": 4.17,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

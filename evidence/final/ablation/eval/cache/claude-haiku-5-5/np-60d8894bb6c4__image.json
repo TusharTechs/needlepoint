@@ -1,0 +1,16 @@
+{
+  "task_id": "np-60d8894bb6c4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the bottom-left to 16 at the bottom-right, with 8 at top and 4 and 12 marked. The needle points toward upper-left, between 4 and 8, closer to... Let's estimate angles: 0 at about 225\u00b0 (bottom-left, measured standard), 8 at 90\u00b0 (top), 16 at about -45\u00b0 (bottom-right). Span is 270\u00b0 for 16 units, so 16.875\u00b0 per unit... actually 0 to 16 spans 270\u00b0, so 1 bar = 16.875\u00b0.\n\nNeedle tip at (317, 185) from center (512, 368): dx = -195, dy = 183 (up). Angle = atan2(183, -195) \u2248 180\u00b0 - 43.2\u00b0 = 136.8\u00b0.\n\nValue from top (90\u00b0): 8 at 90\u00b0, moving counterclockwise decreases value. Difference = 136.8 - 90 = 46.8\u00b0 \u2192 46.8/16.875 \u2248 2.77 units lower than 8 \u2192 \u2248 5.2.\n\n{\"answer\": 5.2, \"confidence\": 0.6}",
+  "answer": 5.2,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 352,
+  "cost_usd": 0.000293,
+  "latency_s": 2.45,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

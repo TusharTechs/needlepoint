@@ -1,0 +1,16 @@
+{
+  "task_id": "np-97b625f20e6d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The LT-974 gauge needle is not clearly visible; the gauge shows a scale 0.0 to 5.0 m with no visible needle pointing to a value. The center hub is present but no needle line is evident.\n\n{\"answer\": \"cannot determine\", \"confidence\": 0.3}",
+  "answer": "cannot determine",
+  "confidence": 0.3,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 93,
+  "cost_usd": 0.000164,
+  "latency_s": 1.16,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

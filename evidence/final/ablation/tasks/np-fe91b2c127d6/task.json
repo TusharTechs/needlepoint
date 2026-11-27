@@ -1,0 +1,7 @@
+{
+  "task_id": "np-fe91b2c127d6",
+  "image": "image.png",
+  "question": "What is the reading of JT-584, in kW?",
+  "answer_type": "number",
+  "unit": "kW"
+}

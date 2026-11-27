@@ -1,0 +1,16 @@
+{
+  "task_id": "np-662ba39696fe",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-583 gauge scale runs 0 to 16 bar with major ticks at 0, 4, 8, 12, 16. The needle points between 8 and 12... let's estimate: the needle is near the 8 mark, slightly to the left (toward 7.5). The 8 tick is at top; the needle is tilted slightly left of vertical, roughly 7.5 bar.\n\n{\"answer\": 7.5, \"confidence\": 0.6}",
+  "answer": 7.5,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 147,
+  "cost_usd": 0.000191,
+  "latency_s": 1.26,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

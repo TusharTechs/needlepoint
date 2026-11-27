@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6c3d99fe61ce",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"TT-443\", \"confidence\": 1.0}",
+  "answer": "TT-443",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 131,
+  "cost_usd": 0.00017,
+  "latency_s": 3.07,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

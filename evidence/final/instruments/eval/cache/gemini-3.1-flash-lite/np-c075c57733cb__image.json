@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c075c57733cb",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "```json\n{\"answer\": \"PT-273\", \"confidence\": 1.0}\n```",
+  "answer": "PT-273",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 134,
+  "cost_usd": 0.000171,
+  "latency_s": 7.68,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

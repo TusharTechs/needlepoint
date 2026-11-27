@@ -1,0 +1,16 @@
+{
+  "task_id": "np-440382c311ca",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "LT-750 is full to the top (~5.0 m), LT-832 at ~4.8 m, LT-398 at ~1.5 m. Highest is LT-750.\n\n{\"answer\": \"LT-750\", \"confidence\": 0.85}",
+  "answer": "LT-750",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1202,
+  "output_tokens": 79,
+  "cost_usd": 0.00016,
+  "latency_s": 1.43,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,183 @@
+{
+  "task_id": "np-e11e31efa9d6",
+  "op": "THRESH",
+  "trace": [
+    "READ JT-900 -> 6",
+    "in alarm band -> no"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000397
+  },
+  "spec_hash": "sha256:5cebbe4974861ae534f23fa781baf4b03340eca4ea86031cd177273875a7ab05",
+  "image_sha256": "6a6d8b1e40c0d2b0eaca5cd0068f1bd735710c5d808b7252352d245bd8ea8367",
+  "dhash": "3171f0c8c8e87132",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "JT-900": {
+      "ok": true,
+      "value": 6.004214305612252,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 1,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:270.0:5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10345339190680594
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": "np-fc8852dd6645"
+  },
+  "targets": [
+    "JT-900"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000397",
+    "seed": 20261206000397,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "JT-900",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 6.0,
+        "bands": [
+          {
+            "lo": 25.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10345339190680594
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-40565cf5dbfd",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge has 0.0 at lower-left (around 225\u00b0 from top going counterclockwise), and 1.6 at lower-right. The needle points toward the left, slightly above horizontal, at about 0.2-0.25 range.\n\nCenter at (512,368). Needle tip at about (247,333). Angle: dx=-265, dy=-35 (upward). Angle from positive x-axis: atan2(35,-265) \u2248 172.4\u00b0. The 0.2 tick is at (217,368) i.e., 180\u00b0. The 0.0 tick at (257,515): dx=-255, dy=-147 \u2192 angle \u2248 210\u00b0. The 0.4 tick at (257,220): dx=-255, dy=148 \u2192 angle \u2248 150\u00b0. So 0.4 MPa spans 60\u00b0, i.e., 150 deg per MPa. Needle at 172.4\u00b0: from 0.2 at 180\u00b0, difference 7.6\u00b0 \u2192 0.2 + 7.6/150 \u2248 0.2 + 0.05 = 0.25.\n\n{\"answer\": 0.25, \"confidence\": 0.8}",
+  "answer": 0.25,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 355,
+  "cost_usd": 0.000295,
+  "latency_s": 3.71,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

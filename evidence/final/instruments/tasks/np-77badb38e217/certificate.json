@@ -1,0 +1,195 @@
+{
+  "task_id": "np-77badb38e217",
+  "op": "ABSTAIN",
+  "trace": [
+    "PT-956 indicator absent -> cannot determine"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000392
+  },
+  "spec_hash": "sha256:f2a532b8a8a358e6b0ea83fc15e188a10fbec3aaa04ade76c82962464988b688",
+  "image_sha256": "a68b079b6a585247fe23dd8b7b8e1532544723aadd18d1fb50cd5bb493f39136",
+  "dhash": "a85151511119a0c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-956": {
+      "ok": true,
+      "value": null,
+      "alarm": null,
+      "reason": "no_reading"
+    }
+  },
+  "variation_signature": {
+    "op": "ABSTAIN",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 2,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.7469399492097138
+      },
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.5549919255428324
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-956"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000392",
+    "seed": 20261206000392,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "PT-794",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 1,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 6.0,
+        "bands": [
+          {
+            "lo": 111.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.7469399492097138
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PT-956",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 1,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": -0.9,
+        "bands": [
+          {
+            "lo": 2.0,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.5549919255428324
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": true
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

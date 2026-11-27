@@ -1,0 +1,264 @@
+{
+  "task_id": "np-1190c1c01385",
+  "op": "THRESH",
+  "trace": [
+    "READ ET-474 -> 68.3",
+    "in alarm band -> no"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000234
+  },
+  "spec_hash": "sha256:1d67a6a35ee91ac58d30576642cc15e60d5b139aac992fde2386ccdc3e80a9a1",
+  "image_sha256": "e3de4cb5b4f3254759ef073ae4b8863ef04fd4026886f1fae249de96cbf5e15e",
+  "dhash": "33b2b271333233b2",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "ET-474": {
+      "ok": true,
+      "value": 68.3,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 3,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.7006192059294445
+      },
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 14
+      },
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.7229760413691668
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-c3e4acfdecec",
+    "twin_of": null
+  },
+  "targets": [
+    "ET-474"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000234",
+    "seed": 20261206000234,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "TT-745",
+        "scale": {
+          "vmin": -20.0,
+          "vmax": 60.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 2
+        },
+        "value": -16.89,
+        "bands": [
+          {
+            "lo": 33.74,
+            "hi": 60.0
+          }
+        ],
+        "geom": {
+          "n_digits": 5
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.7006192059294445
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-293",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": -0.45,
+        "bands": [
+          {
+            "lo": 1.9,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14131384620262785,
+          "len_frac": 0.7671441712911673
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 14
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "ET-474",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 1,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 68.3,
+        "bands": [
+          {
+            "lo": 197.2,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.7229760413691668
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

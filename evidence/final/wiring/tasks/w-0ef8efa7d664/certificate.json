@@ -1,0 +1,211 @@
+{
+  "task_id": "w-0ef8efa7d664",
+  "op": "TRACE",
+  "family": "wiring",
+  "trace": [
+    "follow L4 -> R2"
+  ],
+  "generator": {
+    "version": "0.2.0",
+    "seed": 20261208000063
+  },
+  "spec_hash": "sha256:e6d0edfe185d2156eeeae1633e8845733cffc9c83f930d681ff3093b471e613f",
+  "image_sha256": "483b82859011ef28b60a882710fdc4598cb277c1f8ef7d912599a8dcc66e537c",
+  "gates": {
+    "W1_crossing_angle": {
+      "pass": true,
+      "detail": "min crossing 115.5 deg"
+    },
+    "W2_image_tracer": {
+      "pass": true,
+      "detail": "tracer R2 vs R2"
+    },
+    "W3_legibility": {
+      "pass": true,
+      "detail": "labels 16px bold, contrast > 10:1 (fixed design)"
+    },
+    "W4_leak": {
+      "pass": true,
+      "detail": "no leak"
+    }
+  },
+  "tracer_full_agreement": true,
+  "variation_signature": {
+    "op": "TRACE",
+    "family": "wiring",
+    "difficulty": 4,
+    "n_wires": 10,
+    "shuffle_cols": 11,
+    "max_jump": 1,
+    "crossings_total": 22,
+    "crossings_on_query_wire": 8
+  },
+  "targets": [],
+  "spec": {
+    "seed": 20261208000063,
+    "n": 10,
+    "cols": 11,
+    "jump": 1,
+    "slots": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        6,
+        8,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7,
+        9
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        8,
+        7,
+        9
+      ],
+      [
+        1,
+        0,
+        2,
+        4,
+        3,
+        6,
+        5,
+        9,
+        7,
+        8
+      ],
+      [
+        2,
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9,
+        8,
+        7
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        5,
+        4,
+        7,
+        8,
+        9,
+        6
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        6,
+        4,
+        8,
+        7,
+        9,
+        5
+      ],
+      [
+        3,
+        0,
+        2,
+        1,
+        5,
+        4,
+        7,
+        8,
+        9,
+        6
+      ],
+      [
+        2,
+        1,
+        3,
+        0,
+        6,
+        4,
+        8,
+        7,
+        9,
+        5
+      ],
+      [
+        2,
+        0,
+        3,
+        1,
+        7,
+        5,
+        8,
+        6,
+        9,
+        4
+      ],
+      [
+        2,
+        0,
+        4,
+        1,
+        8,
+        5,
+        7,
+        6,
+        9,
+        3
+      ]
+    ],
+    "query": 3,
+    "palette": "mono",
+    "stroke": 4
+  }
+}

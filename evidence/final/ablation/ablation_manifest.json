@@ -1,0 +1,407 @@
+{
+  "seed": 20261209,
+  "triples": [
+    {
+      "base": "np-4a23760306f4",
+      "surface": "np-916bd41e0898",
+      "structure": "np-29805bf47933"
+    },
+    {
+      "base": "np-f929ab0c901c",
+      "surface": "np-1a030b8ea980",
+      "structure": "np-45e66ac17626"
+    },
+    {
+      "base": "np-a973f061b8d2",
+      "surface": "np-0b1388f4a068",
+      "structure": "np-7e02f58052d6"
+    },
+    {
+      "base": "np-7a136dd7d34a",
+      "surface": "np-0248d794e45f",
+      "structure": "np-865a37e0e06a"
+    },
+    {
+      "base": "np-d8a59113985d",
+      "surface": "np-7f2b4839cf37",
+      "structure": "np-e8805244797a"
+    },
+    {
+      "base": "np-e6cdf4c0a8f2",
+      "surface": "np-ee043d5e3c16",
+      "structure": "np-633fbaa665aa"
+    },
+    {
+      "base": "np-6c816b0acf37",
+      "surface": "np-be8884fb71d0",
+      "structure": "np-ae6cd2a679aa"
+    },
+    {
+      "base": "np-66a86b9220f2",
+      "surface": "np-f57a88e50038",
+      "structure": "np-7657e1d6ca1d"
+    },
+    {
+      "base": "np-988ce28b63cf",
+      "surface": "np-3752fdb2d9f7",
+      "structure": "np-59f75f6baaf2"
+    },
+    {
+      "base": "np-afc8cbf4e019",
+      "surface": "np-6a6872c3b7ce",
+      "structure": "np-66162eb89a64"
+    },
+    {
+      "base": "np-30f63ec431ff",
+      "surface": "np-bd66ce0f0b02",
+      "structure": "np-2c6d9fce33f0"
+    },
+    {
+      "base": "np-047a1202d132",
+      "surface": "np-1bfc17d8c598",
+      "structure": "np-739caffbed28"
+    },
+    {
+      "base": "np-9f106d62ce46",
+      "surface": "np-ff52c7e3b1f2",
+      "structure": "np-a3f793fafc9f"
+    },
+    {
+      "base": "np-b0e6e7a734a3",
+      "surface": "np-748190769176",
+      "structure": "np-3c1a0bbb9e90"
+    },
+    {
+      "base": "np-1d864482f4bd",
+      "surface": "np-98d3590dc62d",
+      "structure": "np-84b62042524a"
+    },
+    {
+      "base": "np-45b181451e62",
+      "surface": "np-8cf6c70344a6",
+      "structure": "np-bb505def650e"
+    },
+    {
+      "base": "np-5d0d28ed2e86",
+      "surface": "np-24cb0af8e13f",
+      "structure": "np-54092c738b0f"
+    },
+    {
+      "base": "np-e74626da1b84",
+      "surface": "np-a6ad4662606e",
+      "structure": "np-af608192f6ce"
+    },
+    {
+      "base": "np-d70c93540b00",
+      "surface": "np-cd50fd7136fd",
+      "structure": "np-a40ae0406eab"
+    },
+    {
+      "base": "np-b208334039df",
+      "surface": "np-54dcb44c55cb",
+      "structure": "np-8ca6cffbad5a"
+    },
+    {
+      "base": "np-817fd98eb278",
+      "surface": "np-689a2e30dccd",
+      "structure": "np-22f03df00a8b"
+    },
+    {
+      "base": "np-a8ab13ac31d6",
+      "surface": "np-97def140eee5",
+      "structure": "np-bd60e68aaeba"
+    },
+    {
+      "base": "np-71f661fce4bc",
+      "surface": "np-a07225cb393c",
+      "structure": "np-ba0bdc0b3abb"
+    },
+    {
+      "base": "np-8beaf3485b38",
+      "surface": "np-316901e30886",
+      "structure": "np-6ba3459def3c"
+    },
+    {
+      "base": "np-d4e6dd09071f",
+      "surface": "np-45f6aa119dcc",
+      "structure": "np-d34618266ff8"
+    },
+    {
+      "base": "np-c8035e083c43",
+      "surface": "np-a5763590b1a6",
+      "structure": "np-cf28d09a1e95"
+    },
+    {
+      "base": "np-3945948b962e",
+      "surface": "np-44896ea7c9b3",
+      "structure": "np-5c4cc41839b2"
+    },
+    {
+      "base": "np-f1996671631a",
+      "surface": "np-ac85c89c8595",
+      "structure": "np-3873f475580a"
+    },
+    {
+      "base": "np-c671972a510e",
+      "surface": "np-405cf84eb9b0",
+      "structure": "np-248bec5c67af"
+    },
+    {
+      "base": "np-3a1cd6d0cd0f",
+      "surface": "np-c2fcb6c4d16b",
+      "structure": "np-fe91b2c127d6"
+    },
+    {
+      "base": "np-0fea31112630",
+      "surface": "np-2954a7aedf1e",
+      "structure": "np-33eb2669c6bc"
+    },
+    {
+      "base": "np-b0379f7f804c",
+      "surface": "np-54f02b6764e3",
+      "structure": "np-5b924d982168"
+    },
+    {
+      "base": "np-0124e5481cbf",
+      "surface": "np-569d4750e491",
+      "structure": "np-1eb97da18b78"
+    },
+    {
+      "base": "np-bc0c1ad2b128",
+      "surface": "np-6980299085ba",
+      "structure": "np-26f0bbbdf41e"
+    },
+    {
+      "base": "np-04a45cb6a8d1",
+      "surface": "np-cf3c2e2ee8b5",
+      "structure": "np-4438c99fd312"
+    },
+    {
+      "base": "np-40565cf5dbfd",
+      "surface": "np-dc5ca54b34b9",
+      "structure": "np-cf958a3f94e5"
+    },
+    {
+      "base": "np-bdf3aea345da",
+      "surface": "np-40b01bc5591b",
+      "structure": "np-e6ea444ac8d1"
+    },
+    {
+      "base": "np-571098e7908e",
+      "surface": "np-3411d85d80bb",
+      "structure": "np-f1674d5f3822"
+    },
+    {
+      "base": "np-e53b15ae646e",
+      "surface": "np-9cdffd6e4473",
+      "structure": "np-3b9595bc4b4c"
+    },
+    {
+      "base": "np-77b5a21f557f",
+      "surface": "np-665921cd098e",
+      "structure": "np-7a68076c5b30"
+    },
+    {
+      "base": "np-cd9e8a0a9dc0",
+      "surface": "np-4eb8837c48a3",
+      "structure": "np-70412937727d"
+    },
+    {
+      "base": "np-7e92f654efd0",
+      "surface": "np-cb39b621c80e",
+      "structure": "np-0f3f9a720573"
+    },
+    {
+      "base": "np-ebe7b6783034",
+      "surface": "np-5eb08be2ce4c",
+      "structure": "np-4937652adfb0"
+    },
+    {
+      "base": "np-3d8bc069884c",
+      "surface": "np-fbaea7fb9053",
+      "structure": "np-60d8894bb6c4"
+    },
+    {
+      "base": "np-ea6288d9c26a",
+      "surface": "np-0d7fa48e3e12",
+      "structure": "np-44496da1471d"
+    },
+    {
+      "base": "np-18109680d1a5",
+      "surface": "np-babaf9beb37b",
+      "structure": "np-48d3008d69bb"
+    },
+    {
+      "base": "np-145e557f2edf",
+      "surface": "np-51ac90de5425",
+      "structure": "np-5124c909e8bc"
+    },
+    {
+      "base": "np-5d9237fe3514",
+      "surface": "np-b4892db67ab5",
+      "structure": "np-c911f8bb5b9e"
+    },
+    {
+      "base": "np-cd729a0a3414",
+      "surface": "np-4c2f2e9c5b8a",
+      "structure": "np-626cd88b93c4"
+    },
+    {
+      "base": "np-cf4a65b539de",
+      "surface": "np-bac78efda813",
+      "structure": "np-d520776c1788"
+    },
+    {
+      "base": "np-d77684dabed8",
+      "surface": "np-6258724ced48",
+      "structure": "np-c2c1b45d547a"
+    },
+    {
+      "base": "np-4dd4eb1e0db3",
+      "surface": "np-38d79da54e1d",
+      "structure": "np-1560de58c6f5"
+    },
+    {
+      "base": "np-d9bfbab44445",
+      "surface": "np-bcaffc5f601b",
+      "structure": "np-4e78e5f67bfa"
+    },
+    {
+      "base": "np-8ff587942ed5",
+      "surface": "np-330a85712d19",
+      "structure": "np-836e950db4dc"
+    },
+    {
+      "base": "np-14185ffc0fc3",
+      "surface": "np-9014364a5286",
+      "structure": "np-404f60e1bc7d"
+    },
+    {
+      "base": "np-c58ba97a5a2b",
+      "surface": "np-accebeb7056f",
+      "structure": "np-2c161c3f644d"
+    },
+    {
+      "base": "np-f7763189f8ba",
+      "surface": "np-c9b28171fbff",
+      "structure": "np-c8f674d215b4"
+    },
+    {
+      "base": "np-f5c14fb2d61c",
+      "surface": "np-aa583d9064d4",
+      "structure": "np-08916dc0cb59"
+    },
+    {
+      "base": "np-1fbaf1198526",
+      "surface": "np-bed8a88df46b",
+      "structure": "np-86b80497eaa2"
+    },
+    {
+      "base": "np-cef67194b4dd",
+      "surface": "np-dbd71849b09e",
+      "structure": "np-c089373bdeb2"
+    },
+    {
+      "base": "np-6b4214998570",
+      "surface": "np-89e4d1ce2daf",
+      "structure": "np-24b3ff3de860"
+    },
+    {
+      "base": "np-d855ef4e1087",
+      "surface": "np-3eb55c2c266d",
+      "structure": "np-b7454e5c61ed"
+    },
+    {
+      "base": "np-1cf21f0ea98d",
+      "surface": "np-33a8ba5d2a8b",
+      "structure": "np-0ed3e1ea7184"
+    },
+    {
+      "base": "np-58ce6d0417b8",
+      "surface": "np-bac0b6a5cacf",
+      "structure": "np-57d5644cfecf"
+    },
+    {
+      "base": "np-6b0ee9c09989",
+      "surface": "np-4ddd9bc2ee1e",
+      "structure": "np-f8e2ce2c8210"
+    },
+    {
+      "base": "np-fd4d9af7f61e",
+      "surface": "np-d6b6fa737da2",
+      "structure": "np-6088dc3da4f1"
+    },
+    {
+      "base": "np-a4dcd1687afc",
+      "surface": "np-89e2edd2d01c",
+      "structure": "np-9b059b9a5000"
+    },
+    {
+      "base": "np-22bd027f2365",
+      "surface": "np-8839281b4385",
+      "structure": "np-857af4ecc44d"
+    },
+    {
+      "base": "np-746b916ab605",
+      "surface": "np-5fff0e70d972",
+      "structure": "np-03d41fe60d87"
+    },
+    {
+      "base": "np-940843d9ffca",
+      "surface": "np-c1757f97c50c",
+      "structure": "np-04e2ad8680d2"
+    },
+    {
+      "base": "np-ff423a98ca47",
+      "surface": "np-33c0d7c52e18",
+      "structure": "np-7249530432b5"
+    },
+    {
+      "base": "np-25681167c915",
+      "surface": "np-2857f5c7858d",
+      "structure": "np-a003f387beef"
+    },
+    {
+      "base": "np-601c8d67e10c",
+      "surface": "np-287fb3b9ca13",
+      "structure": "np-5f9d33a64c31"
+    },
+    {
+      "base": "np-71d571877500",
+      "surface": "np-9e2372258d39",
+      "structure": "np-1f6ab2abceba"
+    },
+    {
+      "base": "np-52eae69fd067",
+      "surface": "np-a871f5b6fa95",
+      "structure": "np-4d94fe4687b2"
+    },
+    {
+      "base": "np-94472daebdbf",
+      "surface": "np-3e2a4080a4c2",
+      "structure": "np-ec5d2a73ffa2"
+    },
+    {
+      "base": "np-fb59edccbb6c",
+      "surface": "np-5a59f39ec33f",
+      "structure": "np-4ae9d4b39336"
+    },
+    {
+      "base": "np-5a5d8e2c142e",
+      "surface": "np-2fe5b38a23eb",
+      "structure": "np-aae99f7b7896"
+    },
+    {
+      "base": "np-9938ef786fb7",
+      "surface": "np-9744b2454457",
+      "structure": "np-aa0f9c374fdf"
+    },
+    {
+      "base": "np-1838d38d2590",
+      "surface": "np-614c5305a1a0",
+      "structure": "np-496bc24fb5e2"
+    }
+  ],
+  "n": 80,
+  "candidates": 95
+}

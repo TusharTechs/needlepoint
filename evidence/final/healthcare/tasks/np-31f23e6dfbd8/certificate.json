@@ -1,0 +1,251 @@
+{
+  "task_id": "np-31f23e6dfbd8",
+  "op": "THRESH",
+  "trace": [
+    "READ SUCTION-962 -> -55",
+    "in alarm band -> no"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000034
+  },
+  "spec_hash": "sha256:be17f437ac30327ff0dc39dd524fbac5134c502e46e5ffe668c93a264dac6877",
+  "image_sha256": "1657e103a413a908a95fa13ba0f0b6c0a222660fc434382e209ce9201c0f8482",
+  "dhash": "838c8cca8aac84c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "SUCTION-962": {
+      "ok": true,
+      "value": -54.82118703011789,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "healthcare",
+    "difficulty": 2,
+    "n_instruments": 2,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::2:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "styles": [
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 14
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10585227794791009
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-12da67b20872",
+    "twin_of": null
+  },
+  "targets": [
+    "SUCTION-962"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000034",
+    "seed": 20261207000034,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "SUCTION-962",
+        "scale": {
+          "vmin": -100.0,
+          "vmax": 0.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": -55.0,
+        "bands": [
+          {
+            "lo": -30.0,
+            "hi": 0.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1317701014474689,
+          "len_frac": 0.743804432300034
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 14
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "O2 CYL E",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 250.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 210.0,
+        "bands": [
+          {
+            "lo": 170.0,
+            "hi": 250.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10585227794791009
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

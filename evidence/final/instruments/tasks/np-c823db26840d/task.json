@@ -1,0 +1,7 @@
+{
+  "task_id": "np-c823db26840d",
+  "image": "image.png",
+  "question": "Is FT-974 currently in its alarm range? (The alarm range is the red zone on analog instruments, or at/above the printed ALARM LIMIT on digital displays.) Answer yes or no.",
+  "answer_type": "yesno",
+  "unit": ""
+}

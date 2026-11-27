@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3a10630c32ce",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The O2 CYL A gauge has scale 0 to 250 bar with labels at 0, 50, 100, 150, 200, 250. The needle points from center toward lower-left, near the 0 mark but slightly above. The needle angle: center at (259,556), tip at about (145,605). The 0 mark is at about (170,645) and 250 at (347,645). Angle of needle: dx=-114, dy=49 (downward). Angle below horizontal-left: atan(49/114)\u224823\u00b0. The 0 mark: dx=-89, dy=89 \u2192 45\u00b0 below horizontal. 250 mark: dx=88, dy=89 \u2192 45\u00b0 below horizontal on right. Total sweep 270\u00b0, from -225\u00b0 to +45\u00b0 going... Full span is 270\u00b0, so the 0 at 225\u00b0 (lower-left), 250 at -45\u00b0 (lower-right). Needle at 180+23=203\u00b0 in standard orientation, i.e., 22\u00b0 past 0 clockwise... Fraction: (225-203)/270 \u2248 22/270 \u2248 0.081 \u2192 0.081\u00d7250 \u2248 20 bar.\n\n{\"answer\": 20, \"confidence\": 0.6}",
+  "answer": 20,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1177,
+  "output_tokens": 377,
+  "cost_usd": 0.000306,
+  "latency_s": 2.44,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

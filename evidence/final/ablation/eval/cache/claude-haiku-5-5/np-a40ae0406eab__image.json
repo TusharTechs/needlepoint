@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a40ae0406eab",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points left of zero, slightly above the -0.5 mark. The -0.5 tick is at approximately (272,415) direction from center (512,367)... the needle tip at (246,387). Angle of needle: dx=-266, dy=20 (downward). The -0.5 label region direction: tick at (223,424) outer and (272,415) inner: direction from center to (248,420): dx=-264, dy=53. Needle is at dx=-266, dy=20, so slightly above -0.5 tick. Scale: 0 at (287,256)-ish tick direction from center: dx=-225, dy=-111 (tick at 240,256 to 285,273; mid ~(262,265)): dx=-250, dy=-102. Angle of 0 vs -0.5: 0 at angle ~ atan2(-102,-250) \u2248 202\u00b0 (in standard screen terms), -0.5 at atan2(53,-264) \u2248 169\u00b0. So 0.5 bar \u2248 33\u00b0, 1 bar \u2248 66\u00b0... Needle angle atan2(20,-266) \u2248 176\u00b0. From -0.5 (169\u00b0) difference 7\u00b0 \u2192 \u2248 0.11 bar. Value \u2248 -0.5 + 0.106 \u2248 -0.39.\n\n{\"answer\": -0.4, \"confidence\": 0.6}",
+  "answer": -0.4,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 435,
+  "cost_usd": 0.000335,
+  "latency_s": 3.41,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

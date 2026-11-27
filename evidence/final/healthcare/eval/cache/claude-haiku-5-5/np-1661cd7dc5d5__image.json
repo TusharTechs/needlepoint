@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1661cd7dc5d5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "O2 CYL B gauge needle points at about 105 kgf/cm\u00b2, which is below the red zone starting around 165-170. Not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.93}",
+  "answer": "no",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1226,
+  "output_tokens": 68,
+  "cost_usd": 0.000157,
+  "latency_s": 0.91,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

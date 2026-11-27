@@ -1,0 +1,16 @@
+{
+  "task_id": "np-405cf84eb9b0",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 50 and 60, closer to 50. The scale: 50 at approximately angle position; 60 at the right end. The needle tip is near the 50 tick region, slightly past it. Estimating ~52.\n\n{\"answer\": 52, \"confidence\": 0.6}",
+  "answer": 52,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 91,
+  "cost_usd": 0.000163,
+  "latency_s": 1.09,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

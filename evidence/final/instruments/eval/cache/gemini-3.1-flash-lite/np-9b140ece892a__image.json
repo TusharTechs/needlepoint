@@ -1,0 +1,16 @@
+{
+  "task_id": "np-9b140ece892a",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"PT-318\", \"confidence\": 1.0}",
+  "answer": "PT-318",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1179,
+  "output_tokens": 173,
+  "cost_usd": 0.000187,
+  "latency_s": 2.25,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

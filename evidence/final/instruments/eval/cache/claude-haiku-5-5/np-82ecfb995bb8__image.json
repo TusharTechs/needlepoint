@@ -1,0 +1,16 @@
+{
+  "task_id": "np-82ecfb995bb8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-207 is an analog bar gauge ranging -1.0 to 3.0 bar. The red zones are at the top (above ~2.0) and bottom (below ~0.0). The fill level appears at the bottom near -1.0, which is the lowest point, and the bottom red zone starts around 0.0 and extends down. The fill (blue line) is at about -1.0, which is within the red lower zone.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 153,
+  "cost_usd": 0.000199,
+  "latency_s": 1.45,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

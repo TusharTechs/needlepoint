@@ -1,0 +1,58 @@
+{
+  "claude-haiku-5-5": {
+    "n_triples": 80,
+    "acc_base": [
+      0.825,
+      0.7274,
+      0.8928
+    ],
+    "acc_surface": [
+      0.7875,
+      0.6858,
+      0.8629
+    ],
+    "acc_structure": [
+      0.775,
+      0.6721,
+      0.8527
+    ],
+    "correctness_flip_rate_surface": [
+      0.2625,
+      0.1786,
+      0.3682
+    ],
+    "correctness_flip_rate_structure": [
+      0.3,
+      0.2106,
+      0.4077
+    ]
+  },
+  "gpt-6-luna": {
+    "n_triples": 80,
+    "acc_base": [
+      0.9625,
+      0.8955,
+      0.9872
+    ],
+    "acc_surface": [
+      0.9375,
+      0.8619,
+      0.973
+    ],
+    "acc_structure": [
+      0.9125,
+      0.8302,
+      0.957
+    ],
+    "correctness_flip_rate_surface": [
+      0.1,
+      0.0515,
+      0.1851
+    ],
+    "correctness_flip_rate_structure": [
+      0.125,
+      0.0693,
+      0.215
+    ]
+  }
+}

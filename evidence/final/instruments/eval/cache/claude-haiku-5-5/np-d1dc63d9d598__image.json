@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d1dc63d9d598",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-116 shows a reading around 4 L/min (teal bar near bottom), with the red alarm zone marked near the top (around 40-50 range). The bar is well below the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.93}",
+  "answer": "no",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 81,
+  "cost_usd": 0.000163,
+  "latency_s": 1.09,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-93aa8c093ad1",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-815 is an analog vertical bar gauge with a red marker at around 48-50 L/min region. The red bar on the scale spans from about 42 to 50 (it's the alarm indicator marker placed at the top). The current value (purple fill) reaches about 41. The red marker starts at about 42 and goes to 50, so the current value of ~41 is just below the alarm range.\n\n{\"answer\": \"no\", \"confidence\": 0.7}",
+  "answer": "no",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 144,
+  "cost_usd": 0.000194,
+  "latency_s": 1.48,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0d7fa48e3e12",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 30 at lower-left, 50, 70, 90, 110, 130 at top, 150, 170, 190, 210, 230 at lower-right. The needle points between 30 and 50 region... Let's estimate angles. Center at (512,368). Needle tip at about (270,478). Direction: dx=-242, dy=110 (down). Angle below horizontal-left: atan(110/242)\u224824.4\u00b0.\n\nScale: 130 at top (90\u00b0 up). 30 at (303,576): dx=-209, dy=208 \u2192 angle below horizontal-left 45\u00b0. So 30 at -45\u00b0 from horizontal left-ish... Let's use angle measured from the upward vertical: 130 at 0\u00b0. 30 at position angle: dx=-209, dy=208 down \u2192 angle from up = 180+45=225\u00b0 clockwise... Let's define \u03b8 clockwise from top: 130\u21920\u00b0, 30\u2192 -225\u00b0\u2261135\u00b0 counterclockwise... Use 230 at (720,575): dx=208, dy=207 \u2192 clockwise from top = 135\u00b0. So 230 at +135\u00b0, 30 at -135\u00b0. Span 270\u00b0 for 200\u00b0F \u2192 1.35\u00b0/\u00b0F.\n\nNeedle: dx=-242, dy=110 down. Clockwise angle from top: direction is left-down. Angle from top clockwise = 270\u00b0 \u2212 24.4\u00b0 = 245.6\u00b0 \u2261 -114.4\u00b0. Value = 130 + (-114.4)/1.35 = 130 \u2212 84.7 \u2248 45.3.\n\n{\"answer\": 45, \"confidence\": 0.8}",
+  "answer": 45,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 505,
+  "cost_usd": 0.00037,
+  "latency_s": 3.17,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

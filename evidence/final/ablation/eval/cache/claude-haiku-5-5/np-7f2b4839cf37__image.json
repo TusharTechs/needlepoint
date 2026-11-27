@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7f2b4839cf37",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left to 600 at the lower-right, with 300 at the top. The needle points slightly right of vertical, between 300 and 400. The 300 tick is at top (vertical), and 400 is at about 60\u00b0 clockwise from top... Let's estimate: the needle angle from vertical is about atan((558-512)/(370-105)) \u2248 atan(46/265) \u2248 9.8\u00b0. Each 100 kPa spans about 45\u00b0 (0 at -135\u00b0... 600 at +135\u00b0, so 270\u00b0 over 600 \u2192 0.45\u00b0/kPa... actually 100 kPa = 45\u00b0). So 9.8\u00b0 corresponds to about 22 kPa above 300, giving ~322.\n\n{\"answer\": 322, \"confidence\": 0.6}",
+  "answer": 322,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 253,
+  "cost_usd": 0.000244,
+  "latency_s": 2.14,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

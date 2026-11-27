@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e68a2f1741c8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-149 gauge needle points at about 5.3 bar on the scale (between 5 and 6, near 5), while the red zone starts around 10 bar. So not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.93}",
+  "answer": "no",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 79,
+  "cost_usd": 0.000162,
+  "latency_s": 1.09,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-40b01bc5591b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (around 180\u00b0 position) to 120 at the right end (about 0\u00b0 position), spanning 270\u00b0? Let's check: 0 at left horizontal, 120 at right horizontal, so the arc is 180\u00b0 across the top? The 0 tick is at the left horizontal (y=367) and 120 tick at right horizontal (y=367), so the sweep is 180\u00b0 over the top. Center at (512,367). Major ticks: 0 at 180\u00b0, 40 at ~ 180-60=120\u00b0 from standard... 120 units over 180\u00b0 means 1.5\u00b0 per unit.\n\nNeedle tip at (766,222). Vector: dx=254, dy=145 (upward). Angle from positive x-axis = atan(145/254) \u2248 29.7\u00b0. Measured from left (180\u00b0): 180\u221229.7 = 150.3\u00b0 from the 0 end. Value = 150.3/1.5 \u2248 100.2.\n\nCheck with 80 tick at (634,156): dx=122, dy=211, angle=60\u00b0, from left 120\u00b0, value 80. Consistent.\n\n{\"answer\": 100, \"confidence\": 0.85}",
+  "answer": 100,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 363,
+  "cost_usd": 0.000299,
+  "latency_s": 2.48,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d1c89ad9a937",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"PT-595\", \"confidence\": 1.0}",
+  "answer": "PT-595",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 157,
+  "cost_usd": 0.00018,
+  "latency_s": 2.46,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

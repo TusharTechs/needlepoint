@@ -1,0 +1,361 @@
+{
+  "task_id": "np-671a46e1ce73",
+  "op": "ABSTAIN",
+  "trace": [
+    "FT-426 indicator absent -> cannot determine"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000253
+  },
+  "spec_hash": "sha256:25e657117c52cdb5e3f2dc8fca3ce573bf9c2bbc99defb7e2bed5c8c5075436d",
+  "image_sha256": "a5d047df02bd2303de319a08f80541c9f6dc23b15eaaa2a786f9a5a4e0673b2d",
+  "dhash": "cccccccc333333c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "FT-426": {
+      "ok": true,
+      "value": null,
+      "alarm": null,
+      "reason": "no_reading"
+    }
+  },
+  "variation_signature": {
+    "op": "ABSTAIN",
+    "profile": "industrial",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          22,
+          22,
+          22
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.10502797875578891
+      },
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.09707141067684821
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.7072518489434467
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.6192701070686722
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "FT-426"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000253",
+    "seed": 20261206000253,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "ST-487",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 8.0,
+          "major_step": 1.0,
+          "minor_per": 2,
+          "unit": "rpm \u00d71000",
+          "factor": 1000.0,
+          "decimals": 0
+        },
+        "value": 5.75,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 1.5
+          },
+          {
+            "lo": 7.0,
+            "hi": 8.0
+          }
+        ],
+        "geom": {
+          "sweep": 270.0,
+          "start": 225.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            22,
+            22,
+            22
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.10502797875578891
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "TT-909",
+        "scale": {
+          "vmin": 30.0,
+          "vmax": 230.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "\u00b0F",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 195.0,
+        "bands": [
+          {
+            "lo": 30.0,
+            "hi": 75.0
+          },
+          {
+            "lo": 185.0,
+            "hi": 230.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 2,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.09707141067684821
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "FT-426",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "m\u00b3/h",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 36.7,
+        "bands": [
+          {
+            "lo": 62.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.7072518489434467
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": true
+      },
+      {
+        "kind": "digital",
+        "tag": "TT-575",
+        "scale": {
+          "vmin": -20.0,
+          "vmax": 60.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 55.9,
+        "bands": [
+          {
+            "lo": 39.7,
+            "hi": 60.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.6192701070686722
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

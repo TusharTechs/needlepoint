@@ -1,0 +1,16 @@
+{
+  "task_id": "np-35d03f51c53a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "LT-782 needle points at about 42%, far from the red zone which is around 90-100.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 49,
+  "cost_usd": 0.000147,
+  "latency_s": 0.82,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

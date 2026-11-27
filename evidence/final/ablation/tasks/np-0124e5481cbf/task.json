@@ -1,0 +1,7 @@
+{
+  "task_id": "np-0124e5481cbf",
+  "image": "image.png",
+  "question": "What is the reading of PT-912, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

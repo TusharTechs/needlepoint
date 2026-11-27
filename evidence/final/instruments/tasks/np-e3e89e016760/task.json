@@ -1,0 +1,7 @@
+{
+  "task_id": "np-e3e89e016760",
+  "image": "image.png",
+  "question": "What is the reading of FT-760 minus the reading of FT-147, in m\u00b3/h?",
+  "answer_type": "number",
+  "unit": "m\u00b3/h"
+}

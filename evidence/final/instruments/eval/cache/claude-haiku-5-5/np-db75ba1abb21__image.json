@@ -1,0 +1,16 @@
+{
+  "task_id": "np-db75ba1abb21",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-835 fill reaches about 2.15 bar, while PT-375 reaches about 1.65 bar. So PT-835 is higher.\n\n{\"answer\": \"PT-835\", \"confidence\": 0.95}",
+  "answer": "PT-835",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 71,
+  "cost_usd": 0.000155,
+  "latency_s": 0.83,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

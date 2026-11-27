@@ -1,0 +1,16 @@
+{
+  "task_id": "np-cb39b621c80e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge has labels: -20 at lower left, 0 at left, 20 at top, 40 at right, 60 at lower right. Major ticks appear every 10 units with minor ticks between? Let's check: between 0 and 20 at top there's a tick at ~10 (the tick at upper-left ~ at 10 position?). Ticks: 20 at top (512,73). 0 at left (around 227-275, 291-305 tick). Between them there are ticks at (332,133)-(363,172) which is major-looking, and (417,89)-(426,115) minor. So spacing: 20 at top, 10 at ~(363,172)? Angle from center (512,368): top tick at angle 90\u00b0. Tick at (363,172): dx=-149, dy=196, angle \u2248 127\u00b0. Tick at (417,89): dx=-95, dy=279, angle \u2248 109\u00b0. So ticks every ~18\u00b0 \u2192 10 units per ~18\u00b0? Check 0 at (250,291)-ish: dx=-262, dy=77 \u2192 angle \u2248 164\u00b0. From 90\u00b0 (20) to 164\u00b0 is 74\u00b0, for 20 units \u2192 3.7\u00b0/unit... inconsistent; likely 0 tick at (250,291) with angle 164\u00b0, 20 at 90\u00b0: 20 units per 74\u00b0 \u2192 27\u00b0 per 10 units? Then tick at 127\u00b0 = 20 - (37/3.7)=10. Yes, 10 at 127\u00b0.\n\nNeedle tip at (385,133): dx=-127, dy=235, angle \u2248 118\u00b0. Value = 20 - (118-90)/3.7 \u2248 20 - 7.6 \u2248 12.4.\n\n{\"answer\": 12.4, \"confidence\": 0.6}",
+  "answer": 12.4,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 556,
+  "cost_usd": 0.000395,
+  "latency_s": 3.37,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

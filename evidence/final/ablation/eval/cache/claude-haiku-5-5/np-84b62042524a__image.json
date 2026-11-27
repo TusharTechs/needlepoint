@@ -1,0 +1,16 @@
+{
+  "task_id": "np-84b62042524a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge has major ticks labeled 30, 70, 110, 150, 190, 230 spaced 40 apart, with minor ticks between (each major interval divided into 4 subdivisions of 10).\n\nThe needle points between 150 and 190, at roughly 1/4 of the way from 150 toward 190... Let's estimate the angle. Center at (512, 368). Needle tip at (687, 169): dx=175, dy=-199, angle from vertical-up \u2248 atan2(175,199) \u2248 41.3\u00b0 clockwise from top.\n\nThe 150 tick is at (613,135) relative: dx=101, dy=-233 \u2192 angle \u2248 23.4\u00b0. The 190 tick at (757,368): dx=245, dy=0 \u2192 90\u00b0. So 40\u00b0F spans 66.6\u00b0, i.e., 1.665\u00b0 per \u00b0F. Needle at 41.3\u00b0: (41.3\u221223.4)/1.665 \u2248 10.7 \u2192 150+10.7 \u2248 161.\n\n{\"answer\": 161, \"confidence\": 0.7}",
+  "answer": 161,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 341,
+  "cost_usd": 0.000288,
+  "latency_s": 2.37,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

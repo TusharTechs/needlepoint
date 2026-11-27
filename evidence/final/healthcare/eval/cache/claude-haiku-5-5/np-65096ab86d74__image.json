@@ -1,0 +1,16 @@
+{
+  "task_id": "np-65096ab86d74",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "O2 CYL B gauge needle points at about 175 (between 175 and 200 region? needle at ~177). Red zone starts around 165 on that gauge (red arc from ~160 to 200). Needle at ~177 is within red zone.\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1226,
+  "output_tokens": 100,
+  "cost_usd": 0.000173,
+  "latency_s": 1.12,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,254 @@
+{
+  "task_id": "np-f9fbe3a6213f",
+  "op": "READ",
+  "trace": [
+    "READ LT-863 -> 82.5 %"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000135
+  },
+  "spec_hash": "sha256:d0116178bcc5ffa7d84d0f8105e38aaea0cf01216d11c8281e8ae8f0308180ec",
+  "image_sha256": "8adfd4eaee82dfafb5a77f805b266d8ff25fede21bd222df92f5f3062faaa844",
+  "dhash": "838cccca8cac84c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "LT-863": {
+      "ok": true,
+      "value": 82.5749682116192,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "industrial",
+    "difficulty": 2,
+    "n_instruments": 2,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:300.0:2:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "styles": [
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 13
+      },
+      {
+        "face": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.10596911796831185
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "LT-863"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000135",
+    "seed": 20261206000135,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      62,
+      66,
+      72
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "ST-740",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 8.0,
+          "major_step": 1.0,
+          "minor_per": 2,
+          "unit": "rpm \u00d71000",
+          "factor": 1000.0,
+          "decimals": 0
+        },
+        "value": 3.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 1.0
+          },
+          {
+            "lo": 7.0,
+            "hi": 8.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.14253302734163106,
+          "len_frac": 0.7789875015441914
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 13
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "LT-863",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 2,
+          "unit": "%",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 82.5,
+        "bands": [
+          {
+            "lo": 80.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "sweep": 300.0,
+          "start": 240.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.10596911796831185
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "task_id": "np-bb23f84ae2e2",
+  "op": "THRESH",
+  "trace": [
+    "READ PT-305 -> 1.95",
+    "in alarm band -> yes"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000256
+  },
+  "spec_hash": "sha256:f8cacb4c98d40c9f5377e63501af2996733b2a74d02e59c034771c2c2971e55a",
+  "image_sha256": "aab2fac8a33970077e5684822f4ab6f9fdf23604f11cbff8e3e52ef8d75eda68",
+  "dhash": "3ccccc8e8eccdcd4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-305": {
+      "ok": true,
+      "value": 1.9550000000000007,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 2,
+    "n_instruments": 2,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:300.0:5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          40,
+          40,
+          42
+        ],
+        "label_scale": 0.11296064852884931
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 13
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": "np-242cd21d773e"
+  },
+  "targets": [
+    "PT-305"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000256",
+    "seed": 20261206000256,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "PT-305",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 1.95,
+        "bands": [
+          {
+            "lo": 1.6,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "sweep": 300.0,
+          "start": 240.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            40,
+            40,
+            42
+          ],
+          "label_scale": 0.11296064852884931
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "TT-468",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 120.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 25.0,
+        "bands": [
+          {
+            "lo": 100.0,
+            "hi": 120.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.12560268571952066,
+          "len_frac": 0.7145182699815603
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 13
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

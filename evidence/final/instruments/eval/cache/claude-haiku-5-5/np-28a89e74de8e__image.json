@@ -1,0 +1,16 @@
+{
+  "task_id": "np-28a89e74de8e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-207 reads about 0.3 bar on a scale from -1.0 to 3.0. The red zones are at the top (above ~2.0) and bottom (below ~-0.2). The fill level at ~0.3 is not in either red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.93}",
+  "answer": "no",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 100,
+  "cost_usd": 0.000172,
+  "latency_s": 1.12,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

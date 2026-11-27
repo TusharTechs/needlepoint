@@ -1,0 +1,16 @@
+{
+  "task_id": "np-22e4fb3259f7",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-511 is a vertical bar gauge reading about 450 kPa, with a red marker at the top around 580-600 kPa. The alarm zone appears to be only at the top (red marker near 580+). The current value (~450) is below that red zone, so not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 108,
+  "cost_usd": 0.000176,
+  "latency_s": 1.15,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e2e6c0af3120",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "LT-515 is a vertical bar gauge reading about 97%, with a red alarm zone marked at the top starting around 96-100 on the scale. The green fill reaches about 97, which is below the red marker region (the red marker sits at roughly 91-99 on the right side, indicating alarm band). The fill top at ~97 appears within the red band range visually? The red marker spans from about y=105 to y=155, i.e., values about 91 to 100. The green fill top is at y\u2248118, approximately 97. That falls within the red zone.\n\n{\"answer\": \"yes\", \"confidence\": 0.6}",
+  "answer": "yes",
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 194,
+  "cost_usd": 0.000219,
+  "latency_s": 1.61,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

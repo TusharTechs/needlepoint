@@ -1,0 +1,16 @@
+{
+  "task_id": "np-266b92f81781",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Check each instrument:\n- ST-799: bar at ~37 rpm\u00d7100, red zone marker at 29-ish? The red marker on the side is at around 29-37 range; the bar reaches ~37, which is in the red zone (red indicator spans roughly 29\u201337). Likely in alarm range.\n- TT-383: needle at about 100 \u00b0C-ish (pointing between 0 and 100, around 90ish?), not in red zone (red zone is 300+ and near 0). Needle points toward ~100, not red.\n- LT-293: bar at ~82%, red marker from ~82 to 97. Bar at 82 is at the start of red zone; likely at alarm boundary, arguably in alarm.\n- JT-472: digital reads 208 (approx) vs alarm limit 22.3 \u2014 value shown is \"208\" displayed as 2.08? The display shows \"2.08\" with kW; compared to alarm 22.3, 2.08 is below, so not in alarm.\n\nCount of instruments in alarm: ST-799 and LT-293 likely \u2192 2.\n\n{\"answer\": 2, \"confidence\": 0.6}",
+  "answer": 2,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 364,
+  "cost_usd": 0.000303,
+  "latency_s": 2.63,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

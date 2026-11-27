@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3f34da6554c7",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-565 needle points at about 130-140 \u00b0C on the scale. The red zone starts around 350 \u00b0C on the right and on the left from 0 up to about 50-60 \u00b0C... Looking at the gauge, the red arc on the left spans from the minimum (~ -50?) up to around 75 \u00b0C, and on the right from about 320 \u00b0C to 400+. The needle at ~140 \u00b0C sits in the white/cream region, not red.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 155,
+  "cost_usd": 0.0002,
+  "latency_s": 2.08,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

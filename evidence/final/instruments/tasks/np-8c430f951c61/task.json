@@ -1,0 +1,7 @@
+{
+  "task_id": "np-8c430f951c61",
+  "image": "image.png",
+  "question": "What is the reading of PT-758 minus the reading of PT-140, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

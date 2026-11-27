@@ -1,0 +1,409 @@
+{
+  "task_id": "np-03bdd5738dab",
+  "op": "COUNT_ALARM",
+  "trace": [
+    "TEMP-644 alarm=False",
+    "BP-752 alarm=False",
+    "TEMP-679 alarm=False",
+    "BP-374 alarm=True",
+    "count -> 1"
+  ],
+  "steps": 5,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000038
+  },
+  "spec_hash": "sha256:55a167a49fc503fa4249798432a4cbbd280374425877b015cd57f61ef6003440",
+  "image_sha256": "73924c6778ba086f8a2990853c17a121de5eee51f944d504d04c4c2ac939ff52",
+  "dhash": "c1c5c1dcccc8c8cc",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "TEMP-644": {
+      "ok": true,
+      "value": 36.999728533533826,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "BP-752": {
+      "ok": true,
+      "value": 156.4,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "TEMP-679": {
+      "ok": true,
+      "value": 34.39103816213077,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "BP-374": {
+      "ok": true,
+      "value": 289.35142031794834,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COUNT_ALARM",
+    "profile": "healthcare",
+    "difficulty": 3,
+    "n_instruments": 4,
+    "target_kinds": [
+      "dial",
+      "digital",
+      "linear"
+    ],
+    "scale_family": [
+      "dial:240.0:5:2",
+      "dial:300.0:5:1",
+      "digital::1:1",
+      "linear::10:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 5
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.10841374892297373
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6877890334315112
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.09805765167628575
+      },
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 15
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "TEMP-644",
+    "BP-752",
+    "TEMP-679",
+    "BP-374"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000038",
+    "seed": 20261207000038,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "dial",
+        "tag": "TEMP-644",
+        "scale": {
+          "vmin": 30.0,
+          "vmax": 45.0,
+          "major_step": 1.0,
+          "minor_per": 5,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 37.0,
+        "bands": [
+          {
+            "lo": 41.6,
+            "hi": 45.0
+          }
+        ],
+        "geom": {
+          "sweep": 300.0,
+          "start": 240.0,
+          "label_every": 1,
+          "needle_w": 6
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.10841374892297373
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "BP-752",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 20.0,
+          "minor_per": 1,
+          "unit": "mmHg",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 156.4,
+        "bands": [
+          {
+            "lo": 191.9,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6877890334315112
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "TEMP-679",
+        "scale": {
+          "vmin": 30.0,
+          "vmax": 45.0,
+          "major_step": 1.0,
+          "minor_per": 5,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 34.4,
+        "bands": [
+          {
+            "lo": 30.0,
+            "hi": 32.0
+          },
+          {
+            "lo": 40.8,
+            "hi": 45.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 2,
+          "needle_w": 5
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.09805765167628575
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "BP-374",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 20.0,
+          "minor_per": 10,
+          "unit": "mmHg",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 289.0,
+        "bands": [
+          {
+            "lo": 240.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.12855532937991648,
+          "len_frac": 0.7186963505813065
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 15
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-590e1e45fbc3",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": \"JT-293\", \"confidence\": 0.93}",
+  "answer": "JT-293",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1199,
+  "output_tokens": 163,
+  "cost_usd": 0.008056,
+  "latency_s": 1.88,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

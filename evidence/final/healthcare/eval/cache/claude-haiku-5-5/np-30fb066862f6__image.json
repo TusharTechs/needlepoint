@@ -1,0 +1,16 @@
+{
+  "task_id": "np-30fb066862f6",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading the gauges: BP-584 needle points near 20-ish (around 25 mmHg). BP-905 needle points toward about 200 (around 195). BP-395 needle points near 160 (around 163). Highest is BP-905.\n\n{\"answer\": \"BP-905\", \"confidence\": 0.9}",
+  "answer": "BP-905",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1202,
+  "output_tokens": 101,
+  "cost_usd": 0.000171,
+  "latency_s": 1.07,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

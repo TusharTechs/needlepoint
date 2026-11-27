@@ -1,0 +1,95 @@
+{
+  "gate_fault_injection": {
+    "classes": {
+      "occluded": {
+        "n": 100,
+        "recall_any_gate": 1.0,
+        "recall_intended_gate": 1.0,
+        "intended_gate": "G3_visibility",
+        "rejections_by_gate": {
+          "G3_visibility": 100,
+          "G4_decoder": 100
+        }
+      },
+      "illegible": {
+        "n": 100,
+        "recall_any_gate": 1.0,
+        "recall_intended_gate": 1.0,
+        "intended_gate": "G2_legibility",
+        "rejections_by_gate": {
+          "G2_legibility": 100,
+          "G4_decoder": 73
+        }
+      },
+      "near_threshold": {
+        "n": 100,
+        "recall_any_gate": 1.0,
+        "recall_intended_gate": 1.0,
+        "intended_gate": "G5_margin",
+        "rejections_by_gate": {
+          "G5_margin": 100,
+          "G4_decoder": 10
+        }
+      },
+      "wrong_key": {
+        "n": 100,
+        "recall_any_gate": 1.0,
+        "recall_intended_gate": 1.0,
+        "intended_gate": "G4_decoder",
+        "rejections_by_gate": {
+          "G3_visibility": 87,
+          "G4_decoder": 100
+        }
+      },
+      "leak": {
+        "n": 100,
+        "recall_any_gate": 1.0,
+        "recall_intended_gate": 1.0,
+        "intended_gate": "G6_leak",
+        "rejections_by_gate": {
+          "G6_leak": 100,
+          "G4_decoder": 2
+        }
+      },
+      "missing_glyph": {
+        "n": 100,
+        "recall_any_gate": 1.0,
+        "recall_intended_gate": 1.0,
+        "intended_gate": "G1_glyphs",
+        "rejections_by_gate": {
+          "G1_glyphs": 100,
+          "G4_decoder": 2
+        }
+      }
+    },
+    "clean": {
+      "n": 400,
+      "false_rejection_rate": 0.17,
+      "rejections_by_gate": {
+        "G4_decoder": 58,
+        "G5_margin": 10
+      }
+    }
+  },
+  "checker_mutation": {
+    "n_checks": 282,
+    "all_ok": true,
+    "failures": [],
+    "by_case": {
+      "as_text:ok": 21,
+      "capitalised:ok": 21,
+      "correct:ok": 60,
+      "flipped:ok": 21,
+      "hallucinated_number:ok": 3,
+      "lowercase:ok": 8,
+      "minus_one:ok": 7,
+      "missing:ok": 60,
+      "one_step_off:ok": 21,
+      "other_tag:ok": 8,
+      "phrased:ok": 3,
+      "plus_one:ok": 7,
+      "sign_or_scale_slip:ok": 21,
+      "within_tol:ok": 21
+    }
+  }
+}

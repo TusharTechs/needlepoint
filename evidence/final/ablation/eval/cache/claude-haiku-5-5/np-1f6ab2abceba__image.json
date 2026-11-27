@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1f6ab2abceba",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge has 0 at lower-left (around 225\u00b0 from top, i.e., -135\u00b0 position) and 160 at lower-right (about 135\u00b0). Major ticks: 0, 40, 80, 120, 160 spanning 270\u00b0 total, so each 40 psi = 67.5\u00b0, i.e., 1.6875\u00b0/psi... let's verify: 0 at angle -135\u00b0 (from top, counterclockwise), 80 at 0\u00b0 (top), 160 at +135\u00b0. So 80 psi per 135\u00b0, 1 psi = 1.6875\u00b0.\n\nThe needle points toward upper-right at roughly from center (512,368) to tip (690,170). Angle: dx=178, dy=-198 (up). Angle from top clockwise = atan2(dx, -dy) = atan2(178, 198) \u2248 41.9\u00b0. Value = 80 + 41.9/1.6875 \u2248 80 + 24.8 \u2248 105.\n\n{\"answer\": 105, \"confidence\": 0.85}",
+  "answer": 105,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 316,
+  "cost_usd": 0.000275,
+  "latency_s": 2.25,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

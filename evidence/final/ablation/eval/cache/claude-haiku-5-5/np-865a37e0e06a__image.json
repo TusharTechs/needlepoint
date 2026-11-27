@@ -1,0 +1,16 @@
+{
+  "task_id": "np-865a37e0e06a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points straight up, aligned with the 50 mark (the major tick at top between 40 and 60, with 50 label directly beneath). The needle is at the center top, corresponding to 50%.\n\n{\"answer\": 50, \"confidence\": 0.93}",
+  "answer": 50,
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 83,
+  "cost_usd": 0.000159,
+  "latency_s": 1.06,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c6fd0b8bbb20",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-782 needle points at about 5 L/min on a 0-50 scale. The red zone on FT-782 is at the low end (0 to ~3) and high end (~38 to 50). The needle at ~5 is in the white zone, so not alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 102,
+  "cost_usd": 0.000173,
+  "latency_s": 1.39,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

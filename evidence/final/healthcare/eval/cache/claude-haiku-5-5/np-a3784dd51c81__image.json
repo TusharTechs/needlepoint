@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a3784dd51c81",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "O2 CYL D reads 100 (needle vertical at 100 mark). O2 CYL F needle points between 125 and 150... let's estimate: 125 at angle, 150 at angle. The needle points toward upper right at roughly 135-ish. Scale: 100 at top (0\u00b0 from vertical), 125 at about 36\u00b0 clockwise? The 0 is at about -135\u00b0 (lower left), 200 at +135\u00b0 (lower right). So each unit = 270/200 = 1.35\u00b0. Needle angle: from center (764,368) to tip (880,224): dx=116, dy=144 up. Angle from vertical = atan(116/144)=38.9\u00b0. Value = 100 + 38.9/1.35 \u2248 100+28.8 \u2248 128.8.\n\nDifference: 100 \u2212 129 \u2248 \u221229.\n\n{\"answer\": -29, \"confidence\": 0.6}",
+  "answer": -29,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1195,
+  "output_tokens": 286,
+  "cost_usd": 0.000262,
+  "latency_s": 1.98,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

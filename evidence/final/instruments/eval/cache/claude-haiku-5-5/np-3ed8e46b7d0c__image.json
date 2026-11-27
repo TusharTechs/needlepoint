@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3ed8e46b7d0c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- PT-137: needle at ~8 bar, red zone starts around 13-14 and up near 0-1. Needle at 8 is not in red. Not alarm.\n- PT-250: needle at ~18 psi, red zone starts ~120+ and near 0 (red at low end around 0-10?). The red arc on PT-250 spans from 0 to ~20 on low end and from ~120 to 160 high end. Needle at ~18 is within the red low-end arc. Alarm.\n- PT-639: needle at ~2.4 bar, red zone from ~2.0 to 3.0. Needle is in red. Alarm.\n- PT-784: digital bar at ~105 psi; alarm markers at ~145 and ~25 (red marks). 105 is between, not alarm.\n\nCount = 2.\n\n{\"answer\": 2, \"confidence\": 0.8}",
+  "answer": 2,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 291,
+  "cost_usd": 0.000266,
+  "latency_s": 1.92,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

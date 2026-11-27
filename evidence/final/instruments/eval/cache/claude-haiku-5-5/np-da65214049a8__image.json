@@ -1,0 +1,16 @@
+{
+  "task_id": "np-da65214049a8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-858 is a vertical bar gauge with a red marker at top near 500-600 range (red bar from ~y=57 to ~113, which corresponds to roughly 600 down to ~480). The fill level (blue) is at about 50 kPa, well below the red zone. The alarm zone is indicated by the red marker, and the current value is ~50 kPa, not in the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 145,
+  "cost_usd": 0.000195,
+  "latency_s": 1.24,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

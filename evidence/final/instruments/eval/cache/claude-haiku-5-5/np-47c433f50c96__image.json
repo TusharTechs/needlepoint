@@ -1,0 +1,16 @@
+{
+  "task_id": "np-47c433f50c96",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-921 needle points at about 1.0 MPa... let's check: scale 0.0 at left, 0.4, 0.8, 1.2, 1.6. The needle points horizontally to the left-of-center? The needle extends from center to the left (toward 0.0 side at the left end) \u2014 actually the needle is drawn from the hub leftward to about x=725, which is near the 0.0/0.4 region at the left (horizontal left = 0.0 side at 9 o'clock... the scale spans from about 7 o'clock (0.0) to 5 o'clock (1.6)). A needle pointing at 9 o'clock corresponds to about 0.2-0.4 region, far from the red zone at 1.2\u20131.6 on the right.\n\n{\"answer\": \"no\", \"confidence\": 0.93}",
+  "answer": "no",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 260,
+  "cost_usd": 0.000252,
+  "latency_s": 2.18,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

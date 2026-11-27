@@ -1,0 +1,248 @@
+{
+  "task_id": "np-c522e6862e61",
+  "op": "COMPARE",
+  "trace": [
+    "READ TT-404 -> 375",
+    "READ TT-446 -> 85",
+    "max -> TT-404"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000283
+  },
+  "spec_hash": "sha256:9e69c4b2519a8f75dc9717a936a2072e1c8d898edcf397aa09e7be5b73ea7b8d",
+  "image_sha256": "9d59c366ca57a2485fd7e08f78440b03552d880727cb4c8e9b5224b88ebcae5a",
+  "dhash": "8c8c8c8c8c8c8ccc",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "TT-404": {
+      "ok": true,
+      "value": 375.03389569847246,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "TT-446": {
+      "ok": true,
+      "value": 85.38476699911263,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COMPARE",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 2,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "styles": [
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 15
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 17
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "TT-404",
+    "TT-446"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000283",
+    "seed": 20261206000283,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "TT-446",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 400.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 85.0,
+        "bands": [
+          {
+            "lo": 270.0,
+            "hi": 400.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.12445203453486865,
+          "len_frac": 0.7375479739156507
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 15
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "TT-404",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 400.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 375.0,
+        "bands": [
+          {
+            "lo": 270.0,
+            "hi": 400.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.12445203453486865,
+          "len_frac": 0.7375479739156507
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 17
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

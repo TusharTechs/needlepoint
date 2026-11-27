@@ -1,0 +1,16 @@
+{
+  "task_id": "np-64f3f57bec7a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-589 bar reaches about 4.0 on the rpm scale; ST-532 bar reaches about 4.75. So ST-532 is higher.\n\n{\"answer\": \"ST-532\", \"confidence\": 0.95}",
+  "answer": "ST-532",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 74,
+  "cost_usd": 0.000157,
+  "latency_s": 0.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

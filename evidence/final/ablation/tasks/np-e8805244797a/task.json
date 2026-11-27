@@ -1,0 +1,7 @@
+{
+  "task_id": "np-e8805244797a",
+  "image": "image.png",
+  "question": "What is the reading of PT-244, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

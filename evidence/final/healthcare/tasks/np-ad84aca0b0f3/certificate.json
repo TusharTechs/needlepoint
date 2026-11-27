@@ -1,0 +1,263 @@
+{
+  "task_id": "np-ad84aca0b0f3",
+  "op": "READ",
+  "trace": [
+    "READ TEMP-107 -> 34 \u00b0C"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000061
+  },
+  "spec_hash": "sha256:42133d1bdf5cb6134778f405e0da55f3861411bb385b0dfcf356e8eaf6492cc1",
+  "image_sha256": "68723e8d619d821dbd07bbad5c413f70d5c0b05b1dc3bb1587ca8cdfdccb28f3",
+  "dhash": "988a928891949992",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "TEMP-107": {
+      "ok": true,
+      "value": 34.00743446182633,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "READ",
+    "profile": "healthcare",
+    "difficulty": 3,
+    "n_instruments": 3,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 17
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.5687728041485657
+      },
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.7379127437230358
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "TEMP-107"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000061",
+    "seed": 20261207000061,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "TEMP-107",
+        "scale": {
+          "vmin": 30.0,
+          "vmax": 45.0,
+          "major_step": 1.0,
+          "minor_per": 5,
+          "unit": "\u00b0C",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 34.0,
+        "bands": [
+          {
+            "lo": 40.6,
+            "hi": 45.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1185302746237886,
+          "len_frac": 0.7954537846119494
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 17
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "PUMP-518",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 999.9,
+          "major_step": 100.0,
+          "minor_per": 1,
+          "unit": "mL/h",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 254.0,
+        "bands": [
+          {
+            "lo": 771.1,
+            "hi": 999.9
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.5687728041485657
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "O2 CYL H",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 200.0,
+          "major_step": 25.0,
+          "minor_per": 1,
+          "unit": "kgf/cm\u00b2",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 123.0,
+        "bands": [
+          {
+            "lo": 144.0,
+            "hi": 200.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.7379127437230358
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-86dee9eac92a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "JT-211 needle points straight up at the top, which corresponds to 15 kW (the midpoint between 0 and 30 at the top tick labeled 15).\n\n{\"answer\": 15, \"confidence\": 0.9}",
+  "answer": 15,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 72,
+  "cost_usd": 0.000153,
+  "latency_s": 1.6,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

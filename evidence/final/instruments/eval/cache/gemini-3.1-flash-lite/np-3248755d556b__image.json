@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3248755d556b",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"PT-994\", \"confidence\": 1.0}",
+  "answer": "PT-994",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 133,
+  "cost_usd": 0.00017,
+  "latency_s": 16.24,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

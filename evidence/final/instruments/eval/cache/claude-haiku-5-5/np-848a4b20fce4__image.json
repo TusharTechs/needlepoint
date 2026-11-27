@@ -1,0 +1,16 @@
+{
+  "task_id": "np-848a4b20fce4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-481 needle points between 100 and 200... Let's estimate. Gauge: 0 at bottom-left (~225\u00b0 from top... ), 300 at top. The scale: 0 at angle ~-135\u00b0 (bottom-left), 600 at ~+135\u00b0... Actually 300 is at top (0\u00b0), so 0 at -135\u00b0, 600 at +135\u00b0, so 270\u00b0 for 600 kPa, 0.45\u00b0/kPa... per 100 kPa = 45\u00b0.\n\nPT-481 needle: center (848,368), tip at (779,268). dx=-69, dy=-100 (up). Angle from vertical: atan(69/100)=34.6\u00b0 counterclockwise. So value = 300 - 34.6/0.45 \u2248 300 - 77 = 223.\n\n{\"answer\": 223, \"confidence\": 0.8}",
+  "answer": 223,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 265,
+  "cost_usd": 0.00025,
+  "latency_s": 2.42,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

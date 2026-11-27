@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ef7b50033fb5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "LT-296 reads about 4.3 m (needle between 4.0 and 4.5, closer to 4.3). LT-963 reads about 2.6 m (just right of 2.5).\n\nDifference: 4.3 - 2.6 = 1.7\n\n{\"answer\": 1.7, \"confidence\": 0.6}",
+  "answer": 1.7,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1184,
+  "output_tokens": 104,
+  "cost_usd": 0.00017,
+  "latency_s": 1.51,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

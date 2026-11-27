@@ -1,0 +1,16 @@
+{
+  "task_id": "np-bb23f84ae2e2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-305 needle points at about 2.1 bar, which lies within the red zone (starting around 1.9-2.0 bar and extending to 3.0).\n\n{\"answer\": \"yes\", \"confidence\": 0.9}",
+  "answer": "yes",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 73,
+  "cost_usd": 0.000159,
+  "latency_s": 0.97,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

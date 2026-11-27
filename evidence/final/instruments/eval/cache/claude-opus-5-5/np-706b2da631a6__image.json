@@ -1,0 +1,16 @@
+{
+  "task_id": "np-706b2da631a6",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "PT-227's needle points to about 4.1 bar. The red zones on this gauge cover 0\u20132 and 9.5\u201310, so the needle is outside both alarm ranges.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1226,
+  "output_tokens": 78,
+  "cost_usd": 0.006464,
+  "latency_s": 1.69,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-1cf21f0ea98d",
+  "image": "image.png",
+  "question": "What is the reading of ET-241, in V?",
+  "answer_type": "number",
+  "unit": "V"
+}

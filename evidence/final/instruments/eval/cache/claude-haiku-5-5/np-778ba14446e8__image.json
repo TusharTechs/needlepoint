@@ -1,0 +1,16 @@
+{
+  "task_id": "np-778ba14446e8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-484 reads about 13 bar on a 0-16 scale. The red zone on its scale starts around 12.4 bar (the red bar extends from the top down to about 12.4). The current value (~13) is within the red zone region since the red bar spans from 16 down to ~12.4, and the needle/fill top is at ~13.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 128,
+  "cost_usd": 0.000186,
+  "latency_s": 1.5,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

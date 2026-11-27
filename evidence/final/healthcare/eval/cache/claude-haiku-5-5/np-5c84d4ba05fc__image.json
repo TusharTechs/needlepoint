@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5c84d4ba05fc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TEMP-373 reads about 35.2 \u00b0C (needle pointing between 35 and 34, closer to 35... let's estimate). The needle tip points near the 35 label region, slightly past it, roughly 35.3.\n\nTEMP-483 reads about 39.4 \u00b0C (needle between 39 and 40, slightly before 39.5).\n\nDifference: 35.3 \u2212 39.4 \u2248 \u22124.1\n\n{\"answer\": -4.1, \"confidence\": 0.5}",
+  "answer": -4.1,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1189,
+  "output_tokens": 156,
+  "cost_usd": 0.000197,
+  "latency_s": 1.63,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

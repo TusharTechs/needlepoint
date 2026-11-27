@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4b43afc13845",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "IT-159 scale: 0 is at y\u2248679 and 50 is at y\u2248434, so each unit spans about 4.9 px. The fill top sits at y\u2248642, which is 37 px above zero. That gives 37 / 4.9 \u2248 7.55, so the reading is about 7.5 A.\n\n{\"answer\": 7.5, \"confidence\": 0.8}",
+  "answer": 7.5,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 122,
+  "cost_usd": 0.00714,
+  "latency_s": 2.45,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

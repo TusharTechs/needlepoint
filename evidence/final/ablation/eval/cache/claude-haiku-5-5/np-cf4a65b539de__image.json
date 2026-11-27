@@ -1,0 +1,16 @@
+{
+  "task_id": "np-cf4a65b539de",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 225\u00b0 from top) to 30 at the right. The needle points between 15 (top) and 20, closer to 20. The needle angle: from center (512,368) to tip (580,112): dx=68, dy=-256, angle from vertical \u2248 14.9\u00b0 clockwise. Total sweep 0 to 30 spans 270\u00b0, so 9\u00b0 per kW... 15 at top (0\u00b0). Each kW = 9\u00b0, so 14.9\u00b0/9\u00b0 \u2248 1.66 \u2192 16.7 kW.\n\n{\"answer\": 16.7, \"confidence\": 0.8}",
+  "answer": 16.7,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 198,
+  "cost_usd": 0.000216,
+  "latency_s": 2.07,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

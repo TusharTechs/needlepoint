@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d38bca0cf371",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The FT-892 gauge needle points at about 55 m\u00b3/h, while the red alarm zone begins around 90 and extends to 100. The needle is not in the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 75,
+  "cost_usd": 0.00016,
+  "latency_s": 0.93,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

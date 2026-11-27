@@ -1,0 +1,16 @@
+{
+  "task_id": "np-84dfd0d7df4a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Gauge PT-929 has scale 0 to 160 psi with labels 0, 40, 80, 120, 160. The needle points between 40 and 80, closer to 40, roughly at 47.\n\n{\"answer\": 47, \"confidence\": 0.6}",
+  "answer": 47,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 85,
+  "cost_usd": 0.00016,
+  "latency_s": 1.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

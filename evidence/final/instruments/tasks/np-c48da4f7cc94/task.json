@@ -1,0 +1,7 @@
+{
+  "task_id": "np-c48da4f7cc94",
+  "image": "image.png",
+  "question": "What is the reading of FT-205 minus the reading of FT-396, in L/min?",
+  "answer_type": "number",
+  "unit": "L/min"
+}

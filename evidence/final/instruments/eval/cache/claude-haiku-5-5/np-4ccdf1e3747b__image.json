@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4ccdf1e3747b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- TT-399: needle at ~345\u00b0C, red zone starts around ~340 (red arc from ~340 to 400). Needle appears within red zone \u2192 alarm.\n- PT-969: needle at ~145 psi, red zone starts around ~135 \u2192 alarm.\n- IT-794: digital reads ~8.8? Display shows \"0.0\" style digits ~\"88\"-like; alarm limit 32.8. Reading appears ~ 00.0 or 88.8 partially; the digits shown as \"88.8\"-ish with lit segments roughly 0.0 to 8.8... The lit segments appear as \"0.0\" pattern (top segments lit in yellow for 0s), so value is small, below 32.8 \u2192 not alarm.\n- LT-333: digital reads ~\"8\" with lit segments forming \"8.\" style, roughly 1.8 or similar; alarm limit 3.6. Value appears below 3.6 \u2192 not alarm.\n\nTwo instruments are in alarm.\n\n{\"answer\": 2, \"confidence\": 0.7}",
+  "answer": 2,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 342,
+  "cost_usd": 0.000292,
+  "latency_s": 2.56,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

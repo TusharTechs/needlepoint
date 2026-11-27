@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e8805244797a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 225\u00b0 from top... ) to 600 at the right end, spanning 270\u00b0 sweep. Major ticks: 0, 200, 400, 600 with minor ticks at 50 kPa intervals (between 0 and 200 there are 3 minor ticks, so ticks every 50).\n\nNeedle points from center (512,368) to tip (546,104). Angle from vertical: dx=34, dy=-264, angle \u2248 atan(34/264) \u2248 7.3\u00b0 clockwise from top.\n\nScale: 0 at -135\u00b0 (left), 600 at +135\u00b0 (right), so 270\u00b0 for 600 kPa \u2192 0.444\u00b0 per kPa... i.e., 2.222 kPa per degree. 7.3\u00b0 \u2192 16.2 kPa above 300 mark. Value \u2248 300 + 16 \u2248 316.\n\n{\"answer\": 316, \"confidence\": 0.7}",
+  "answer": 316,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 299,
+  "cost_usd": 0.000267,
+  "latency_s": 2.6,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

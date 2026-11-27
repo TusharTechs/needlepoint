@@ -1,0 +1,16 @@
+{
+  "task_id": "np-921455e7ea8b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The BP-403 gauge scale runs 0 to 300 mmHg. The needle points between 260 and 280, closer to 270 region. Estimating: needle angle from center slightly above the 280 mark direction... The needle points toward roughly 268.\n\n{\"answer\": 268, \"confidence\": 0.5}",
+  "answer": 268,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 102,
+  "cost_usd": 0.000169,
+  "latency_s": 1.23,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

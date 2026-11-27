@@ -1,0 +1,65 @@
+{"seed": 20261206000003, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-445: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000007, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-923: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000012, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "ET-617: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000016, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-513: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000020, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-150: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000022, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "LT-523: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000025, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "LT-705: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000030, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-960: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000031, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-231: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000038, "op": "COMPARE", "failed": ["G5_margin"], "detail": {"G5_margin": "top-two gap 15 < 20"}}
+{"seed": 20261206000044, "op": "COMPARE", "failed": ["G5_margin"], "detail": {"G5_margin": "top-two gap 0.1 < 0.2"}}
+{"seed": 20261206000046, "op": "READ", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-756: decoder -19.88 vs spec 18"}}
+{"seed": 20261206000050, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-749: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000051, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "FT-631: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000052, "op": "COMPARE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-102: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000054, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "FT-338: decoder 507 vs spec 50.7"}}
+{"seed": 20261206000068, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "IT-916: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000070, "op": "DIFF", "failed": ["G4_decoder"], "detail": {"G4_decoder": "JT-313: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000079, "op": "COMPARE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-486: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000088, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "LT-916: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000100, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "JT-407: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000103, "op": "COMPARE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "FT-372: decoder failed (needle_outside_scale)"}}
+{"seed": 20261206000104, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "IT-739: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000110, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "LT-809: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000113, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-744: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000116, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "LT-754: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000123, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-244: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000131, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "ET-623: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000134, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "ST-706: decoder failed (needle_outside_scale)"}}
+{"seed": 20261206000143, "op": "COMPARE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-544: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000148, "op": "SCALE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "ST-388: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000156, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-352: decoder 0.1106 vs spec 12"}}
+{"seed": 20261206000164, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-465: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000173, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-770: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000179, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-984: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000187, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-998: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000202, "op": "BIND", "failed": ["G7_duplicate"], "detail": {}}
+{"seed": 20261206000208, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-820: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000212, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-190: decoder 7714 vs spec 371.4"}}
+{"seed": 20261206000215, "op": "READ", "failed": ["G4_decoder"], "detail": {"G4_decoder": "FT-740: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000219, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "JT-826: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000225, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-730: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000227, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-855: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000229, "op": "COMPARE", "failed": ["G5_margin"], "detail": {"G5_margin": "top-two gap 0.3 < 0.4"}}
+{"seed": 20261206000231, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "ST-411: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000240, "op": "COMPARE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-255: decoder 1.502 vs spec 150"}}
+{"seed": 20261206000245, "op": "COMPARE", "failed": ["G5_margin"], "detail": {"G5_margin": "top-two gap 0.05 < 0.2"}}
+{"seed": 20261206000255, "op": "READ", "failed": ["G4_decoder"], "detail": {"G4_decoder": "LT-417: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000259, "op": "READ", "failed": ["G4_decoder"], "detail": {"G4_decoder": "FT-129: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000261, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "IT-551: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000264, "op": "COMPARE", "failed": ["G5_margin"], "detail": {"G5_margin": "top-two gap 0.125 < 0.2"}}
+{"seed": 20261206000282, "op": "SCALE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "ST-124: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000308, "op": "COMPARE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "IT-742: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000311, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "ST-558: decoder alarm False vs spec True"}}
+{"seed": 20261206000322, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-360: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000324, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-661: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000335, "op": "COMPARE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "FT-262: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000338, "op": "COMPARE", "failed": ["G5_margin"], "detail": {"G5_margin": "top-two gap 5 < 20"}}
+{"seed": 20261206000344, "op": "COMPARE", "failed": ["G4_decoder", "G5_margin"], "detail": {"G4_decoder": "PT-283: decoder failed (label_fit_inconsistent)", "G5_margin": "top-two gap 0.75 < 2"}}
+{"seed": 20261206000348, "op": "DIFF", "failed": ["G4_decoder"], "detail": {"G4_decoder": "TT-442: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000358, "op": "COMPARE", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-358: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000361, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-582: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000362, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-178: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261206000372, "op": "THRESH", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-638: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261206000396, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "PT-185: decoder failed (segment_pattern_unknown)"}}

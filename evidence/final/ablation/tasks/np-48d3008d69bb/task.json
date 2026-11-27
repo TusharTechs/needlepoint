@@ -1,0 +1,7 @@
+{
+  "task_id": "np-48d3008d69bb",
+  "image": "image.png",
+  "question": "What is the reading of PT-496, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

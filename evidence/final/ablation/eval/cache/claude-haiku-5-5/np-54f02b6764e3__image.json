@@ -1,0 +1,16 @@
+{
+  "task_id": "np-54f02b6764e3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 40 and 60, closer to 40. The scale: 0 at lower-left (~225\u00b0 from top... ), 100 at right. Major ticks every 20 units with minor ticks at 10. Needle tip at (363,146) from center (512,368): dx=-149, dy=-222. Angle from vertical up: atan2(-149, 222) \u2192 about -33.9\u00b0 (left of top). The 60 tick is at top (0\u00b0), 40 tick at (303,158)-(339,194) direction: from center dx=-195, dy=-210 \u2192 about -43\u00b0. So 20 units \u2248 43\u00b0 \u2192 ~2.15\u00b0/unit. Needle at -33.9\u00b0: from 60, offset -33.9\u00b0 \u2192 60 - 33.9/2.15 \u2248 60 - 15.8 \u2248 44.2.\n\n{\"answer\": 44, \"confidence\": 0.7}",
+  "answer": 44,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 280,
+  "cost_usd": 0.000257,
+  "latency_s": 2.21,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

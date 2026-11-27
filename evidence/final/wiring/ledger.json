@@ -1,0 +1,124 @@
+{
+  "n_tasks": 96,
+  "families": {
+    "wiring": 96
+  },
+  "ops": {
+    "TRACE": 96
+  },
+  "structural": {
+    "unique_signatures": 76,
+    "entropy_nats": 4.201,
+    "normalized_entropy": 0.97,
+    "effective_number_of_signatures": 66.8,
+    "share_unique": 0.792
+  },
+  "coverage": {
+    "cells_filled": 6,
+    "cells": {
+      "wiring|TRACE|d1": 16,
+      "wiring|TRACE|d2": 16,
+      "wiring|TRACE|d3": 16,
+      "wiring|TRACE|d4": 16,
+      "wiring|TRACE|d5": 16,
+      "wiring|TRACE|d6": 16
+    },
+    "ops": [
+      "TRACE"
+    ],
+    "difficulties": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "reasoning_steps": {
+    "1": 96
+  },
+  "duplicates": {
+    "true_duplicates": 0,
+    "definition": "same spec and same question, or visually near-identical (dHash-256 Hamming <= 8) with the same question and answer",
+    "similar_looking_pairs_with_different_answers": 3,
+    "designed_twin_pairs": 0
+  },
+  "surface_variation_not_counted": {},
+  "answer_balance": {
+    "TRACE/n8": {
+      "counts": {
+        "R1": 4,
+        "R4": 2,
+        "R5": 4,
+        "R7": 2,
+        "R8": 1,
+        "R6": 2,
+        "R3": 1
+      },
+      "chi2_p_uniform": 0.6598
+    },
+    "TRACE/n12": {
+      "counts": {
+        "R9": 3,
+        "R12": 1,
+        "R8": 1,
+        "R11": 1,
+        "R5": 1,
+        "R4": 1,
+        "R2": 2,
+        "R1": 3,
+        "R10": 1,
+        "R6": 2
+      },
+      "chi2_p_uniform": 0.9114
+    },
+    "TRACE/n14": {
+      "counts": {
+        "R6": 3,
+        "R7": 2,
+        "R12": 2,
+        "R13": 1,
+        "R2": 2,
+        "R3": 2,
+        "R10": 1,
+        "R1": 1,
+        "R11": 1,
+        "R4": 1
+      },
+      "chi2_p_uniform": 0.9734
+    },
+    "TRACE/n4": {
+      "counts": {
+        "R3": 3,
+        "R2": 5,
+        "R4": 4,
+        "R1": 4
+      },
+      "chi2_p_uniform": 0.9189
+    },
+    "TRACE/n6": {
+      "counts": {
+        "R6": 1,
+        "R2": 5,
+        "R3": 5,
+        "R5": 1,
+        "R1": 2,
+        "R4": 2
+      },
+      "chi2_p_uniform": 0.2606
+    },
+    "TRACE/n10": {
+      "counts": {
+        "R2": 3,
+        "R3": 2,
+        "R7": 4,
+        "R10": 2,
+        "R5": 2,
+        "R4": 2,
+        "R8": 1
+      },
+      "chi2_p_uniform": 0.8822
+    }
+  }
+}

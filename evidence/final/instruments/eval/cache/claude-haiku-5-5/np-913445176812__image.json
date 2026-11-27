@@ -1,0 +1,16 @@
+{
+  "task_id": "np-913445176812",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-116 shows a reading of about 7 L/min on a 0\u201350 scale. The red zone on its scale marks the alarm range at the top (around 39\u201350) and a small red marker near the bottom (around 0\u20133). The current level (~7) is not in either red segment.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 107,
+  "cost_usd": 0.000176,
+  "latency_s": 1.75,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

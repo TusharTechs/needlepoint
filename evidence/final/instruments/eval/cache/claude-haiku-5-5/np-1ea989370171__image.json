@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1ea989370171",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-363 needle points at about -10\u00b0C, which is well below the red zone starting around 50-55\u00b0C. Not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 61,
+  "cost_usd": 0.000153,
+  "latency_s": 1.18,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

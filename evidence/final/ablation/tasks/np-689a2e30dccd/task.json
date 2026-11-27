@@ -1,0 +1,7 @@
+{
+  "task_id": "np-689a2e30dccd",
+  "image": "image.png",
+  "question": "What is the reading of PT-464, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

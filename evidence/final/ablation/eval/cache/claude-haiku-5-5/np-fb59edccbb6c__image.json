@@ -1,0 +1,16 @@
+{
+  "task_id": "np-fb59edccbb6c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left to 100 at the lower-right, spanning roughly 270 degrees. The needle points toward between 70 and 80, closer to 70 at about 71-72.\n\nEstimating: the 70 major tick is at about 45\u00b0 from vertical-right direction... The needle angle from center (512,368) to tip (690,171): dx=178, dy=-197, angle \u2248 47.9\u00b0 above horizontal. The 70 tick at (693,204) corresponds to dx=181, dy=-164, angle \u2248 42.2\u00b0. The 60 tick (611,143): dx=99, dy=-225, angle \u2248 66.2\u00b0. So 10 units \u2248 24\u00b0, and the needle at 47.9\u00b0 is about 70 + (47.9-42.2)/2.4 \u2248 72.4.\n\n{\"answer\": 72.4, \"confidence\": 0.8}",
+  "answer": 72.4,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 294,
+  "cost_usd": 0.000265,
+  "latency_s": 2.35,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

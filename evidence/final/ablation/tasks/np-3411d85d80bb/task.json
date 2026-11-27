@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3411d85d80bb",
+  "image": "image.png",
+  "question": "What is the reading of PT-874, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

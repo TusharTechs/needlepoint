@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8839281b4385",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at the left (about 225\u00b0 from top... actually at the 9 o'clock position) to 1.6 at the right (3 o'clock). The needle points between 1.2 and 1.4, closer to 1.2 side... Let's estimate: needle tip at about (733, 221), center (512, 368). Angle: dx=221, dy=-147, angle from horizontal = atan(147/221) \u2248 33.6\u00b0. The scale spans from 180\u00b0 (0.0) to 0\u00b0 (1.6), so 1.6 MPa over 180\u00b0, i.e., 0.889 MPa per 16\u00b0... value = (180\u2212angle_from_left)... Angle from the left horizontal: 180\u221233.6 = 146.4\u00b0. Value = 146.4/180 \u00d7 1.6 \u2248 1.30.\n\n{\"answer\": 1.3, \"confidence\": 0.8}",
+  "answer": 1.3,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 287,
+  "cost_usd": 0.000261,
+  "latency_s": 2.07,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

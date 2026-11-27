@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3752fdb2d9f7",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0.0 at lower-left (about 225\u00b0 from top clockwise... ), 0.2 at left, 0.4, 0.6, 0.8 at top, 1.0, 1.2, 1.4 at right, 1.6 at lower right. The needle points toward upper-left, between 0.4 and 0.6, closer to 0.5 region. The needle tip at (348,157), center (512,368). Angle: dx=-164, dy=-211 (up). Angle from vertical up: atan(164/211)\u224837.8\u00b0 counterclockwise.\n\nScale: 0.8 at 0\u00b0 (top), 0.2 at -90\u00b0... check: 0.0 at about -135\u00b0? 0.2 at left (-90\u00b0), so 0.2 per 90\u00b0, i.e., 0.2 MPa per 90\u00b0... but 0.8 at top means 0.6 spans 90\u00b0 from 0.2 to 0.8 \u2192 0.2 per 30\u00b0? Let's check: 0.2 at -90\u00b0, 0.8 at 0\u00b0: 0.6 over 90\u00b0 \u2192 0.00667/deg... then 0.0 would be at -90-30=-120\u00b0, and 0.4 at -60\u00b0. Check 0.4 label at (334,266): dx=-178, dy=-102, angle from vertical = -60\u00b0. Consistent.\n\nNeedle at -37.8\u00b0 \u2192 value = 0.8 - 37.8\u00d7(0.6/90) = 0.8 - 0.252 = 0.548.\n\n{\"answer\": 0.55, \"confidence\": 0.85}",
+  "answer": 0.55,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 492,
+  "cost_usd": 0.000363,
+  "latency_s": 2.81,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

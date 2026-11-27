@@ -1,0 +1,250 @@
+{
+  "task_id": "np-483b2723c008",
+  "op": "DIFF",
+  "trace": [
+    "READ IT-558 -> 3.79",
+    "READ IT-452 -> 42.9",
+    "subtract -> -39.11"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000216
+  },
+  "spec_hash": "sha256:a0da3f6f8072ca66fc6865ac8e9dd36bd7e02ab885c39c67a576cfb30cbb428c",
+  "image_sha256": "1c506d5896af6c0c6b8867983cbdf52449a9fdad21c7cf18bdf8c2e02039b142",
+  "dhash": "6996966d6d024996",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "IT-558": {
+      "ok": true,
+      "value": 3.8,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "IT-452": {
+      "ok": true,
+      "value": 42.9,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "DIFF",
+    "profile": "industrial",
+    "difficulty": 2,
+    "n_instruments": 3,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "seg": [
+          60,
+          255,
+          120
+        ],
+        "digit_frac": 0.7026561390373882
+      },
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.6792986460790658
+      },
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.6191930678417038
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "IT-558",
+    "IT-452"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000216",
+    "seed": 20261206000216,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "IT-452",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "A",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 42.9,
+        "bands": [
+          {
+            "lo": 42.8,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            60,
+            255,
+            120
+          ],
+          "digit_frac": 0.7026561390373882
+        },
+        "box": [
+          14,
+          14,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "IT-558",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "A",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 3.79,
+        "bands": [
+          {
+            "lo": 42.8,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.6792986460790658
+        },
+        "box": [
+          350,
+          14,
+          673,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "digital",
+        "tag": "IT-639",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 50.0,
+          "major_step": 10.0,
+          "minor_per": 1,
+          "unit": "A",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 19.4,
+        "bands": [
+          {
+            "lo": 42.8,
+            "hi": 50.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.6191930678417038
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "task_id": "np-42986ca13e88",
+  "op": "THRESH",
+  "trace": [
+    "READ LT-515 -> 67.5",
+    "in alarm band -> no"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000086
+  },
+  "spec_hash": "sha256:d0f13c453a855e9e466dc4aff81769063bf4f0aaec005cb60a4af9a091a83d1f",
+  "image_sha256": "54266a5593ec01db5802163db6bec5372e06ab9d32a379fa088a833a1080b28c",
+  "dhash": "838c8c8aaeac84c4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "LT-515": {
+      "ok": true,
+      "value": 67.51747500408764,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "industrial",
+    "difficulty": 2,
+    "n_instruments": 2,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::2:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 13
+      },
+      {
+        "face": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          30,
+          50,
+          80
+        ],
+        "label_scale": 0.11294155697868705
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-e2e6c0af3120",
+    "twin_of": null
+  },
+  "targets": [
+    "LT-515"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000086",
+    "seed": 20261206000086,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "LT-515",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 2,
+          "unit": "%",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 67.5,
+        "bands": [
+          {
+            "lo": 90.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.11740784846120846,
+          "len_frac": 0.7203924243077952
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 13
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "FT-212",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 100.0,
+          "major_step": 10.0,
+          "minor_per": 2,
+          "unit": "m\u00b3/h",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 70.0,
+        "bands": [
+          {
+            "lo": 65.0,
+            "hi": 100.0
+          }
+        ],
+        "geom": {
+          "sweep": 240.0,
+          "start": 210.0,
+          "label_every": 1,
+          "needle_w": 4
+        },
+        "style": {
+          "face": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            30,
+            50,
+            80
+          ],
+          "label_scale": 0.11294155697868705
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

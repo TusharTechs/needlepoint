@@ -1,0 +1,16 @@
+{
+  "task_id": "np-706b2da631a6",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-227 needle points at about 4.2 bar, which is in the green/normal range. Red zones are at 0\u2013~1 and ~9\u201310. So not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 75,
+  "cost_usd": 0.00016,
+  "latency_s": 0.95,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-fddcb505e830",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "O2 CYL E needle points toward about 140-145 kgf/cm\u00b2 (between 125 and 150, near 140). O2 CYL G needle points toward about 80 (between 75 and 100, near 80). So O2 CYL E is higher.\n\n{\"answer\": \"O2 CYL E\", \"confidence\": 0.93}",
+  "answer": "O2 CYL E",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1203,
+  "output_tokens": 106,
+  "cost_usd": 0.000173,
+  "latency_s": 1.1,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

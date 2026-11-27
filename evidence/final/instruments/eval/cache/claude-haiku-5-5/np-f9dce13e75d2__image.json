@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f9dce13e75d2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "LT-769 gauge needle points at about 0.0-0.1 on the 0-5 m scale, far from the red zone near 4.5-5.0.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 70,
+  "cost_usd": 0.000157,
+  "latency_s": 1.05,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

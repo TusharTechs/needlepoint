@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d855ef4e1087",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points from center (512,368) toward upper-left at about (273,250). The gauge spans from 0.0 at bottom-left (~225\u00b0 from positive x going counterclockwise... ) to 1.6 at bottom-right. Let's estimate angles: vector to needle tip: dx=-239, dy=-118 (up). Angle from positive x-axis: atan2(118,-239) \u2248 180-26.3 = 153.7\u00b0.\n\nTick 0.0 at (257,515)\u2192 dx=-255, dy=-147 (down, so up-positive dy = -147 \u2192 y_up = -147): angle = 180+30 = 210\u00b0. Tick 0.8 at top (512,73): angle 90\u00b0. So 0.8 MPa spans 120\u00b0, i.e., 150\u00b0 per MPa... check: from 210\u00b0 to 90\u00b0 is 120\u00b0 for 0.8 MPa \u2192 150\u00b0/MPa. Tick 1.6 at (766,515): angle \u2248 -30\u00b0 = 330\u00b0, from 210 to 330 is 120\u00b0 going clockwise over 0.8... consistent-ish with 0.0 to 1.6 spanning 240\u00b0 at 150\u00b0/MPa would be 240\u00b0, so 1.6 at 210-240=-30\u00b0. Good, 150\u00b0/MPa.\n\nNeedle at 153.7\u00b0: value = (210 - 153.7)/150 = 56.3/150 \u2248 0.375.\n\n{\"answer\": 0.37, \"confidence\": 0.7}",
+  "answer": 0.37,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 468,
+  "cost_usd": 0.000351,
+  "latency_s": 3.07,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f65dd7422899",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":110,\"confidence\":0.99}",
+  "answer": 110,
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1023,
+  "output_tokens": 15,
+  "cost_usd": 0.008784,
+  "latency_s": 3.11,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

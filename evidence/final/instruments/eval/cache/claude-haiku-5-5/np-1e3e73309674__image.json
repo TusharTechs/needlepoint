@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1e3e73309674",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-398 gauge is a vertical bar with scale 0 to 600 kPa. The blue fill top is at approximately y=510. Scale: 600 at y=105, 0 at y=599. So per 100 kPa \u2248 82.4 px. Fill top at y\u2248510: (599-510)/82.4*100 \u2248 108.\n\n{\"answer\": 108, \"confidence\": 0.8}",
+  "answer": 108,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 134,
+  "cost_usd": 0.000185,
+  "latency_s": 1.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

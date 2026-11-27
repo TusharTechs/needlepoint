@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3de21a1af292",
+  "image": "image.png",
+  "question": "What is the reading of FT-611, in L/min?",
+  "answer_type": "number",
+  "unit": "L/min"
+}

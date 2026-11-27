@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3e5ae120792f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "O2 CYL B reading: top of blue fill at y\u2248150. Scale: 0 at y=663, 250 at y=105. So 250 bar = 558 px, 2.232 px/bar. (663-150)/2.232 \u2248 229.9 \u2192 ~230.\n\nO2 CYL F: fill to top at y\u2248105 \u2192 250.\n\nDifference: 230 - 250 = -20.\n\n{\"answer\": -20, \"confidence\": 0.8}",
+  "answer": -20,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1190,
+  "output_tokens": 148,
+  "cost_usd": 0.000193,
+  "latency_s": 1.22,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

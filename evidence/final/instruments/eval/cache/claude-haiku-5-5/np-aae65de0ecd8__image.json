@@ -1,0 +1,16 @@
+{
+  "task_id": "np-aae65de0ecd8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The LT-429 vertical bar gauge in meters: the purple fill reaches just below 5.0, around 4.8.\n\n{\"answer\": 4.8, \"confidence\": 0.8}",
+  "answer": 4.8,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 62,
+  "cost_usd": 0.000148,
+  "latency_s": 1.01,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1190c1c01385",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "ET-474 reads 88.3 V, which is below its printed alarm limit of 197.2 V, so it is not in its alarm range.\n\n{\"answer\": \"no\", \"confidence\": 0.93}",
+  "answer": "no",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1226,
+  "output_tokens": 65,
+  "cost_usd": 0.006204,
+  "latency_s": 1.98,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

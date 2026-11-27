@@ -1,0 +1,229 @@
+{
+  "task_id": "np-7487213f7a3d",
+  "op": "THRESH",
+  "trace": [
+    "READ O2 FLOW A -> 14.375",
+    "in alarm band -> yes"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000047
+  },
+  "spec_hash": "sha256:68be0bb8b5a0dcf140227002e3bda8d0ab5031af4ce02eea5966ad60e570c9a0",
+  "image_sha256": "4bc30a3d1c0d270a6fd0a00f1b32056f11cd49bec4a7102749cc560484881ad8",
+  "dhash": "035c9c581a0c2cd4",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "O2 FLOW A": {
+      "ok": true,
+      "value": 14.374708296248459,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "healthcare",
+    "difficulty": 2,
+    "n_instruments": 2,
+    "target_kinds": [
+      "dial"
+    ],
+    "scale_family": [
+      "dial:180.0:4:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "styles": [
+      {
+        "seg": [
+          255,
+          180,
+          40
+        ],
+        "digit_frac": 0.7350322228058734
+      },
+      {
+        "face": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          20,
+          40,
+          110
+        ],
+        "bezel": [
+          150,
+          150,
+          155
+        ],
+        "label_scale": 0.10991655272198815
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": "np-1d9ab91797ee"
+  },
+  "targets": [
+    "O2 FLOW A"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000047",
+    "seed": 20261207000047,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      74,
+      84,
+      98
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "BP-432",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 20.0,
+          "minor_per": 1,
+          "unit": "mmHg",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 157.3,
+        "bands": [
+          {
+            "lo": 265.8,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            255,
+            180,
+            40
+          ],
+          "digit_frac": 0.7350322228058734
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "O2 FLOW A",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 15.0,
+          "major_step": 1.0,
+          "minor_per": 4,
+          "unit": "L/min",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 14.375,
+        "bands": [
+          {
+            "lo": 11.0,
+            "hi": 15.0
+          }
+        ],
+        "geom": {
+          "sweep": 180.0,
+          "start": 180.0,
+          "label_every": 1,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            20,
+            40,
+            110
+          ],
+          "bezel": [
+            150,
+            150,
+            155
+          ],
+          "label_scale": 0.10991655272198815
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

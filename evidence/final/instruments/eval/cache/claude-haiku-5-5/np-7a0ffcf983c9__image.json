@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7a0ffcf983c9",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n- LT-312: level ~0.6 m, red zone is at top (above ~4.0). Not in alarm.\n- PT-142: ~0.5 MPa, red zone near 1.6. Not in alarm.\n- LT-293: ~1.6 m, red zone near 3.5+. Not in alarm.\n- TT-661: digital display reads a number, alarm limit 288.9. The display shows \"288.8\"-like digits... the readout appears to be about 288.x, which is near the limit. The digits shown are \"2 8 8 . ?\" partially; hard to confirm at/above 288.9. Likely the reading is below the limit.\n\nSo none are in alarm.\n\n{\"answer\": 0, \"confidence\": 0.7}",
+  "answer": 0,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 245,
+  "cost_usd": 0.000243,
+  "latency_s": 1.87,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-66162eb89a64",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left (about 225\u00b0 from top) to 600 at the lower-right, with 200 and 400 labeled. Major ticks: 0, 200, 400, 600 spanning 270\u00b0 total, so 100 kPa \u2248 45\u00b0... Let's check: 0 at angle -135\u00b0 from top, 600 at +135\u00b0, so 270\u00b0 for 600 units, 0.45\u00b0 per kPa.\n\nThe needle points from center (512,368) to (653,143). dx=141, dy=-225. Angle from top clockwise: atan2(141, 225) \u2248 32.1\u00b0. Value = (32.1+135)/0.45 \u2248 371.\n\nHmm, check with 400 label position: the 400 label at (642,211) is at angle atan2(130,157)\u224839.6\u00b0 \u2192 value would be (39.6+135)/0.45\u2248388... labels are approximate; the major tick near 400 is at (685,160): atan2(173,208)\u224839.7\u00b0, which corresponds to 400 \u2192 scale is (39.7+135)/400 \u2248 0.4375\u00b0/kPa. Using 0 tick at (279,503): dx=-233, dy=135 \u2192 angle -60\u00b0... that gives -120\u00b0? atan2(-233,-135) \u2192 angle from top = -120\u00b0. So span 0 at -120\u00b0, 400 at 39.7\u00b0: 159.7\u00b0 per 400 \u2192 0.399\u00b0/kPa. Then 600 at 39.7+79.9=119.6\u00b0, vs. observed 600 tick at (745,500): dx=233,dy=132 \u2192 60.5\u00b0... inconsistent; the scale is nonlinear-looking, so I'll estimate from the 200 and 400 ticks: 200 tick at (338,161): dx=-174,dy=-207 \u2192 angle -40\u00b0. 400 at 39.7\u00b0. So 200 units = 79.7\u00b0, 0.3985\u00b0/kPa. Needle at 32.1\u00b0: 400 - (39.7-32.1)/0.3985 \u2248 400 - 19 \u2248 381.\n\n{\"answer\": 381, \"confidence\": 0.6}",
+  "answer": 381,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 673,
+  "cost_usd": 0.000454,
+  "latency_s": 4.01,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

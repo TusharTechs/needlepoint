@@ -1,0 +1,7 @@
+{
+  "task_id": "np-45b181451e62",
+  "image": "image.png",
+  "question": "What is the reading of PT-804, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

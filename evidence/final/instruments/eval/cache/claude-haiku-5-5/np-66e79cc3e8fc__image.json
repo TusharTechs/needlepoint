@@ -1,0 +1,16 @@
+{
+  "task_id": "np-66e79cc3e8fc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-433 needle points near 0 (top, around 5-ish... actually near 5). PT-433 needle at about 5.0 bar (slightly left of top, between 4 and 6, near 5). PT-506 needle points near 2 (about 2.0). So PT-433 is higher.\n\n{\"answer\": \"PT-433\", \"confidence\": 0.9}",
+  "answer": "PT-433",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 117,
+  "cost_usd": 0.000178,
+  "latency_s": 1.5,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

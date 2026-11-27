@@ -1,0 +1,16 @@
+{
+  "task_id": "np-45e66ac17626",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 0 and 5, closer to 5... Let's estimate. Gauge spans from 0 at about (258,515)-ish angle to 30 at (766,515). The center is at (512,368). Needle tip at (548,356) direction... actually needle goes from center toward lower-left at (258,450). Angle: dx=-254, dy=82 (down). Angle below horizontal-left: atan(82/254)\u224817.9\u00b0.\n\nScale: 0 tick at (279,502): dx=-233, dy=134 \u2192 angle \u2248 29.9\u00b0 below horizontal. 30 tick at (746,500): dx=234, dy=132 \u2192 angle \u2248 29.4\u00b0 below horizontal on right. So the scale spans from 210\u00b0 (left, 30\u00b0 below horizontal) going clockwise over the top to -30\u00b0, total 240\u00b0 for 30 kW \u2192 8\u00b0 per kW.\n\nNeedle angle: 180\u00b0 + 17.9\u00b0 = 197.9\u00b0 in standard orientation (measured counterclockwise from +x, with y up). Zero at 180+30=210\u00b0. Difference: 210 \u2212 197.9 = 12.1\u00b0, divided by 8 = 1.5 kW.\n\n{\"answer\": 1.5, \"confidence\": 0.6}",
+  "answer": 1.5,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 397,
+  "cost_usd": 0.000316,
+  "latency_s": 2.67,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

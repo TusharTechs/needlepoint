@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ad84aca0b0f3",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": 34, \"confidence\": 1}",
+  "answer": 34,
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1162,
+  "output_tokens": 120,
+  "cost_usd": 0.000164,
+  "latency_s": 1.84,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

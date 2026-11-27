@@ -1,0 +1,7 @@
+{
+  "task_id": "np-988ce28b63cf",
+  "image": "image.png",
+  "question": "What is the reading of PT-205, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

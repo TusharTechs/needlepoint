@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4c2f2e9c5b8a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at the left (about 225\u00b0 from top... actually at 180\u00b0 left) to 1.6 at the right (0\u00b0 right side). Major ticks: 0.0 at left horizontal, 0.4, 0.8 at top, 1.2, 1.6 at right horizontal. So the sweep is 270\u00b0 over 1.6 MPa? Check: 0.0 at angle 180\u00b0 (left), 0.8 at 90\u00b0 (top), 1.6 at 0\u00b0 (right). So 0.8 MPa per 90\u00b0, i.e., 0.4 per 45\u00b0. Span 180\u00b0 over 1.6 MPa, going clockwise from left through top to right.\n\nNeedle: pivot at (512, 368), tip at (387, 133). Vector: dx = -125, dy = -235 (up). Angle from positive x-axis (standard, y up): atan2(235, -125) \u2248 180\u00b0 - 62\u00b0 = 118\u00b0. Measured from left (180\u00b0) clockwise: 180 - 118 = 62\u00b0. Value = 62/180 \u00d7 1.6 \u2248 0.55 MPa.\n\n{\"answer\": 0.55, \"confidence\": 0.7}",
+  "answer": 0.55,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 372,
+  "cost_usd": 0.000304,
+  "latency_s": 2.42,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

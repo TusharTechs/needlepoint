@@ -1,0 +1,16 @@
+{
+  "task_id": "np-edd43e044df4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-534 display reads approximately 22.00 (digits \"2 2 0 0\" style... let's read: \"0 2 3 0 0\"? The display shows 5 digits with decimal; the value appears as 2.3.0.0 roughly, i.e., around 23.00 or 2.00 area). Alarm limit is 67.26. The reading is well below 67.26.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 140,
+  "cost_usd": 0.000192,
+  "latency_s": 1.33,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

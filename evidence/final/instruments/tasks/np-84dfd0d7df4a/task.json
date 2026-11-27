@@ -1,0 +1,7 @@
+{
+  "task_id": "np-84dfd0d7df4a",
+  "image": "image.png",
+  "question": "What is the reading of PT-929, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

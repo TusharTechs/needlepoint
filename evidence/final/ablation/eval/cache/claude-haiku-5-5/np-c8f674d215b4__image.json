@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c8f674d215b4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from -1.0 at the left (about 225\u00b0 position) to 3.0 at the right. The needle points between 1.0 (top center) and 2.0, closer to 2.0. The needle angle: pivot at (512,368), tip at (677,158). Angle from vertical: dx=165, dy=210 \u2192 atan(165/210)\u224838\u00b0 clockwise from top.\n\nScale: 1.0 at 0\u00b0, 2.0 at about the position of tick near (625,105)/(685,190)... The major ticks: 0.0 at about -36\u00b0, 1.0 at 0\u00b0, 2.0 at about +36\u00b0(tick at (625,100) \u2192 dx=113, dy=268 \u2192 23\u00b0? Let's check: the 2.0 label tick at (685,190): dx=173, dy=178 \u2192 44\u00b0). So 1 bar \u2248 40\u00b0-ish spacing; -1.0 at (267,368)\u2192 -90\u00b0, 3.0 at (757,368)\u2192 +90\u00b0. So 180\u00b0 for 4 bar \u2192 45\u00b0 per bar. Needle at 38\u00b0 \u2192 1 + 38/45 \u2248 1.84.\n\n{\"answer\": 1.8, \"confidence\": 0.7}",
+  "answer": 1.8,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 380,
+  "cost_usd": 0.000307,
+  "latency_s": 2.72,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

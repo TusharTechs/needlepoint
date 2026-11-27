@@ -1,0 +1,16 @@
+{
+  "task_id": "np-496bc24fb5e2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 20 and 30... let's estimate. Scale: 0 at lower-left (about 225\u00b0 from top... ), 50 at lower-right. The major ticks: 0 at angle ~ (-135\u00b0 from top), 10 at ~-108\u00b0, 20 at ~-72\u00b0... Actually ticks 0,10,20,30,40,50 spaced 27\u00b0 apart? Check: 0 at (257,515) relative to center (512,368): dx=-255, dy=147 \u2192 angle from top \u2248 -120\u00b0. 50 at (723,490): dx=211, dy=122 \u2192 angle \u2248 +120\u00b0. So 240\u00b0 span for 50 units? Then 10 units \u2248 48\u00b0. But 20 at (413,144): dx=-99, dy=-224 \u2192 angle \u2248 -24\u00b0. From 0 at -120\u00b0, 20 units would be -120+96=-24\u00b0. Consistent: 4.8\u00b0 per unit.\n\nNeedle: tip at (567,107): dx=55, dy=-261 \u2192 angle \u2248 +12\u00b0. Value = (12+120)/4.8 \u2248 27.5.\n\n{\"answer\": 27.5, \"confidence\": 0.7}",
+  "answer": 27.5,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 370,
+  "cost_usd": 0.000302,
+  "latency_s": 2.28,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

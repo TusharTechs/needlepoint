@@ -1,0 +1,7 @@
+{
+  "task_id": "np-a88380263a7d",
+  "image": "image.png",
+  "question": "What is the actual value shown by ST-360, in rpm? Apply any multiplier printed on the instrument.",
+  "answer_type": "number",
+  "unit": "rpm"
+}

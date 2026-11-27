@@ -1,0 +1,16 @@
+{
+  "task_id": "np-671a46e1ce73",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": 0.0, \"confidence\": 0.6}",
+  "answer": 0.0,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 22,
+  "cost_usd": 0.000129,
+  "latency_s": 0.82,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

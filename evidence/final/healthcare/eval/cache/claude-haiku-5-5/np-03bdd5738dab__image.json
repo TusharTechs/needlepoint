@@ -1,0 +1,16 @@
+{
+  "task_id": "np-03bdd5738dab",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- TEMP-644: needle at ~37, red zone starts around 42 \u2192 not in alarm.\n- BP-752: digital display reads 191.9? The display shows \"1?9\" ... the digital readout appears to be around 189/190-ish, alarm limit 191.9. Reading shows value below limit \u2192 not in alarm.\n- TEMP-679: needle at ~34, red zone starts around 45/30 range edges (red at low end 30-31 and high end 41-45). Needle at 34 is not in red \u2192 not in alarm.\n- BP-374: bar at ~290, red marker at ~240-280 region; the bar reaches ~290 which is above the alarm marker at ~240 \u2192 in alarm.\n\nCount: 1\n\n{\"answer\": 1, \"confidence\": 0.6}",
+  "answer": 1,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 261,
+  "cost_usd": 0.000251,
+  "latency_s": 2.11,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

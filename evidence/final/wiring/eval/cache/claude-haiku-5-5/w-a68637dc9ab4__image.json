@@ -1,0 +1,16 @@
+{
+  "task_id": "w-a68637dc9ab4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Tracing L6: horizontal to around x=395, then crosses down-right to y=658 at x\u2248510, then horizontal to R6.\n\n{\"answer\": \"R6\", \"confidence\": 0.93}",
+  "answer": "R6",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1212,
+  "output_tokens": 66,
+  "cost_usd": 0.000154,
+  "latency_s": 0.93,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

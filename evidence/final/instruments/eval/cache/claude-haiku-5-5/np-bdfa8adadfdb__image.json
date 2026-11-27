@@ -1,0 +1,16 @@
+{
+  "task_id": "np-bdfa8adadfdb",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading TT-311: needle points near 0 to slightly above... The needle goes from center (764,179) toward (650,128) direction. Scale: 0 at about (677,132), 10 at (716,97), 20 at (764,85)? Actually labels: 20 at top (764,85), 0 at left-upper (677,132). The needle points to (650,128), which is beyond 0, so negative: roughly -3 to -5\u00b0C. Estimate about -4.\n\nTT-976: needle points toward (781,434) from center (764,556). Top is 20 at (764,430)... the 20 label is at (764,462) and tick at top (764,420). The needle at (781,434) is slightly right of top, so about 22-23\u00b0C. Estimate about 22.\n\nDifference: -4 - 22 = -26.\n\n{\"answer\": -26, \"confidence\": 0.4}",
+  "answer": -26,
+  "confidence": 0.4,
+  "parsed": true,
+  "input_tokens": 1185,
+  "output_tokens": 276,
+  "cost_usd": 0.000257,
+  "latency_s": 2.32,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

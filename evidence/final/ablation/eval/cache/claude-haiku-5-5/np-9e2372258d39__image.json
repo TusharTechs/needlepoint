@@ -1,0 +1,16 @@
+{
+  "task_id": "np-9e2372258d39",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 100 and 120. The 100 label is at about angle position; the needle tip at (674,157) relative to center (512,368). Angle: dx=162, dy=-211 \u2192 angle from vertical = atan(162/211)\u224837.5\u00b0. Scale: 0 at lower-left (~-135\u00b0 from top... let's check). Tick 0 at (300,490): dx=-212, dy=122 \u2192 angle from vertical \u2248 -120\u00b0. Tick 160 at (723,490): dx=211, dy=122 \u2192 +120\u00b0. So 240\u00b0 spans 0\u2013160 (160 units over 240\u00b0, 1.5\u00b0 per unit... actually 240\u00b0/160 = 1.5\u00b0/psi). Needle at 37.5\u00b0 \u2192 120 + ... value = (37.5+120)/1.5 = 105.\n\n{\"answer\": 105, \"confidence\": 0.85}",
+  "answer": 105,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 272,
+  "cost_usd": 0.000253,
+  "latency_s": 2.02,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

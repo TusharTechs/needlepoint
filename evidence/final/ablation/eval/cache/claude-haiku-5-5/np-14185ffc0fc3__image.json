@@ -1,0 +1,16 @@
+{
+  "task_id": "np-14185ffc0fc3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left (about 225\u00b0 from top... ) to 600+ at lower-right. Major ticks: 0 at angle ~ -135\u00b0 (lower-left), 600 at ~ +135\u00b0... Let's estimate geometry: center (512,368). Needle tip at (775,320): dx=263, dy=-48 (up). Angle from vertical up: atan2(263,48) \u2248 79.7\u00b0 clockwise from top.\n\nScale: 0 at bottom-left, tick at (300,490): dx=-212, dy=122 \u2192 angle from top clockwise = atan2(-212,-122) \u2248 -120\u00b0 (i.e., 240\u00b0). 600 tick at (723,490): dx=211, dy=122 \u2192 angle \u2248 120\u00b0. So the span is 240\u00b0 for 600 kPa, i.e., 0.4 kPa per degree... 240\u00b0/600 = 0.4\u00b0/kPa.\n\nNeedle at 79.7\u00b0: value = (79.7 + 120)/0.4 = 199.7/0.4 \u2248 499.\n\nCheck: 300 at top (0\u00b0): (0+120)/0.4=300 \u2713.\n\n{\"answer\": 500, \"confidence\": 0.85}",
+  "answer": 500,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 391,
+  "cost_usd": 0.000313,
+  "latency_s": 2.35,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

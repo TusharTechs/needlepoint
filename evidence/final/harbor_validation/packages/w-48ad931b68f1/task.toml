@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "needlepoint/w-48ad931b68f1"
+version = "1.0.0"
+description = "NEEDLEPOINT visual task (TRACE, wiring): answer a question grounded in the image."
+authors = []
+keywords = ["visual", "needlepoint", "wiring", "trace"]
+
+[metadata]
+generator = "needlepoint"
+generator_version = "0.2.0"
+generator_seed = 20261208000010
+spec_hash = "sha256:633c738526c1026c3bf82a48836ec8294d944c8fced34d78ac4e984431f7364e"
+image_sha256 = "76889efd236839add20ea8757756934262d6830261a6fa9ca5673a171d80acec"
+op = "TRACE"
+difficulty = 1
+license = "MIT"
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

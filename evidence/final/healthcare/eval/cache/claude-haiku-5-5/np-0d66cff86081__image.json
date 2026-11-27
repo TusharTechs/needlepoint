@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0d66cff86081",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TEMP-790 fill top is at about y=258. Scale: 45 at y=105, 30 at y=652, so 547px per 15\u00b0C \u2248 36.5 px/\u00b0C. From 30 at y=652: (652-258)/36.47 \u2248 10.8 \u2192 40.8\u00b0C.\n\n{\"answer\": 40.8, \"confidence\": 0.8}",
+  "answer": 40.8,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 119,
+  "cost_usd": 0.000177,
+  "latency_s": 1.51,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

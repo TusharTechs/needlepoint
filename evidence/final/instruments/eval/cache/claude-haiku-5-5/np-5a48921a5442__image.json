@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5a48921a5442",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "LT-559 needle points at about 62%, which is below the red zone starting around 80%. So not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 56,
+  "cost_usd": 0.00015,
+  "latency_s": 2.0,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5124c909e8bc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans from -40 (bottom left) to 70 or so. Labeled: -20 at lower-left, 0 at upper-left, 20 at top, 40 at upper-right, 60 at lower-right. The needle points left of center slightly below horizontal, toward the position around -30 region? Let's estimate: the needle tip at (248, 408) from center (512, 368). Angle: dx=-264, dy=40 (downward). Angle below horizontal-left \u2248 atan(40/264) \u2248 8.6\u00b0.\n\nScale: 0 at (332,266) relative to center: dx=-180, dy=-102 \u2192 angle above horizontal-left \u2248 29.6\u00b0. 20 at top (90\u00b0). So 20\u00b0C corresponds to 90\u00b0 \u2192 20 degrees per 60.4\u00b0? Let's check 40: at (689,266): dx=177, dy=-102 \u2192 angle from horizontal-right \u2248 30\u00b0, i.e., 150\u00b0 from left... Using standard angles: 0 at 150\u00b0, 20 at 90\u00b0, 40 at 30\u00b0. So 20\u00b0C per 60\u00b0, i.e., 3\u00b0/\u00b0C.\n\nNeedle at 180+8.6 = 188.6\u00b0 in standard math (pointing left and slightly down). Value = 0 + (150 - 188.6)/3 = -12.9\u00b0C.\n\nCheck -20 at 210\u00b0: (150-210)/3 = -20 \u2713.\n\nSo reading \u2248 -13.\n\n{\"answer\": -13, \"confidence\": 0.6}",
+  "answer": -13,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 483,
+  "cost_usd": 0.000359,
+  "latency_s": 3.18,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

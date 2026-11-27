@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4602c62aa18e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-408 reads about 70 m\u00b3/h, while FT-826 reads about 46 m\u00b3/h. So FT-408 is higher.\n\n{\"answer\": \"FT-408\", \"confidence\": 0.95}",
+  "answer": "FT-408",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 67,
+  "cost_usd": 0.000153,
+  "latency_s": 0.83,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

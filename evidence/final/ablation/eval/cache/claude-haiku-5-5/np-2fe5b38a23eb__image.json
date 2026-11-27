@@ -1,0 +1,16 @@
+{
+  "task_id": "np-2fe5b38a23eb",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 40 and 50, close to 44. The scale: 0 at bottom-left (225\u00b0), 100 at bottom-right (-45\u00b0), sweep 270\u00b0 over 100 units, 2.7\u00b0 per unit. Needle angle: from center (512,368) to tip (449,108): dx=-63, dy=-260, angle from vertical \u2248 -13.6\u00b0. Value = 50 + (-13.6/2.7) \u2248 50 - 5.0 = 45.\n\n{\"answer\": 45, \"confidence\": 0.8}",
+  "answer": 45,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 173,
+  "cost_usd": 0.000204,
+  "latency_s": 1.43,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

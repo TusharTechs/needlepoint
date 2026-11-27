@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3e5ae120792f",
+  "image": "image.png",
+  "question": "What is the reading of O2 CYL B minus the reading of O2 CYL F, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

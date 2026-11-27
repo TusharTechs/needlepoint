@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c20b1588df4b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The ST-998 gauge has scale 0 to 40+ with major ticks at 0, 10, 20, 30, 40. The needle is not visible (center dot only, no needle drawn), so the reading cannot be determined.\n\n{\"answer\": \"cannot determine\", \"confidence\": 0.85}",
+  "answer": "cannot determine",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1178,
+  "output_tokens": 97,
+  "cost_usd": 0.000166,
+  "latency_s": 1.09,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

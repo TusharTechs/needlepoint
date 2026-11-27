@@ -1,0 +1,7 @@
+{
+  "task_id": "np-a4dcd1687afc",
+  "image": "image.png",
+  "question": "What is the reading of ET-392, in V?",
+  "answer_type": "number",
+  "unit": "V"
+}

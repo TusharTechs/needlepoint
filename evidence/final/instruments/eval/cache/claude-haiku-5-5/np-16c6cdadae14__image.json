@@ -1,0 +1,16 @@
+{
+  "task_id": "np-16c6cdadae14",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-700 digital display shows a value (appears to be around 108.8 or 108.9 psi region? The digits read \"0 0 0 8\"? Let's interpret: the display shows \"108.8\"-like digits but partially obscured. The alarm limit is 108.9. The displayed value appears to be \"0.0.8.8\" style... The visible digits seem to be \"0 0 0 8\" pattern with leading dim segments, suggesting a value like 88.8 or 0088, which is below 108.9.\n\n{\"answer\": \"no\", \"confidence\": 0.7}",
+  "answer": "no",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 182,
+  "cost_usd": 0.000213,
+  "latency_s": 1.62,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

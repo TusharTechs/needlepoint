@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e11e31efa9d6",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points toward about 4-5 kW, well away from the red zone (which begins near 25 kW and extends to 30+). So the instrument is not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 73,
+  "cost_usd": 0.000159,
+  "latency_s": 0.87,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

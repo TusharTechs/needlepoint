@@ -1,0 +1,248 @@
+{
+  "task_id": "np-db75ba1abb21",
+  "op": "COMPARE",
+  "trace": [
+    "READ PT-835 -> 2.15",
+    "READ PT-375 -> 1.65",
+    "max -> PT-835"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000151
+  },
+  "spec_hash": "sha256:fa2b206f04010fe2a000084876118e6ad8c5937df493cbd724b44d959677f6da",
+  "image_sha256": "f0714c30219091df894f04adf3736bdfa2d73e1e0b3e5d0db5d3c2f71d6f540a",
+  "dhash": "8c8c8cacacac8ccc",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-835": {
+      "ok": true,
+      "value": 2.156102964599228,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "PT-375": {
+      "ok": true,
+      "value": 1.657892847258124,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COMPARE",
+    "profile": "industrial",
+    "difficulty": 1,
+    "n_instruments": 2,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 13
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 13
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-835",
+    "PT-375"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000151",
+    "seed": 20261206000151,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "PT-375",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 1.65,
+        "bands": [
+          {
+            "lo": 1.9,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.13180325853722324,
+          "len_frac": 0.7436614363388234
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 13
+        },
+        "box": [
+          14,
+          14,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-835",
+        "scale": {
+          "vmin": -1.0,
+          "vmax": 3.0,
+          "major_step": 0.5,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 2.15,
+        "bands": [
+          {
+            "lo": 1.9,
+            "hi": 3.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.13180325853722324,
+          "len_frac": 0.7436614363388234
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 13
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

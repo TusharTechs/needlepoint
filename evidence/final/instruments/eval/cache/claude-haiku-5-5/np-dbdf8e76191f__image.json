@@ -1,0 +1,16 @@
+{
+  "task_id": "np-dbdf8e76191f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- TT-180: digital reads 90.8 (approx), alarm limit 76.9 \u2192 at/above limit \u2192 in alarm.\n- IT-696: digital reads 5.8? Display shows \"5.8\" approximately (low value, appears \"58\" with decimal, possibly 5.8 or 58 is hard). Alarm limit 34.3. The reading appears to be about 5.8 or 5.8/below 34.3 \u2192 not in alarm.\n- JT-950: needle at about 22 kW, red zone starts around 20 \u2192 in alarm.\n- PT-286: bar fill at about 1.2 bar; red zones are at ~2.0\u20133.0 and ~-0.5 to -1.0. Fill at 1.2 is not in red \u2192 not in alarm.\n\nCount: 2\n\n{\"answer\": 2, \"confidence\": 0.8}",
+  "answer": 2,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 280,
+  "cost_usd": 0.000261,
+  "latency_s": 1.95,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

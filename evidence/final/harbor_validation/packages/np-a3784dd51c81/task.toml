@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "needlepoint/np-a3784dd51c81"
+version = "1.0.0"
+description = "NEEDLEPOINT visual task (DIFF, instruments): answer a question grounded in the image."
+authors = []
+keywords = ["visual", "needlepoint", "instruments", "diff"]
+
+[metadata]
+generator = "needlepoint"
+generator_version = "0.1.0"
+generator_seed = 20261207000021
+spec_hash = "sha256:fb8e6b5652e7418ef97ffa349c16e2c6140359f49d1a6d59313e706393ad3923"
+image_sha256 = "b5ddab499eae05f4023a566163ea4a1383d7078f759cf320aac9ae53764f05f5"
+op = "DIFF"
+difficulty = 1
+license = "MIT"
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

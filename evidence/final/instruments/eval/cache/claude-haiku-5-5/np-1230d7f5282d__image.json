@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1230d7f5282d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-747 bar fills to about y=490. Scale: 0 at y=618, 600 at y=105. So 600 units per 513 px, ~1.169 per px. Value = (618-490)*1.169 \u2248 149.6, about 150.\n\n{\"answer\": 150, \"confidence\": 0.85}",
+  "answer": 150,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 103,
+  "cost_usd": 0.000169,
+  "latency_s": 1.11,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

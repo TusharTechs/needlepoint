@@ -1,0 +1,7 @@
+{
+  "task_id": "np-f3d1877b3f41",
+  "image": "image.png",
+  "question": "What is the reading of PT-653 minus the reading of PT-926, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

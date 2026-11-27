@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0dbfeccd80e3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-537 reads about 6.9 bar (needle just past 7, near 6.8-6.9). PT-282 reads about 1.7 bar (needle between 1 and 2, closer to 2... pointing near 1.7).\n\nDifference \u2248 6.9 - 1.7 = 5.2\n\n{\"answer\": 5.2, \"confidence\": 0.6}",
+  "answer": 5.2,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1185,
+  "output_tokens": 121,
+  "cost_usd": 0.000179,
+  "latency_s": 1.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

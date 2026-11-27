@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d77684dabed8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 180\u00b0 position) to 100 at the right (0\u00b0 position), a 180\u00b0 sweep... Let's check: 0 at left horizontal (y=367), 100 at right horizontal (y=367). So 100 units span 180\u00b0, i.e., 1.8\u00b0 per unit.\n\nNeedle goes from center (512,368) to tip (758,267). Angle: dx=246, dy=101 (upward). Angle above horizontal right = atan(101/246) \u2248 22.3\u00b0. From the right horizontal (100 position), that's 22.3\u00b0 counterclockwise from 100 toward 0 direction... Value = 100 \u2212 22.3/1.8 \u2248 100 \u2212 12.4 \u2248 87.6.\n\n{\"answer\": 87.6, \"confidence\": 0.8}",
+  "answer": 87.6,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 262,
+  "cost_usd": 0.000249,
+  "latency_s": 2.19,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

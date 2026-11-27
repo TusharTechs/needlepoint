@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c66618d5f865",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-874 bar fill top is at about y=500. Scale: 600 at y=105, 0 at y=603. So per 100 kPa \u2248 83 px. Fill top at 500: (603-500)/498*600 \u2248 124 kPa.\n\n{\"answer\": 124, \"confidence\": 0.7}",
+  "answer": 124,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 105,
+  "cost_usd": 0.00017,
+  "latency_s": 1.33,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

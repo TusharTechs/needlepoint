@@ -1,0 +1,16 @@
+{
+  "task_id": "np-773af6ca16a1",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- BP-372 digital: reading appears around 180-ish? Digits show \"1 0 0 1\"? Alarm limit 209.6. The display reads something like \"188.1\" or similar, below 209.6 \u2192 not in alarm.\n- O2 CYL B: bar gauge reads ~240, red zone starts ~180 \u2192 in alarm range.\n- SUCTION-602: needle at about -80 kPa, red zone is near -20 to 0 \u2192 not in alarm.\n- O2 CYL C: reading ~118, red zone starts ~175 \u2192 not in alarm.\n\nCount: 1\n\n{\"answer\": 1, \"confidence\": 0.8}",
+  "answer": 1,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 218,
+  "cost_usd": 0.00023,
+  "latency_s": 2.2,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

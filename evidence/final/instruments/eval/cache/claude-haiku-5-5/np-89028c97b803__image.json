@@ -1,0 +1,16 @@
+{
+  "task_id": "np-89028c97b803",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-262 needle points at about 2.3 bar, and the red zone starts around 2.2-2.3 on this gauge (red arc from roughly 2.2 to 3.0). The needle tip is at around 2.1-2.2, near the boundary. The needle appears to lie just before the red arc begins, at the inner edge. It seems the needle is within the white region, just short of red.\n\n{\"answer\": \"no\", \"confidence\": 0.6}",
+  "answer": "no",
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 144,
+  "cost_usd": 0.000194,
+  "latency_s": 1.32,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

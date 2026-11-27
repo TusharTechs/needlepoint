@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4fc525fb94bc",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "```json\n{\"answer\": \"O2 FLOW C\", \"confidence\": 1}\n```",
+  "answer": "O2 FLOW C",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1171,
+  "output_tokens": 131,
+  "cost_usd": 0.00017,
+  "latency_s": 54.61,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

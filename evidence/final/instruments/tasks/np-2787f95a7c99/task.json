@@ -1,0 +1,7 @@
+{
+  "task_id": "np-2787f95a7c99",
+  "image": "image.png",
+  "question": "What is the reading of PT-915, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

@@ -1,0 +1,479 @@
+{
+  "task_id": "np-3248755d556b",
+  "op": "COMPARE",
+  "trace": [
+    "READ PT-529 -> 75",
+    "READ PT-994 -> 135",
+    "max -> PT-994"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000220
+  },
+  "spec_hash": "sha256:2ade7e2322399dd1fd95f980fa6fe5804a5a0cb399ca010c09613146e35ffcfe",
+  "image_sha256": "012402732eceb396d82c73db8e24c5dee3529c71709eca6a1808e23198135135",
+  "dhash": "96b6b6b692b3b2b2",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "PT-529": {
+      "ok": true,
+      "value": 73.79595863217735,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "PT-994": {
+      "ok": true,
+      "value": 135.24900744717846,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COMPARE",
+    "profile": "industrial",
+    "difficulty": 4,
+    "n_instruments": 5,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::4:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "styles": [
+      {
+        "plate": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 14
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 14
+      },
+      {
+        "plate": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 15
+      },
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 14
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "PT-529",
+    "PT-994"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000220",
+    "seed": 20261206000220,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "PT-467",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 125.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 25.0
+          },
+          {
+            "lo": 135.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1435387690227313,
+          "len_frac": 0.7444177409517464
+        },
+        "style": {
+          "plate": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 17
+        },
+        "box": [
+          14,
+          14,
+          336,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-607",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 155.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 25.0
+          },
+          {
+            "lo": 135.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1435387690227313,
+          "len_frac": 0.7444177409517464
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 14
+        },
+        "box": [
+          350,
+          14,
+          673,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-529",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 75.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 25.0
+          },
+          {
+            "lo": 135.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1435387690227313,
+          "len_frac": 0.7444177409517464
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 14
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-521",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 80.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 25.0
+          },
+          {
+            "lo": 135.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1435387690227313,
+          "len_frac": 0.7444177409517464
+        },
+        "style": {
+          "plate": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 15
+        },
+        "box": [
+          14,
+          391,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "PT-994",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 160.0,
+          "major_step": 20.0,
+          "minor_per": 4,
+          "unit": "psi",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 135.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 25.0
+          },
+          {
+            "lo": 135.0,
+            "hi": 160.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1435387690227313,
+          "len_frac": 0.7444177409517464
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 14
+        },
+        "box": [
+          350,
+          391,
+          673,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {
+      "blur": 0.52,
+      "noise": 4.4,
+      "jpeg": 74,
+      "light": 0.06,
+      "light_dir": 270.0,
+      "noise_seed": 153281144
+    },
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b628351073dc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The green fill top is at y\u2248521. Scale: 0 at y\u2248609, 400 at y\u2248105. So 400 units over 504 px, 1.26 px/unit. Height from 0: 609-521=88 px \u2192 88/1.26 \u2248 69.8 \u2248 70.\n\n{\"answer\": 70, \"confidence\": 0.85}",
+  "answer": 70,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 114,
+  "cost_usd": 0.000174,
+  "latency_s": 1.32,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

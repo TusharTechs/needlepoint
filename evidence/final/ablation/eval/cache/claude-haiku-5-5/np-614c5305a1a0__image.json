@@ -1,0 +1,16 @@
+{
+  "task_id": "np-614c5305a1a0",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 180\u00b0) to 50 at the right (about 0\u00b0), with major ticks every 10 units. The needle points between 20 and 30, closer to 30. The needle angle: from center (512,368) to tip (553,104): dx=41, dy=-264, angle from vertical \u2248 8.8\u00b0 to the right. Total sweep is 180\u00b0 for 50 units, so 3.6\u00b0 per unit. 8.8\u00b0/3.6\u00b0 \u2248 2.4 units right of center (25), giving \u2248 27.5.\n\n{\"answer\": 27.5, \"confidence\": 0.7}",
+  "answer": 27.5,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 199,
+  "cost_usd": 0.000217,
+  "latency_s": 1.6,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

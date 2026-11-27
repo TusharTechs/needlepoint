@@ -1,0 +1,7 @@
+{
+  "task_id": "np-7bc43ceaf757",
+  "image": "image.png",
+  "question": "What is the reading of PT-847 minus the reading of PT-714, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

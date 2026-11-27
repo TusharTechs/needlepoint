@@ -1,0 +1,16 @@
+{
+  "task_id": "np-2e7f8f05c785",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-563 gauge scale runs 0 to 10 bar with the needle pointing between 6 and 8, closer to 7.\n\n{\"answer\": 7.3, \"confidence\": 0.6}",
+  "answer": 7.3,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 66,
+  "cost_usd": 0.00015,
+  "latency_s": 1.11,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

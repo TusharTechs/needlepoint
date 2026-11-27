@@ -1,0 +1,16 @@
+{
+  "task_id": "np-717e0ca798c5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points at approximately 175 kPa, well outside the red zone which begins around 430 kPa.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 54,
+  "cost_usd": 0.000149,
+  "latency_s": 1.07,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

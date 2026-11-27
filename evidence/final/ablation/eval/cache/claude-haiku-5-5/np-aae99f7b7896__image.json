@@ -1,0 +1,16 @@
+{
+  "task_id": "np-aae99f7b7896",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left (about 225\u00b0 from top going clockwise) to 100 at lower-right. Major ticks: 0, 20, 40, 60, 80, 100. The needle points between 40 and 60, closer to 40.\n\nAngle calculation: 0 is at about -225\u00b0 (i.e., 225\u00b0 counterclockwise from top), 100 at +45\u00b0... Let's map: 0 at angle 225\u00b0 (clockwise from top), 100 at 135\u00b0+360 \u2192 spanning 270\u00b0. Each unit = 2.7\u00b0.\n\nNeedle tip at (456, 108), center (512, 368). dx = -56, dy = -260 (upward). Angle from top clockwise: atan2(dx, -dy) = atan2(-56, 260) \u2248 -12.1\u00b0, i.e., 347.9\u00b0.\n\nValue = (347.9 - 225)/2.7 \u2248 45.5... check: from 0 at 225\u00b0 clockwise going through top (360\u00b0) to 45\u00b0 (100). Value at 347.9\u00b0: (347.9 - 225)/2.7 = 45.5.\n\n{\"answer\": 45.5, \"confidence\": 0.8}",
+  "answer": 45.5,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 371,
+  "cost_usd": 0.000303,
+  "latency_s": 2.36,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

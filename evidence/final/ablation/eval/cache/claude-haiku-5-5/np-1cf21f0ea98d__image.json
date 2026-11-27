@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1cf21f0ea98d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans 0 to 300 over a 270\u00b0 arc (from left at 0 to right at 300). The needle points slightly right of vertical top. Top (150) is at the vertical position; needle is at about x=525 at tip vs center x=512, slightly right, so value slightly above 150. Angle: needle tip (525,102), center (512,368): dx=13, dy=266, angle \u2248 2.8\u00b0 clockwise from vertical. Scale: 300 units per 270\u00b0, so 1\u00b0 \u2248 1.11 units. 2.8\u00b0 \u2248 3.1 units. Value \u2248 153.\n\n{\"answer\": 153, \"confidence\": 0.85}",
+  "answer": 153,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 216,
+  "cost_usd": 0.000225,
+  "latency_s": 1.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

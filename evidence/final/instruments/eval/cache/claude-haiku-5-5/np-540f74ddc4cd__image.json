@@ -1,0 +1,16 @@
+{
+  "task_id": "np-540f74ddc4cd",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points at about 36 on the rpm\u00d7100 scale, which lies within the red zone (red arc spans roughly 0 end to... actually red zones appear at low end ~0-3 and high end ~32-44). The needle at ~36 is inside the red arc near the 35 mark.\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 113,
+  "cost_usd": 0.000179,
+  "latency_s": 1.33,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

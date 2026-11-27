@@ -1,0 +1,16 @@
+{
+  "task_id": "np-190c5563d8b6",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-955 fill reaches about 8.3 bar; PT-842 reaches about 4.0 bar. PT-955 is higher.\n\n{\"answer\": \"PT-955\", \"confidence\": 0.97}",
+  "answer": "PT-955",
+  "confidence": 0.97,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 69,
+  "cost_usd": 0.000154,
+  "latency_s": 0.85,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

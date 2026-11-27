@@ -1,0 +1,7 @@
+{
+  "task_id": "np-b586fbb5b010",
+  "image": "image.png",
+  "question": "What is the reading of LT-660 minus the reading of LT-251, in m?",
+  "answer_type": "number",
+  "unit": "m"
+}

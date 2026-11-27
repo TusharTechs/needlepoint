@@ -1,0 +1,16 @@
+{
+  "task_id": "np-9165ecf43049",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-511 is a bar gauge reading about 590 kPa. There is a red marker at the top near 600, indicating the alarm threshold around 595-600. The bar top appears just below the red marker, so it's not in the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.7}",
+  "answer": "no",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 95,
+  "cost_usd": 0.00017,
+  "latency_s": 1.14,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

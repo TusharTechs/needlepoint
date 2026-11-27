@@ -1,0 +1,16 @@
+{
+  "task_id": "np-532c14b006ac",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-900 needle points at about 1.05 MPa (slightly past 1.0). PT-788 needle points at about 1.03 MPa... let's estimate more carefully.\n\nPT-900: needle from center (259,368) to tip (373,197). Angle: dx=114, dy=171 \u2192 angle from vertical \u2248 atan(114/171)=33.7\u00b0. Scale: 0 at about -135\u00b0 (lower-left), 1.6 at +135\u00b0... spacing: 0.8 at 0\u00b0 (vertical). So 0.8 MPa = 0\u00b0, full scale 1.6 at 135\u00b0? Check: 0.0 at -135\u00b0, 1.6 at +135\u00b0, so 270\u00b0 for 1.6 MPa \u2192 168.75\u00b0/MPa... per MPa: 270/1.6=168.75\u00b0. Angle 33.7\u00b0 \u2192 33.7/168.75=0.2 \u2192 1.0 MPa. So PT-900 \u2248 1.0.\n\nPT-788: needle from center (764,368) to tip (889,231). dx=125, dy=137 \u2192 angle=atan(125/137)=42.4\u00b0. 42.4/168.75=0.251 \u2192 1.05 MPa.\n\nDifference: 1.05 \u2212 1.0 \u2248 0.05.\n\n{\"answer\": 0.05, \"confidence\": 0.6}",
+  "answer": 0.05,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1186,
+  "output_tokens": 423,
+  "cost_usd": 0.00033,
+  "latency_s": 2.39,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-be8884fb71d0",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at left (about 225\u00b0 from top... actually at the horizontal left) to 5.0 at right horizontal. The needle points toward between 3.0 and 4.0, closer to 3.0 side... Let's estimate: 3.0 tick is at about angle where label at (575,175); 4.0 at (676,248). Needle tip at (625,128). Center at (512,368). Needle direction: dx=113, dy=-240, angle from vertical \u2248 atan(113/240) \u2248 25.2\u00b0. Major ticks: 0 at -90\u00b0 (left horizontal), 5 at +90\u00b0, so 36\u00b0 per unit. 25.2\u00b0 from vertical corresponds to 25.2/36 = 0.70 units past 2.5 (vertical is 2.5). So value \u2248 3.2.\n\n{\"answer\": 3.2, \"confidence\": 0.8}",
+  "answer": 3.2,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 290,
+  "cost_usd": 0.000262,
+  "latency_s": 2.33,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e00058f9170c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "JT-370 gauge: scale 0 at bottom-left (~225\u00b0), 30 at bottom-right, 10 at upper-left, 20 at upper-right. The needle points toward upper-left, near the 10 mark slightly to the left. The needle tip at approximately (706, 68) from center (764, 179). Angle: dx=-58, dy=-111 (up). Angle from vertical \u2248 atan(58/111) \u2248 27.6\u00b0 left of vertical. The 10 tick at (688, 90): dx=-76, dy=-89, angle \u2248 40.5\u00b0 left of vertical. The 20 tick at (852, 90): 40.5\u00b0 right. So 0 at 220\u00b0 from vertical-left... Scale: 10 units per 81\u00b0 span from 10 to 20 (40.5\u00b0 each side of 0-vertical=15 at top). Value at 27.6\u00b0 left: 15 - 27.6/81*30 \u2248 15 - 10.2 \u2248 4.8... wait check: top is 15, left side 10 at -40.5\u00b0, so per unit 4.05\u00b0... Value = 15 - 27.6/4.05 \u2248 15 - 6.8 = 8.2.\n\n{\"answer\": 8.2, \"confidence\": 0.6}",
+  "answer": 8.2,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 405,
+  "cost_usd": 0.00032,
+  "latency_s": 3.06,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

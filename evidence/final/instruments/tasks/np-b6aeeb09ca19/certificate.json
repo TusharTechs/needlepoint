@@ -1,0 +1,470 @@
+{
+  "task_id": "np-b6aeeb09ca19",
+  "op": "BIND",
+  "trace": [
+    "READ ET-303 -> 285 V"
+  ],
+  "steps": 1,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000386
+  },
+  "spec_hash": "sha256:b1eaec3866a17efe54996712324638030dbfdeef6339516022522a8963e833ea",
+  "image_sha256": "1d04df2fe9359a0bc2fd92944fe9885967049a5f0aca2b9885aef84f220d86b0",
+  "dhash": "96b6b6b6b2b3b2b2",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "ET-303": {
+      "ok": true,
+      "value": 285.4430379746834,
+      "alarm": true,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "BIND",
+    "profile": "industrial",
+    "difficulty": 4,
+    "n_instruments": 5,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:2"
+    ],
+    "same_scale_distractors": true,
+    "steps": 1
+  },
+  "surface": {
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "styles": [
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 13
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 13
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 17
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "ET-303"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000386",
+    "seed": 20261206000386,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      88,
+      96,
+      104
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "ET-376",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 190.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 40.0
+          },
+          {
+            "lo": 270.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.11008004738243794,
+          "len_frac": 0.7276130106990084
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 13
+        },
+        "box": [
+          14,
+          14,
+          336,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ET-722",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 215.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 40.0
+          },
+          {
+            "lo": 270.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.11008004738243794,
+          "len_frac": 0.7276130106990084
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 13
+        },
+        "box": [
+          350,
+          14,
+          673,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ET-853",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 160.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 40.0
+          },
+          {
+            "lo": 270.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.11008004738243794,
+          "len_frac": 0.7276130106990084
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 17
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ET-303",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 285.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 40.0
+          },
+          {
+            "lo": 270.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.11008004738243794,
+          "len_frac": 0.7276130106990084
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 17
+        },
+        "box": [
+          14,
+          391,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "ET-829",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "V",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 50.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 40.0
+          },
+          {
+            "lo": 270.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "label_every": 2,
+          "tube_frac": 0.11008004738243794,
+          "len_frac": 0.7276130106990084
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 17
+        },
+        "box": [
+          350,
+          391,
+          673,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {
+      "blur": 0.64,
+      "noise": 5.4,
+      "jpeg": 76,
+      "light": 0.02,
+      "light_dir": 17.9,
+      "noise_seed": 594531536
+    },
+    "generator_version": "0.1.0"
+  }
+}

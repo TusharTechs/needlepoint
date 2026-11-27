@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ac85c89c8595",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points toward the lower-left, near the 30 mark. The scale goes from about 30 at the lower-left tick (~30 label area) upward. The needle tip sits just past the 30 label toward the lower-left end, around 30-ish.\n\n{\"answer\": 30, \"confidence\": 0.6}",
+  "answer": 30,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 99,
+  "cost_usd": 0.000167,
+  "latency_s": 1.14,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

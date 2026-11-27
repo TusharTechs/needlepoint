@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c522e6862e61",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-404 reads about 375\u00b0C (green fill top near 375), while TT-446 reads about 85\u00b0C. So TT-404 is higher.\n\n{\"answer\": \"TT-404\", \"confidence\": 0.95}",
+  "answer": "TT-404",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 69,
+  "cost_usd": 0.000154,
+  "latency_s": 0.92,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

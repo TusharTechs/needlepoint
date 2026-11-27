@@ -1,0 +1,7 @@
+{
+  "task_id": "np-e4b3e8cb892e",
+  "image": "image.png",
+  "question": "What is the reading of PT-650, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-717e0ca798c5",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "The needle on PT-759 points to roughly 210 kPa. The red alarm zone starts at about 440 kPa, so the reading is well outside it.\n\n{\"answer\": \"no\", \"confidence\": 0.97}",
+  "answer": "no",
+  "confidence": 0.97,
+  "parsed": true,
+  "input_tokens": 1226,
+  "output_tokens": 70,
+  "cost_usd": 0.006304,
+  "latency_s": 1.43,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

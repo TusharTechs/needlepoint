@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b4a542c4d22c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-281 is a vertical thermometer scale from 30 to 230\u00b0F. The green fill reaches about 135\u00b0F. The red zones are at the top (around 200-230) and bottom (around 50-70). The fill at ~135 is in the green, not red.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 102,
+  "cost_usd": 0.000173,
+  "latency_s": 1.26,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

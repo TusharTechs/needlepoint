@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3248755d556b",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"PT-994\",\"confidence\":0.99}",
+  "answer": "PT-994",
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1028,
+  "output_tokens": 44,
+  "cost_usd": 0.000125,
+  "latency_s": 3.5,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

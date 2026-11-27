@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a003f387beef",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0 at bottom-left (around 225\u00b0 from top clockwise... ), 400 at lower-right, 200 at top, 300 at upper-right, 100 at upper-left.\n\nScale spans 270\u00b0 from 0 (at angle 225\u00b0 measured standard) to 400 at -45\u00b0... Let's calibrate: 200 at top (90\u00b0), 300 at about 45\u00b0 (upper right), so 100\u00b0C \u2248 45\u00b0. Thus 400 at 0\u00b0... and 0 at 180\u00b0+... 0 at ~225\u00b0 (lower-left). From 0 at 225\u00b0 to 400 at -45\u00b0: 270\u00b0 over 400, i.e. 0.675\u00b0/unit. Check 200: 225 - 135 = 90\u00b0. Good.\n\nNeedle: center (512,368), tip at (700,180). Vector dx=188, dy=188 up \u2192 angle 45\u00b0. Value = (225-45)/0.675 = 180/0.675 \u2248 266.7.\n\n{\"answer\": 267, \"confidence\": 0.8}",
+  "answer": 267,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 323,
+  "cost_usd": 0.000279,
+  "latency_s": 2.26,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

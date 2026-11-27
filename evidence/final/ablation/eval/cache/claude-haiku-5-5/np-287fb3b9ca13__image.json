@@ -1,0 +1,16 @@
+{
+  "task_id": "np-287fb3b9ca13",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points toward the lower-left, between -0.5 and -1.0. The scale: 0.0 at about angle 180\u00b0 (left, slightly above), -0.5 at about 210\u00b0, -1.0 at about 240\u00b0... Let's estimate using positions: center at (512,368). Needle tip at (282,500): dx=-230, dy=132 (down). Angle below horizontal-left: atan(132/230)\u224829.8\u00b0.\n\nScale ticks: 0.0 major tick at (227,292)-(275,304): direction roughly angle from center: tick at (251,298): dx=-261, dy=70 \u2192 angle above horizontal \u224815\u00b0. -0.5 tick at (240,480)-(286,462): point (263,471): dx=-249, dy=-103 \u2192 below horizontal \u224822.5\u00b0. -1.0 tick at (365,622)-(389,580): point (377,601): dx=-135, dy=-233 \u2192 angle \u224860\u00b0 below horizontal.\n\nSpacing between 0 and -0.5 ticks: from 15\u00b0 above to 22.5\u00b0 below = 37.5\u00b0 per 0.5 bar, so 75\u00b0 per bar. Needle at 29.8\u00b0 below horizontal: from 0 (+15\u00b0 above) the drop is 44.8\u00b0, giving 44.8/75 \u2248 0.6 bar below 0 \u2192 -0.6.\n\n{\"answer\": -0.6, \"confidence\": 0.7}",
+  "answer": -0.6,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 452,
+  "cost_usd": 0.000343,
+  "latency_s": 2.62,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

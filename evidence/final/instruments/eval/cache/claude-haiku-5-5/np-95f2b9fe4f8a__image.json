@@ -1,0 +1,16 @@
+{
+  "task_id": "np-95f2b9fe4f8a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left to 50 at bottom-right, with 60 degrees... Let's estimate the needle/red arc end. The red arc ends near the 40-45 region; the red zone starts at about the 60-degree tick... The pointer appears to be the red arc's upper end at the tick just past 40, roughly 41-42. The major ticks: 0 at about 225\u00b0 (bottom-left), 50 at about -45\u00b0 (bottom-right), spanning 270\u00b0 for 50 units, i.e., 5.4\u00b0 per unit. The red arc's top end is near angle ~ 87\u00b0-ish from the center (512,369): the point (793,325) gives angle atan2(44, 281) \u2248 8.9\u00b0 above horizontal. Angle from 225\u00b0 going clockwise to 8.9\u00b0: 225 - 8.9 = 216.1\u00b0 of sweep... Using value = (225 - \u03b8)/5.4 with \u03b8=8.9: (216.1)/5.4 \u2248 40.0.\n\n{\"answer\": 40, \"confidence\": 0.6}",
+  "answer": 40,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 344,
+  "cost_usd": 0.000289,
+  "latency_s": 3.04,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

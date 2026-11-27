@@ -1,0 +1,16 @@
+{
+  "task_id": "np-63176161757d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-413 reading: fill top at about y=477. Scale: 0 at y=611, 160 at y=105. So 506 px per 160 psi \u2192 3.1625 px/psi. (611-477)/3.1625 \u2248 42.4 psi.\n\nPT-703 reading: fill top at y=256. (611-256)/3.1625 \u2248 112.2 psi.\n\nDifference: 42.4 - 112.2 \u2248 -69.8\n\n{\"answer\": -70, \"confidence\": 0.7}",
+  "answer": -70,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1185,
+  "output_tokens": 168,
+  "cost_usd": 0.000202,
+  "latency_s": 1.18,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

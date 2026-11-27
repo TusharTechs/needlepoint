@@ -1,0 +1,7 @@
+{
+  "task_id": "np-8a2244bfa431",
+  "image": "image.png",
+  "question": "What is the reading of O2 CYL H minus the reading of O2 CYL C, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

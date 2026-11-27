@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7249530432b5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs 0 to 30 kW across roughly 270 degrees... The needle points from center (512,368) toward (768,462). Angle: dx=256, dy=94 (downward). Angle below horizontal \u2248 atan(94/256) \u2248 20.2\u00b0. Scale: 0 at lower-left (about -225\u00b0 from top... ), 30 at lower-right. The major ticks: 0 at (378,600), 30 at (645,600). Center (512,368). Vector to 0: dx=-134, dy=232 \u2192 angle below horizontal \u2248 60\u00b0 on left side. Vector to 30: dx=133, dy=232 \u2192 60\u00b0 on right side. So span is 300\u00b0, from 240\u00b0 (left-down) to -60\u00b0. The needle at -20.2\u00b0 (below horizontal on right). Value fraction: from 0 at 240\u00b0 measured counterclockwise... Position of 0 is 240\u00b0 standard (measured from +x counterclockwise: 180+60=240). 30 at -60\u00b0 = 300\u00b0. Needle at -20.2\u00b0 = 339.8\u00b0. Going clockwise from 240\u00b0 downward... Let's parametrize: value = 30*(\u03b8-240)/(300-240) with \u03b8 going from 240 up through 270 (bottom?) Actually standard angles: 0 at 240\u00b0, moving through 270\u00b0 (straight up, which is 15 region?). Top is 90\u00b0, so 270\u00b0 is straight down. Hmm, 15 is at top (90\u00b0). Ticks: 0 at 240\u00b0, 15 at 90\u00b0, 30 at 300\u00b0. Going from 240 decreasing to 90 is 150\u00b0 for 15 units (10\u00b0 per unit... 150/15=10 per kW), then 90 down to -60 is 150\u00b0 for 15 units. So value increases as angle decreases: value = (240-\u03b8)/10 for \u03b8 from 240 down to -60. Needle \u03b8=339.8 \u2261 -20.2: 240-(-20.2)=260.2 \u2192 26.0 kW.\n\n{\"answer\": 26.0, \"confidence\": 0.85}",
+  "answer": 26.0,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 650,
+  "cost_usd": 0.000442,
+  "latency_s": 4.28,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

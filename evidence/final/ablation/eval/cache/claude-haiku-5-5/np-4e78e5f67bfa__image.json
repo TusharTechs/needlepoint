@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4e78e5f67bfa",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 80 and 100, closer to 80+. Scale: 0 at bottom-left (225\u00b0 angle), 100 at bottom-right (-45\u00b0), spanning 270\u00b0. Center at (512,368). Needle tip at about (772,314): dx=260, dy=54 \u2192 angle \u2248 atan2(54,260) \u2248 11.7\u00b0 above horizontal. Value = (225 - (180-11.7))... let's compute: angle measured from the 0 position going clockwise. 0 at 225\u00b0 (standard math), decreasing angle = increasing value. Needle angle 11.7\u00b0; from 225\u00b0 down to 11.7\u00b0 is 213.3\u00b0 of travel \u2192 213.3/270*100 \u2248 79.0.\n\n{\"answer\": 79, \"confidence\": 0.8}",
+  "answer": 79,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 250,
+  "cost_usd": 0.000242,
+  "latency_s": 1.85,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

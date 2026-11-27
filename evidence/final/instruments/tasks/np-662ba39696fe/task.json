@@ -1,0 +1,7 @@
+{
+  "task_id": "np-662ba39696fe",
+  "image": "image.png",
+  "question": "What is the reading of PT-583, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

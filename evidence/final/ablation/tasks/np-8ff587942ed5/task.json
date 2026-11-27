@@ -1,0 +1,7 @@
+{
+  "task_id": "np-8ff587942ed5",
+  "image": "image.png",
+  "question": "What is the reading of ET-822, in V?",
+  "answer_type": "number",
+  "unit": "V"
+}

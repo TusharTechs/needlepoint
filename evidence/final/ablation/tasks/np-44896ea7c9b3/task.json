@@ -1,0 +1,7 @@
+{
+  "task_id": "np-44896ea7c9b3",
+  "image": "image.png",
+  "question": "What is the reading of PT-582, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

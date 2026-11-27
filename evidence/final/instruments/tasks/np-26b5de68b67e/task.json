@@ -1,0 +1,7 @@
+{
+  "task_id": "np-26b5de68b67e",
+  "image": "image.png",
+  "question": "What is the reading of PT-411, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

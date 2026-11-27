@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f40627da3d8c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-901 needle points toward about 190-200 range (near 190 label, slightly beyond). TT-455 needle points toward about 160-170 range. So TT-901 is higher.\n\n{\"answer\": \"TT-901\", \"confidence\": 0.85}",
+  "answer": "TT-901",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 83,
+  "cost_usd": 0.000161,
+  "latency_s": 1.63,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

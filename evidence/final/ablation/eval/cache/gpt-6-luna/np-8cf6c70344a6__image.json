@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8cf6c70344a6",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":120,\"confidence\":0.98}",
+  "answer": 120,
+  "confidence": 0.98,
+  "parsed": true,
+  "input_tokens": 1018,
+  "output_tokens": 49,
+  "cost_usd": 0.000126,
+  "latency_s": 2.61,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

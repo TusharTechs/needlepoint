@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c609b06475d0",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading the gauges:\n- PT-991: needle points between 300 and 400, near ~390 kPa.\n- PT-512: needle points toward ~150 kPa (between 0 and 200, closer to 100-150).\n- PT-119: needle points near ~30 kPa.\n\nHighest is PT-991.\n\n{\"answer\": \"PT-991\", \"confidence\": 0.93}",
+  "answer": "PT-991",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1202,
+  "output_tokens": 124,
+  "cost_usd": 0.000182,
+  "latency_s": 1.16,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

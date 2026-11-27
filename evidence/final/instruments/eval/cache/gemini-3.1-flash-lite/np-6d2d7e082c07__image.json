@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6d2d7e082c07",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"TT-879\", \"confidence\": 1.0}",
+  "answer": "TT-879",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 135,
+  "cost_usd": 0.000171,
+  "latency_s": 2.35,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

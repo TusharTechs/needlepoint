@@ -1,0 +1,16 @@
+{
+  "task_id": "np-9fd02ff15180",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-218 is a digital display showing \"144\" psi (cyan digits, appears to read 144 or 14.4 area). Alarm limit printed is 99. The reading ~144 is at/above 99, so it is in alarm.\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 95,
+  "cost_usd": 0.00017,
+  "latency_s": 1.28,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

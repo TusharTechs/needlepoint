@@ -1,0 +1,7 @@
+{
+  "task_id": "np-bed8a88df46b",
+  "image": "image.png",
+  "question": "What is the reading of PT-234, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

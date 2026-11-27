@@ -1,0 +1,16 @@
+{
+  "task_id": "np-040cb782a3e5",
+  "model": "claude-opus-5-5",
+  "mode": "blind",
+  "raw": "{\"answer\": \"PT-773\", \"confidence\": 0.33}",
+  "answer": "PT-773",
+  "confidence": 0.33,
+  "parsed": true,
+  "input_tokens": 189,
+  "output_tokens": 45,
+  "cost_usd": 0.001656,
+  "latency_s": 1.13,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

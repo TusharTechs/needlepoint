@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a973f061b8d2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left (about 225\u00b0) to 16 at bottom-right (about -45\u00b0), with major ticks at 0, 4, 8, 12, 16. Major ticks at 0 (\u2248 225\u00b0 direction), 4 (\u2248 165\u00b0), 8 (90\u00b0), 12 (\u2248 15\u00b0), 16 (\u2248 -45\u00b0). So 4 units \u2248 60\u00b0 sweep... check: 0 at 225\u00b0, 8 at 90\u00b0 \u2192 135\u00b0 for 8 bar, ~16.9\u00b0/bar... 16 at -45\u00b0 gives 270\u00b0 for 16 bar, so ~16.9\u00b0/bar consistent.\n\nNeedle points from center (512,368) to (348,157): dx=-164, dy=-211 (up). Angle = atan2(211, -164) \u2248 180\u00b0 - 52.2\u00b0 = 127.8\u00b0.\n\nValue = (225 - 127.8)/16.875 \u2248 97.2/16.875 \u2248 5.76.\n\n{\"answer\": 5.8, \"confidence\": 0.7}",
+  "answer": 5.8,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 336,
+  "cost_usd": 0.000285,
+  "latency_s": 2.16,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

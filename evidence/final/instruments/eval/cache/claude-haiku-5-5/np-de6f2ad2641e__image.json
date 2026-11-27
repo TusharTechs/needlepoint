@@ -1,0 +1,16 @@
+{
+  "task_id": "np-de6f2ad2641e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-392 is a vertical bar gauge in \u00b0F with a red zone on the right side at the top (roughly 170-230) and a small red segment near the bottom (~40-50). The blue fill reaches about 80\u00b0F, which is below the upper red zone (starting ~170) and above the lower red segment (~50). So the current reading (~80) is not in the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 136,
+  "cost_usd": 0.00019,
+  "latency_s": 1.53,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

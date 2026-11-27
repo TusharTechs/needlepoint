@@ -1,0 +1,7 @@
+{
+  "task_id": "np-ba40e172ae2b",
+  "image": "image.png",
+  "question": "How many instruments on this panel are currently in their alarm range? (Red zone on analog instruments; at/above the printed ALARM LIMIT on digital displays.)",
+  "answer_type": "int",
+  "unit": ""
+}

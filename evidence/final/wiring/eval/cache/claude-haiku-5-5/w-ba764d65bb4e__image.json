@@ -1,0 +1,16 @@
+{
+  "task_id": "w-ba764d65bb4e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Wire from L2 goes right, crossing down/up through two crossings in top group. Starting at L2 (y=293), it curves up to R1 (y=110) after 4 crossings? Let's count: top group has two crossing points at x~422 and x~601 and x~783 \u2014 three crossings total between L1/L2 and R1/R2. Odd number of crossings means L2 ends at R1.\n\nCheck: L1 at top goes straight then crosses down; with 3 crossings (odd), L1\u2192R2 and L2\u2192R1.\n\n{\"answer\": \"R1\", \"confidence\": 0.9}",
+  "answer": "R1",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1212,
+  "output_tokens": 190,
+  "cost_usd": 0.000216,
+  "latency_s": 1.57,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

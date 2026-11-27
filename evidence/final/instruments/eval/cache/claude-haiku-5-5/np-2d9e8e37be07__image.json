@@ -1,0 +1,16 @@
+{
+  "task_id": "np-2d9e8e37be07",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-294 shows needle between 20 and 25, closer to 25... The scale: 20 at top area, 25 at upper right. Needle points at about 23-24 on the \u00d7100 scale. Multiplier \u00d7100 gives about 2350 rpm.\n\n{\"answer\": 2350, \"confidence\": 0.6}",
+  "answer": 2350,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1194,
+  "output_tokens": 104,
+  "cost_usd": 0.000171,
+  "latency_s": 1.39,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

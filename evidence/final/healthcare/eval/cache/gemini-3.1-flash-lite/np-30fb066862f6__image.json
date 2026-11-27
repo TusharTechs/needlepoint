@@ -1,0 +1,16 @@
+{
+  "task_id": "np-30fb066862f6",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"BP-905\", \"confidence\": 1}",
+  "answer": "BP-905",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1179,
+  "output_tokens": 134,
+  "cost_usd": 0.000171,
+  "latency_s": 27.22,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-30fb066862f6",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"BP-905\",\"confidence\":0.99}",
+  "answer": "BP-905",
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1032,
+  "output_tokens": 60,
+  "cost_usd": 0.000133,
+  "latency_s": 2.65,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

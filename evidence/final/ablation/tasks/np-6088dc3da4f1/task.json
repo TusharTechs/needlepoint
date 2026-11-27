@@ -1,0 +1,7 @@
+{
+  "task_id": "np-6088dc3da4f1",
+  "image": "image.png",
+  "question": "What is the reading of JT-246, in kW?",
+  "answer_type": "number",
+  "unit": "kW"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c075c57733cb",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"PT-981\",\"confidence\":0.98}",
+  "answer": "PT-981",
+  "confidence": 0.98,
+  "parsed": true,
+  "input_tokens": 1028,
+  "output_tokens": 164,
+  "cost_usd": 0.000185,
+  "latency_s": 3.16,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

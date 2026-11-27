@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d865d7a8f3eb",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading PT-214: fill top at about 550 kPa (slightly below 600, around 550).\nReading PT-726: fill top at about 360 kPa.\nDifference: 550 - 360 = 190.\n\n{\"answer\": 190, \"confidence\": 0.6}",
+  "answer": 190,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1186,
+  "output_tokens": 89,
+  "cost_usd": 0.000163,
+  "latency_s": 1.59,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

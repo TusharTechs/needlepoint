@@ -1,0 +1,16 @@
+{
+  "task_id": "np-03d41fe60d87",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 180\u00b0) to 400 at the right (about 0\u00b0), spanning 180\u00b0 over 400 units (0.45\u00b0/unit). The needle points from the center (512,368) toward (733,220): dx=221, dy=148, angle \u2248 atan(148/221) \u2248 33.8\u00b0 above horizontal. Value from right end: 33.8/180*400 \u2248 75 units above 0 on the right side... Let's compute: angle from left (180\u00b0) to needle (33.8\u00b0) = 146.2\u00b0, so value = 146.2/180*400 \u2248 325.\n\n{\"answer\": 325, \"confidence\": 0.85}",
+  "answer": 325,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 213,
+  "cost_usd": 0.000224,
+  "latency_s": 2.06,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

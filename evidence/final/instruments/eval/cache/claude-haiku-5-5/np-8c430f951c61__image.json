@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8c430f951c61",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-758 reads about 20 psi. PT-140 reads about 120 psi. Difference: 20 - 120 = -100.\n\n{\"answer\": -100, \"confidence\": 0.85}",
+  "answer": -100,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1185,
+  "output_tokens": 64,
+  "cost_usd": 0.00015,
+  "latency_s": 0.79,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

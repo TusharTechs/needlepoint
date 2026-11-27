@@ -1,0 +1,7 @@
+{
+  "task_id": "np-7aff270e9c94",
+  "image": "image.png",
+  "question": "What is the reading of TEMP-216, in \u00b0C?",
+  "answer_type": "number",
+  "unit": "\u00b0C"
+}

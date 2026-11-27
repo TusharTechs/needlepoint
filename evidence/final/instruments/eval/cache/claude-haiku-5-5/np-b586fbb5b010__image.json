@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b586fbb5b010",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading LT-660: needle points just past 3.0 toward ~3.2 (between 3.0 and 3.5 ticks... 3.0 label at angle, needle slightly beyond). Estimate ~3.2.\nReading LT-251: needle near 2.4-2.5 (just right of top, between 2.0 and 3.0; top is 2.5). Needle slightly left of top? It points slightly right of vertical... it's at ~2.5 roughly, slightly less, ~2.4.\n\nDifference \u2248 3.2 - 2.4 = 0.8.\n\n{\"answer\": 0.8, \"confidence\": 0.5}",
+  "answer": 0.8,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1184,
+  "output_tokens": 211,
+  "cost_usd": 0.000224,
+  "latency_s": 1.71,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

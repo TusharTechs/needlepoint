@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3248755d556b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-994 fill reaches ~135 psi; PT-529 reaches ~75 psi. So PT-994 is higher.\n\n{\"answer\": \"PT-994\", \"confidence\": 0.95}",
+  "answer": "PT-994",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 66,
+  "cost_usd": 0.000153,
+  "latency_s": 1.16,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

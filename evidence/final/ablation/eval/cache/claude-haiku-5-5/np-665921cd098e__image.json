@@ -1,0 +1,16 @@
+{
+  "task_id": "np-665921cd098e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left to 10 at bottom-right, with major ticks every 2 units (0,2,4,6,8,10) and minor ticks likely every 0.2. The needle points slightly above the 8 mark toward the right, at roughly 8.6 bar.\n\nEstimating: the 8 label is at about (713,337) and the needle tip at (778,363). The center is at (512,368). Angle of needle: slightly above horizontal, about 2.2\u00b0 above horizontal to the right. The 8 major tick is at about (753,323) direction from center: dx=241, dy=-45 \u2192 angle \u2248 10.6\u00b0 above horizontal. The 10 tick at (720,575): dx=208, dy=207 \u2192 angle \u2248 -45\u00b0 (below). Scale spans from 0 at -225\u00b0 (i.e., 225\u00b0 sweep from bottom-left) ... from 0 at angle 225\u00b0 to 10 at -45\u00b0, so 270\u00b0 for 10 units, 27\u00b0 per unit. The 8 mark should be at -45 + 2\u00b727 = 9\u00b0 above... consistent with ~10.6\u00b0.\n\nNeedle at ~2.2\u00b0 above horizontal: value = 8 + (10.6 \u2212 2.2)/27 \u2248 8 + 0.31 \u2248 8.3.\n\n{\"answer\": 8.3, \"confidence\": 0.7}",
+  "answer": 8.3,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 438,
+  "cost_usd": 0.000336,
+  "latency_s": 2.64,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

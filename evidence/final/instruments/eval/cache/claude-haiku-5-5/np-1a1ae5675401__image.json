@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1a1ae5675401",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The display reads approximately 88.8 (with segments partially lit; the leftmost digit appears \"8\" with dim segments, so the reading is ~8 8 8 or similar). Alarm limit is 33.2. The value shown (~88.8 or 888) is above 33.2.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 111,
+  "cost_usd": 0.000178,
+  "latency_s": 1.38,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a704a55cc162",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": 8053, \"confidence\": 1}",
+  "answer": 8053,
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1165,
+  "output_tokens": 145,
+  "cost_usd": 0.000175,
+  "latency_s": 2.09,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

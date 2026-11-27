@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6957869166df",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TT-411 gauge needle is not clearly visible; the red arc indicates the region near 60\u00b0C, pointing at the right side just above the 60 mark. The needle appears to sit around 60-65\u00b0C; the red zone starts near 60 and extends slightly above.\n\n{\"answer\": 62, \"confidence\": 0.4}",
+  "answer": 62,
+  "confidence": 0.4,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 105,
+  "cost_usd": 0.00017,
+  "latency_s": 1.65,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

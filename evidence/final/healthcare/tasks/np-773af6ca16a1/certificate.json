@@ -1,0 +1,397 @@
+{
+  "task_id": "np-773af6ca16a1",
+  "op": "COUNT_ALARM",
+  "trace": [
+    "BP-372 alarm=False",
+    "O2 CYL B alarm=True",
+    "SUCTION-602 alarm=False",
+    "O2 CYL C alarm=False",
+    "count -> 1"
+  ],
+  "steps": 5,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000041
+  },
+  "spec_hash": "sha256:42fe86cff798d72d99776530391d46ecf11867aac1138bef4f8090817543ae9c",
+  "image_sha256": "aa4ed1de198ed8f6f1a62f56e63764ea695db94bc02d9e16d7a45ceeaedf1f97",
+  "dhash": "3c3c3cdccccccccc",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "BP-372": {
+      "ok": true,
+      "value": 166.1,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "O2 CYL B": {
+      "ok": true,
+      "value": 240.52880002601933,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "SUCTION-602": {
+      "ok": true,
+      "value": -74.95775992184494,
+      "alarm": false,
+      "reason": "ok"
+    },
+    "O2 CYL C": {
+      "ok": true,
+      "value": 120.01966450742671,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "COUNT_ALARM",
+    "profile": "healthcare",
+    "difficulty": 2,
+    "n_instruments": 4,
+    "target_kinds": [
+      "dial",
+      "digital",
+      "linear"
+    ],
+    "scale_family": [
+      "dial:300.0:2:1",
+      "digital::1:1",
+      "linear::5:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 5
+  },
+  "surface": {
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "styles": [
+      {
+        "seg": [
+          240,
+          240,
+          240
+        ],
+        "digit_frac": 0.563936038130456
+      },
+      {
+        "plate": [
+          246,
+          246,
+          246
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 14
+      },
+      {
+        "face": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "needle": [
+          30,
+          80,
+          40
+        ],
+        "bezel": [
+          90,
+          70,
+          40
+        ],
+        "label_scale": 0.10456698783932898
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          60,
+          160,
+          80
+        ],
+        "label_px": 16
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "BP-372",
+    "O2 CYL B",
+    "SUCTION-602",
+    "O2 CYL C"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000041",
+    "seed": 20261207000041,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      96,
+      90,
+      82
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "BP-372",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 20.0,
+          "minor_per": 1,
+          "unit": "mmHg",
+          "factor": 1.0,
+          "decimals": 1
+        },
+        "value": 166.1,
+        "bands": [
+          {
+            "lo": 209.6,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 4
+        },
+        "style": {
+          "seg": [
+            240,
+            240,
+            240
+          ],
+          "digit_frac": 0.563936038130456
+        },
+        "box": [
+          14,
+          14,
+          505,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "O2 CYL B",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 250.0,
+          "major_step": 50.0,
+          "minor_per": 5,
+          "unit": "bar",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 240.0,
+        "bands": [
+          {
+            "lo": 180.0,
+            "hi": 250.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.12924880916475537,
+          "len_frac": 0.7449340641106278
+        },
+        "style": {
+          "plate": [
+            246,
+            246,
+            246
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 14
+        },
+        "box": [
+          519,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "dial",
+        "tag": "SUCTION-602",
+        "scale": {
+          "vmin": -100.0,
+          "vmax": 0.0,
+          "major_step": 20.0,
+          "minor_per": 2,
+          "unit": "kPa",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": -75.0,
+        "bands": [
+          {
+            "lo": -20.0,
+            "hi": 0.0
+          }
+        ],
+        "geom": {
+          "sweep": 300.0,
+          "start": 240.0,
+          "label_every": 1,
+          "needle_w": 3
+        },
+        "style": {
+          "face": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "needle": [
+            30,
+            80,
+            40
+          ],
+          "bezel": [
+            90,
+            70,
+            40
+          ],
+          "label_scale": 0.10456698783932898
+        },
+        "box": [
+          14,
+          391,
+          505,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "O2 CYL C",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 200.0,
+          "major_step": 25.0,
+          "minor_per": 5,
+          "unit": "kgf/cm\u00b2",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 120.0,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 40.0
+          },
+          {
+            "lo": 150.0,
+            "hi": 200.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.12430286195881836,
+          "len_frac": 0.7565241939632942
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            60,
+            160,
+            80
+          ],
+          "label_px": 16
+        },
+        "box": [
+          519,
+          391,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

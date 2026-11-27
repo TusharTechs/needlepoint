@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c264b9e219ae",
+  "model": "claude-opus-5-5",
+  "mode": "blind",
+  "raw": "The image was not available to me, so this is a guess rather than a reading. 2.5 is only a typical tank level in metres, which is why the confidence is set very low.\n\n{\"answer\": 2.5, \"confidence\": 0.05}",
+  "answer": 2.5,
+  "confidence": 0.05,
+  "parsed": true,
+  "input_tokens": 160,
+  "output_tokens": 166,
+  "cost_usd": 0.00396,
+  "latency_s": 2.54,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f69b89da4963",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-841 is a vertical bar gauge with scale 0-100 m\u00b3/h. The red marker bar on the right is at around 88-100 range, but the current value (fill) is near 0-2. The alarm zone is the red band from ~88 to 100. The bar fill is at about 2, so not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 120,
+  "cost_usd": 0.000182,
+  "latency_s": 1.34,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

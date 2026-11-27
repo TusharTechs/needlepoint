@@ -1,0 +1,7 @@
+{
+  "task_id": "np-73214e9b6b2f",
+  "image": "image.png",
+  "question": "What is the reading of ST-844 minus the reading of ST-925, in rpm \u00d7100?",
+  "answer_type": "number",
+  "unit": "rpm \u00d7100"
+}

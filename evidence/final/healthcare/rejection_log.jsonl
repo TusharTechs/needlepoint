@@ -1,0 +1,4 @@
+{"seed": 20261207000005, "op": "READ", "failed": ["G4_decoder"], "detail": {"G4_decoder": "SUCTION-570: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261207000008, "op": "BIND", "failed": ["G4_decoder"], "detail": {"G4_decoder": "BP-129: decoder failed (label_fit_inconsistent)"}}
+{"seed": 20261207000024, "op": "COUNT_ALARM", "failed": ["G4_decoder"], "detail": {"G4_decoder": "SUCTION-897: decoder failed (segment_pattern_unknown)"}}
+{"seed": 20261207000051, "op": "DIFF", "failed": ["G4_decoder"], "detail": {"G4_decoder": "O2 CYL C: decoder failed (label_fit_inconsistent)"}}

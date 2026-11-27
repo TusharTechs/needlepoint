@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6c3d99fe61ce",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-182 needle points toward about 30\u00b0F (low end). TT-443 points toward about 90-100\u00b0F... Let's compare: TT-443 needle points at roughly 80-90 area (upper-left), higher than TT-182 which points near 30. So TT-443 is higher.\n\n{\"answer\": \"TT-443\", \"confidence\": 0.9}",
+  "answer": "TT-443",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 113,
+  "cost_usd": 0.000176,
+  "latency_s": 1.2,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

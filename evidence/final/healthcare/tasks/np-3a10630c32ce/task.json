@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3a10630c32ce",
+  "image": "image.png",
+  "question": "What is the reading of O2 CYL A, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

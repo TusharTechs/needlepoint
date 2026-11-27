@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7ac301f29387",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-382 gauge needle points between 6 and 7... Let's estimate. Scale: 0 at bottom-left (~225\u00b0 from top), 10 at bottom-right. The needle goes from center (259,368) to tip (396,241). Angle: dx=137, dy=-127 \u2192 angle from vertical \u2248 atan2(137,127) \u2248 47.2\u00b0 clockwise from top. Full sweep from 0 at about -135\u00b0 to 10 at +135\u00b0, i.e., 270\u00b0 for 10 units \u2192 27\u00b0 per unit. Needle at 47.2\u00b0 \u2192 (47.2+135)/27 \u2248 6.75.\n\n{\"answer\": 6.8, \"confidence\": 0.7}",
+  "answer": 6.8,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 222,
+  "cost_usd": 0.000228,
+  "latency_s": 1.71,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

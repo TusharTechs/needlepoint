@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ba0bdc0b3abb",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from -1.0 at the left (about 225\u00b0 position... actually at left horizontal) to 3.0 at the right horizontal, spanning 270\u00b0. The needle points straight up, at the midpoint between -1.0 and 3.0, which is 1.0. The label \"1.0\" sits directly above the center, confirming the needle is at 1.0.\n\n{\"answer\": 1.0, \"confidence\": 0.9}",
+  "answer": 1.0,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 138,
+  "cost_usd": 0.000186,
+  "latency_s": 1.45,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

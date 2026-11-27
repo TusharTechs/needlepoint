@@ -1,0 +1,16 @@
+{
+  "task_id": "np-183a2425b123",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge O2 CYL F needle points just past the 200 mark, toward roughly 200-205 bar. The red zone begins near 200ish. The needle appears slightly above 200 tick, around 205.\n\n{\"answer\": 205, \"confidence\": 0.6}",
+  "answer": 205,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1177,
+  "output_tokens": 88,
+  "cost_usd": 0.000162,
+  "latency_s": 1.01,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

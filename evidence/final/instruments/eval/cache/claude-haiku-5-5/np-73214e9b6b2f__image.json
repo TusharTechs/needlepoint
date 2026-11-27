@@ -1,0 +1,16 @@
+{
+  "task_id": "np-73214e9b6b2f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-844 reads about 5 (green bar top near 5). ST-925 reads about 10.5. Difference: 5 - 10.5 = -5.5.\n\n{\"answer\": -5.5, \"confidence\": 0.6}",
+  "answer": -5.5,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1189,
+  "output_tokens": 75,
+  "cost_usd": 0.000156,
+  "latency_s": 0.92,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

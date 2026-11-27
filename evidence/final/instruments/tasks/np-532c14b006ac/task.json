@@ -1,0 +1,7 @@
+{
+  "task_id": "np-532c14b006ac",
+  "image": "image.png",
+  "question": "What is the reading of PT-788 minus the reading of PT-900, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

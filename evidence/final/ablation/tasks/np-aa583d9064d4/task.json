@@ -1,0 +1,7 @@
+{
+  "task_id": "np-aa583d9064d4",
+  "image": "image.png",
+  "question": "What is the reading of PT-373, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

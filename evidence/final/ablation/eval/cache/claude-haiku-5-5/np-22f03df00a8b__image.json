@@ -1,0 +1,16 @@
+{
+  "task_id": "np-22f03df00a8b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at the lower-left (about 225\u00b0 position) to 2.0 presumably at lower-right (around -45\u00b0). Labeled: 0.0 at ~225\u00b0, 0.4 at ~150\u00b0, 0.8 at ~90\u00b0, 1.2 at ~30\u00b0, 1.6 at ~-30\u00b0. So 0.4 MPa \u2248 75\u00b0... wait, check: 0.0 at 225\u00b0, 0.8 at 90\u00b0, so 0.8 MPa spans 135\u00b0, i.e., 168.75\u00b0 per MPa? Let's use 0.4 per 60\u00b0: 0.0\u2192225\u00b0, 0.4\u2192165\u00b0, 0.8\u2192105\u00b0? Actual 0.8 label at 90\u00b0 (top), so spacing ~ 135\u00b0/0.8 = 168.75\u00b0/MPa.\n\nPointer: center (512,368), tip (800,425). Angle: dx=288, dy=57 (below center), so angle = -atan(57/288) \u2248 -11.2\u00b0 (i.e., 348.8\u00b0).\n\nFrom 225\u00b0 going clockwise (decreasing angle): 225 \u2192 348.8 means going counterclockwise by 123.8\u00b0... Let's compute value as fraction: sweep from 225\u00b0 down through 90\u00b0 to -45\u00b0: pointer at -11.2\u00b0 corresponds to sweep of 225 - (-11.2) = 236.2\u00b0 in decreasing direction? Use scale: 0.0 at 225\u00b0, 1.6 at ~-35\u00b0(the red start near 1.6 label at (685,540): angle = atan2(-172,173) \u2248 -44.8\u00b0). So 1.6 MPa spans 225-(-44.8)=269.8\u00b0, i.e., 168.6\u00b0/MPa. Pointer value = (225-(-11.2))/168.6 = 236.2/168.6 \u2248 1.40.\n\n{\"answer\": 1.4, \"confidence\": 0.6}",
+  "answer": 1.4,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 607,
+  "cost_usd": 0.000421,
+  "latency_s": 3.79,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

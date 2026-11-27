@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7b9d42b077cf",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each gauge:\n\n- FT-614: needle at ~52 m\u00b3/h, red zone starts around 90+. Not in alarm.\n- ET-422: needle at ~175 V, red zone starts around 250. Not in alarm.\n- ET-284: needle at 0 V (pointing up, ~150 position). Actually the needle points straight up at ~150. Red zone is 250\u2013300. Not in alarm.\n- PT-274: needle at ~0.7 bar, red zone starts around 2.5. Not in alarm.\n\n{\"answer\": 0, \"confidence\": 0.9}",
+  "answer": 0,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 192,
+  "cost_usd": 0.000217,
+  "latency_s": 1.47,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

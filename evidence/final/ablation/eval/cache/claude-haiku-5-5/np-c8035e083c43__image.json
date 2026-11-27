@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c8035e083c43",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: -1.0 at lower-left (~225\u00b0 position), 0.0 at upper-left, 1.0 at top, 2.0 upper-right, 3.0 lower-right. The needle points toward the lower-left, between -1.0 and 0.0 region... Let's estimate angles. Center (512,368). Needle tip at (263,463): dx=-249, dy=95 (down). Angle below horizontal-left: atan(95/249)\u224820.9\u00b0.\n\nMajor ticks: -1.0 at (279,503): dx=-233, dy=135 \u2192 angle below horizontal \u224830\u00b0. 0.0 at (289,233): dx=-223, dy=-135 \u2192 31\u00b0 above horizontal. 1.0 at top (90\u00b0). 2.0 at (724,242): dx=212, dy=-126 \u2192 30.7\u00b0 above horizontal right. 3.0 at (723,490): 30\u00b0 below right.\n\nSo scale: 0.0 at 150\u00b0 (measured from +x counterclockwise), 1.0 at 90\u00b0, 2.0 at 30\u00b0, so 60\u00b0 per unit. -1.0 at 210\u00b0. Needle at direction left and 20.9\u00b0 below horizontal \u2192 angle 180+20.9=200.9\u00b0. Value = (150 - 200.9)/60 = -0.85... compute: from 0 at 150\u00b0, going clockwise decreases: value = (150-200.9)/60 = -0.848.\n\nApproximately -0.85.\n\n{\"answer\": -0.85, \"confidence\": 0.8}",
+  "answer": -0.85,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 484,
+  "cost_usd": 0.000359,
+  "latency_s": 2.98,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

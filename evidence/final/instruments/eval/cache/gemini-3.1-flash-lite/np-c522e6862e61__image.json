@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c522e6862e61",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"TT-404\", \"confidence\": 1.0}",
+  "answer": "TT-404",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 158,
+  "cost_usd": 0.00018,
+  "latency_s": 1.79,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

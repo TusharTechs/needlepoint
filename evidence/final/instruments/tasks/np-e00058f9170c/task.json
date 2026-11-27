@@ -1,0 +1,7 @@
+{
+  "task_id": "np-e00058f9170c",
+  "image": "image.png",
+  "question": "What is the reading of JT-370, in kW?",
+  "answer_type": "number",
+  "unit": "kW"
+}

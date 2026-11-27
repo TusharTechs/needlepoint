@@ -1,0 +1,16 @@
+{
+  "task_id": "np-78c8d90498e9",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- FT-991 (L/min): needle at about 2-3, not in red zone (red zone near 45-50). Not alarm.\n- TT-498 (\u00b0C): needle at about -5, red zone is at high end (40-60) and low end (-20 to -25ish). Needle at -5 is not in red. Not alarm.\n- ST-680 (rpm \u00d7100): bar at ~28, red zone starts ~28-30 at top (red marker at 28-40) and at bottom near 0-3. Bar top at 28 \u2014 the red band on the right spans roughly 28 to 40, bar at ~28 is at the edge. Likely just below/at the threshold; ambiguous but appears not in alarm (value ~27.5).\n- ST-182 (rpm \u00d71000): needle at about 6.5-7 region? Needle points toward ~3 region at upper-left... The needle goes from center up-left toward about 2.5-3. Not in red (red is 6-8 and 0-1). Not alarm.\n\nNo instrument is clearly in its alarm range.\n\n{\"answer\": 0, \"confidence\": 0.7}",
+  "answer": 0,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 367,
+  "cost_usd": 0.000304,
+  "latency_s": 2.43,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

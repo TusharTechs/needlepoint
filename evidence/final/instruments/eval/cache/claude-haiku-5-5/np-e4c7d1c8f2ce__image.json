@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e4c7d1c8f2ce",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-262 needle points near 0.7 bar on its scale, while the red zone begins around 2.3-2.4 bar and extends to 3.0. The needle is not in the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 81,
+  "cost_usd": 0.000163,
+  "latency_s": 1.02,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

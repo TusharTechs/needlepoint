@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8d64f7c00528",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge IT-869 has scale 0 to 50 (labels at 0,10,20,30,40,50). The needle points just slightly left of vertical (12 o'clock). The 30 tick is at about 2 o'clock-ish position... Let's estimate: needle at top, roughly at 25 position (center between 20 and 30 ticks). The 20 tick at ~-30\u00b0 from vertical, 30 tick at ~+20\u00b0... Needle is at about 0\u00b0 (vertical), which corresponds to roughly 25.\n\n{\"answer\": 25, \"confidence\": 0.6}",
+  "answer": 25,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 188,
+  "cost_usd": 0.000211,
+  "latency_s": 1.59,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

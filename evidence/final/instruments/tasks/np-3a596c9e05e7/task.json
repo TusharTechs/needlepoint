@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3a596c9e05e7",
+  "image": "image.png",
+  "question": "What is the reading of PT-217, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

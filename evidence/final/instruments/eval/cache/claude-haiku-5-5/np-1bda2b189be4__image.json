@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1bda2b189be4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points at about 56\u00b0C, which is within the red zone (red arc spans roughly 52 to 60+).\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 57,
+  "cost_usd": 0.000151,
+  "latency_s": 1.31,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

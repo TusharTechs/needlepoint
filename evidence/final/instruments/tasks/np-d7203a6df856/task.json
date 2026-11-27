@@ -1,0 +1,7 @@
+{
+  "task_id": "np-d7203a6df856",
+  "image": "image.png",
+  "question": "What is the reading of ET-575 minus the reading of ET-854, in V?",
+  "answer_type": "number",
+  "unit": "V"
+}

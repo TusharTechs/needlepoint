@@ -1,0 +1,16 @@
+{
+  "task_id": "np-cfb5988aebca",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-166 is an analog gauge in bar with a red zone starting around 8 bar up to 10. The needle points at about 1.5 bar, well below the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 75,
+  "cost_usd": 0.00016,
+  "latency_s": 0.89,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

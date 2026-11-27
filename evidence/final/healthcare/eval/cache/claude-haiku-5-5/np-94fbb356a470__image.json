@@ -1,0 +1,16 @@
+{
+  "task_id": "np-94fbb356a470",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The SUCTION-568 gauge needle points to the left, at the 100 mark (the label \"100\" is near the needle's tip at the left end, horizontal position). The scale runs from 0 on the right to -100 on the left, and the needle is horizontal pointing at -100.\n\n{\"answer\": -100, \"confidence\": 0.8}",
+  "answer": -100,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1178,
+  "output_tokens": 108,
+  "cost_usd": 0.000172,
+  "latency_s": 1.07,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

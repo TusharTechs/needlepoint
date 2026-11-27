@@ -1,0 +1,16 @@
+{
+  "task_id": "np-be09e99723e1",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-924 bar gauge shows the teal fill reaching just below the 8 mark, approximately 7.5 bar.\n\n{\"answer\": 7.5, \"confidence\": 0.75}",
+  "answer": 7.5,
+  "confidence": 0.75,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 64,
+  "cost_usd": 0.000149,
+  "latency_s": 0.94,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

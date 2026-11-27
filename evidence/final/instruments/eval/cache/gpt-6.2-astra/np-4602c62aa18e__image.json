@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4602c62aa18e",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"FT-408\",\"confidence\":1}",
+  "answer": "FT-408",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1028,
+  "output_tokens": 15,
+  "cost_usd": 0.008824,
+  "latency_s": 3.25,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

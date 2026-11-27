@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4fc525fb94bc",
+  "model": "claude-opus-5-5",
+  "mode": "blind",
+  "raw": "{\"answer\": \"O2 FLOW C\", \"confidence\": 0.5}",
+  "answer": "O2 FLOW C",
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 192,
+  "output_tokens": 41,
+  "cost_usd": 0.001588,
+  "latency_s": 1.03,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

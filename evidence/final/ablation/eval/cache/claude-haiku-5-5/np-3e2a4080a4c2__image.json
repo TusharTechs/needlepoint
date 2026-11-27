@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3e2a4080a4c2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0 at lower-left (about 225\u00b0 from top clockwise... ), 50 at lower-right. Major ticks at 0, 10, 20, 30, 40, 50 spanning 270 degrees, so 5.4\u00b0 per unit.\n\nNeedle tip at approximately (762, 263) from center (512, 368). dx=250, dy=-105. Angle from vertical up: atan2(dx, -dy) = atan2(250, 105) \u2248 67.2\u00b0 clockwise from top.\n\nZero is at -135\u00b0 (225\u00b0 clockwise from top). Value = (67.2 + 135)/5.4 \u2248 202.2/5.4 \u2248 37.4.\n\nCheck: 30 at 0\u00b0 (top) \u2192 30 at 0\u00b0 is top? The top tick is at 25 actually (the top tick at 512,100 is major, labeled between 20 and 30, so it's 25). Then 0 at -135\u00b0, 25 at 0\u00b0, so 5.4\u00b0/unit gives 50 at +135\u00b0. Consistent. Needle at 67.2\u00b0 \u2192 25 + 67.2/5.4 \u2248 25 + 12.4 = 37.4.\n\n{\"answer\": 37.4, \"confidence\": 0.8}",
+  "answer": 37.4,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 395,
+  "cost_usd": 0.000315,
+  "latency_s": 2.64,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

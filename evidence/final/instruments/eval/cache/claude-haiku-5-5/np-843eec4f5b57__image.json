@@ -1,0 +1,16 @@
+{
+  "task_id": "np-843eec4f5b57",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The scale: 0 at y=614, 120 at y=105. So 120 units over 509 px, ~4.24 px per unit. The blue fill top is at y\u2248233. (614-233)/4.24 \u2248 89.9 \u2248 90.\n\n{\"answer\": 90, \"confidence\": 0.85}",
+  "answer": 90,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 102,
+  "cost_usd": 0.000168,
+  "latency_s": 1.13,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

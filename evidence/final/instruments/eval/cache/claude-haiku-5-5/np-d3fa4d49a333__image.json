@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d3fa4d49a333",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading the gauges:\n- ST-392: needle points toward about 10 \u2192 ~1000 rpm.\n- ST-661: needle points between 20 and 25, about 24 \u2192 ~2400 rpm.\n- ST-813: needle points toward about 11 \u2192 ~1100 rpm.\n\nHighest is ST-661.\n\n{\"answer\": \"ST-661\", \"confidence\": 0.93}",
+  "answer": "ST-661",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1202,
+  "output_tokens": 126,
+  "cost_usd": 0.000183,
+  "latency_s": 1.44,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

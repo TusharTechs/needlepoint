@@ -1,0 +1,16 @@
+{
+  "task_id": "np-fddd7ff4ce2a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-672 needle points at about 31 on a 0-40 scale (rpm \u00d7100). The red zone starts around 32-33 on the right side... The needle at ~31 appears just before the red zone on the upper right. Red arc on the right begins near 35 region and extends down to 40. The needle tip at around 31 is below the red start. So not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.8}",
+  "answer": "no",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 135,
+  "cost_usd": 0.00019,
+  "latency_s": 1.65,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-18109680d1a5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points from center (512,367) toward the left at about (246,384). Scale: 0 at lower-left (~ angle 225\u00b0 from... ), 160 at lower-right. Major ticks: 0 at (300,490), 20 at (268,367)? Actually the 20 label is at (308,368) and tick at (268,367). Center is (512,367). Needle direction: dx=-266, dy=17 (slightly down). Angle below horizontal-left: atan(17/266)\u22483.7\u00b0.\n\nThe 20 tick at (268,367) is exactly horizontal left (angle 180\u00b0). The 0 tick at (300,490): dx=-212, dy=123 \u2192 angle \u224830\u00b0 below horizontal. So 0 psi at 210\u00b0 (standard math angle, measured CCW), 140 tick at (757,367) is horizontal right (0\u00b0)... the 140 tick is at angle 0\u00b0, and 20 at 180\u00b0. Span from 20 to 140 is 120 units over 180\u00b0, i.e., 1.5\u00b0/unit on the right side going through the top? Check: 80 at top (90\u00b0). From 20 (180\u00b0) to 80 (90\u00b0) is 60 units over 90\u00b0 \u2192 1.5\u00b0/unit. Consistent.\n\nNeedle at angle 180\u00b0 + 3.7\u00b0 = 183.7\u00b0 (slightly below horizontal left). Value = 20 + (183.7\u2212180)/1.5 \u2248 20 \u2212 2.5 \u2248 17.5... Going downward from 180\u00b0 means lower values: value \u2248 20 \u2212 3.7/1.5 \u2248 17.5.\n\n{\"answer\": 17.5, \"confidence\": 0.6}",
+  "answer": 17.5,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 524,
+  "cost_usd": 0.000379,
+  "latency_s": 3.48,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-857af4ecc44d",
+  "image": "image.png",
+  "question": "What is the reading of PT-578, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

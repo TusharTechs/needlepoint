@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f6b85712833e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-149 is an analog gauge with a red zone starting around 9.5 bar to 10+. The needle points at about 9.2-9.4, just below the red zone start. Looking closely, the needle tip is near 9 and the red arc begins near 9.5. So the needle is not in the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.7}",
+  "answer": "no",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 117,
+  "cost_usd": 0.000181,
+  "latency_s": 1.88,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

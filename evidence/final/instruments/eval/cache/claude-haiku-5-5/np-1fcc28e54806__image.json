@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1fcc28e54806",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points at about 7 bar, while the red zone begins around 15 bar (near the 16 mark region, extending up to about 13-14 range). The needle is well outside the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 80,
+  "cost_usd": 0.000162,
+  "latency_s": 1.52,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

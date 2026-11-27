@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1190c1c01385",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ET-474 digital display shows \"88.8\" or similar, but the visible segments are dim/lit ambiguous. The alarm limit is 197.2. The display reads a number likely around 8.8.8.8 pattern \u2014 lit segments appear orange, showing digits roughly \"2.8.8\" ... Hard to read precisely, but the value is clearly far below 197.2 (only 3-4 digits, first digit maybe 0 or 2 with a point). The display shows 4 digits without a decimal near 197; reading orange segments, the leftmost digit appears off-ish. Likely value is under 197.2.\n\n{\"answer\": \"no\", \"confidence\": 0.7}",
+  "answer": "no",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 217,
+  "cost_usd": 0.000231,
+  "latency_s": 2.09,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

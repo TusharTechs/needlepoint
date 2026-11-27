@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ea6288d9c26a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 30 at lower-left (around angle 225\u00b0 from... ), 230 at lower-right. Needle points toward lower-left, between 50 and 30 region... Let's compute angles. Center at (512,368). Needle tip at (270,479): dx=-242, dy=111 (down). Angle below horizontal-left: atan(111/242)\u224824.6\u00b0.\n\nScale: 30 label tick at (303,576): dx=-209, dy=208 \u2192 angle 44.9\u00b0 below left horizontal. 230 tick at (720,575): dx=208, dy=207 \u2192 44.8\u00b0 below right horizontal. So scale spans from 225\u00b0 (bottom-left) to -45\u00b0 going clockwise through top, total 270\u00b0 for range 30 to 230 (200 units), so 1.35\u00b0/unit... check: 130 at top (90\u00b0). From 30 at -135\u00b0 (i.e., 225\u00b0 standard) to 130 at 90\u00b0: 100 units over 135\u00b0? That gives 1.35\u00b0/unit, and 230 would be at -45\u00b0, consistent.\n\nNeedle angle (standard): 180+24.6 = 204.6\u00b0. Value = 30 + (225-204.6)/1.35 = 30 + 20.4/1.35 \u2248 30 + 15.1 = 45.1.\n\n{\"answer\": 45, \"confidence\": 0.8}",
+  "answer": 45,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 427,
+  "cost_usd": 0.000331,
+  "latency_s": 2.63,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

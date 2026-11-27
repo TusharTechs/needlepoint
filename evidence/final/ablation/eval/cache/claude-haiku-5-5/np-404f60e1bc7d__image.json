@@ -1,0 +1,16 @@
+{
+  "task_id": "np-404f60e1bc7d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left (about 225\u00b0 position) to 600 at lower-right, with major ticks every 100 kPa... Let's check: labels 0 at ~-135\u00b0 (bottom-left), 200 at upper-left, 400 at upper-right, 600 at bottom-right. The sweep is 270\u00b0, from 0 at 225\u00b0 (standard math angle) clockwise to 600 at -45\u00b0, so 100 kPa per 45\u00b0... wait 600 kPa spans 270\u00b0, so 1 kPa = 0.45\u00b0.\n\nThe needle points from center (512,368) to (800,416): dx=288, dy=48 (downward). Angle below horizontal = atan(48/288) \u2248 9.5\u00b0, so math angle \u2248 -9.5\u00b0.\n\nFrom 225\u00b0 going clockwise to -9.5\u00b0 (= 350.5\u00b0... measured clockwise from 225 down through 180, 90, 0 to -9.5): clockwise sweep = 225 - (-9.5) = 234.5\u00b0. Value = 234.5 / 0.45 \u2248 521 kPa.\n\n{\"answer\": 521, \"confidence\": 0.7}",
+  "answer": 521,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 370,
+  "cost_usd": 0.000302,
+  "latency_s": 2.47,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

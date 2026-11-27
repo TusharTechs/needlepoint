@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8d1301d1304a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-560 is a bar gauge with a red marker at about 30 on the scale (red band from ~30 to top). The bar reads about 39, which is above the red zone start (~30). The red indicator is a vertical red bar from ~29 to ~40 on the side, which is the alarm range. The current bar value (~39) is within that range.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 129,
+  "cost_usd": 0.000187,
+  "latency_s": 1.21,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

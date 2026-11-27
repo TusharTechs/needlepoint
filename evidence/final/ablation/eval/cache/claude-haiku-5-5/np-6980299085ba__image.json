@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6980299085ba",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points from center (512,368) toward (290,220). Angle: dx=-222, dy=-148 (up). Angle from positive x-axis: atan2(148, -222) \u2248 180-33.7 = 146.3\u00b0.\n\nScale: 0 at about (300,491) \u2192 dx=-212, dy=-123 (up): angle \u2248 180-30.1=149.9\u00b0... Actually 0 tick at angle ~ -150\u00b0 in standard orientation (lower-left). 10 at (723,491): dx=211, dy=-123 \u2192 angle \u2248 30.2\u00b0. So the scale spans from 210\u00b0 (0) clockwise to -30\u00b0 (10), total 240\u00b0, i.e., 24\u00b0 per bar.\n\nNeedle angle 146.3\u00b0. From 0 at 210\u00b0: difference 63.7\u00b0 \u2192 63.7/24 \u2248 2.65.\n\n{\"answer\": 2.65, \"confidence\": 0.8}",
+  "answer": 2.65,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 294,
+  "cost_usd": 0.000264,
+  "latency_s": 1.98,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

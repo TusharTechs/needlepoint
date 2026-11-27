@@ -1,0 +1,16 @@
+{
+  "task_id": "w-b45e8ef097e5",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": \"R7\", \"confidence\": 0.8}",
+  "answer": "R7",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1214,
+  "output_tokens": 255,
+  "cost_usd": 0.009956,
+  "latency_s": 3.89,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

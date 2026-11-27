@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1f70f1e215d1",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-224 reads about 170\u00b0C; TT-581 reads about 110\u00b0C. TT-224 is higher.\n\n{\"answer\": \"TT-224\", \"confidence\": 0.95}",
+  "answer": "TT-224",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 59,
+  "cost_usd": 0.000149,
+  "latency_s": 1.44,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

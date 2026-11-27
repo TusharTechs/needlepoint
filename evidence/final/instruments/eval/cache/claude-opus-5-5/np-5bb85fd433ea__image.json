@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5bb85fd433ea",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": \"yes\", \"confidence\": 0.93}",
+  "answer": "yes",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1226,
+  "output_tokens": 115,
+  "cost_usd": 0.007204,
+  "latency_s": 2.35,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

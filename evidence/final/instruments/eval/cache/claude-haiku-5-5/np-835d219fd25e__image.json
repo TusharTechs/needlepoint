@@ -1,0 +1,16 @@
+{
+  "task_id": "np-835d219fd25e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-363 needle points at about 55-60\u00b0C, which is within the red zone (red arc starts around 45-50).\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 58,
+  "cost_usd": 0.000151,
+  "latency_s": 1.26,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

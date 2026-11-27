@@ -1,0 +1,16 @@
+{
+  "task_id": "np-dc5ca54b34b9",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points toward the left, between 0.2 and 0.4 marks, slightly above the 0.2 level. The gauge spans from 0.0 at lower-left (about -225\u00b0 from top) to 1.6 at lower-right. Center at (512,367). Needle tip at about (247,333): dx=-265, dy=-34 (upward). Angle from positive x-axis: atan2(34,-265) \u2248 172.6\u00b0. The 0.0 tick at (257,515): dx=-255, dy=148 (downward) \u2192 angle \u2248 210\u00b0 (i.e., -150\u00b0 in standard). The 1.6 tick at (765,515): angle \u2248 -30\u00b0. So the scale spans from 210\u00b0 to -30\u00b0 (240\u00b0 sweep) for 1.6 MPa, i.e., 150\u00b0 per MPa... more precisely 240\u00b0/1.6 = 150\u00b0/MPa.\n\nNeedle angle 172.6\u00b0: difference from 210\u00b0 = 37.4\u00b0 \u2192 37.4/150 = 0.249 MPa.\n\n{\"answer\": 0.25, \"confidence\": 0.8}",
+  "answer": 0.25,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 343,
+  "cost_usd": 0.000289,
+  "latency_s": 2.21,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

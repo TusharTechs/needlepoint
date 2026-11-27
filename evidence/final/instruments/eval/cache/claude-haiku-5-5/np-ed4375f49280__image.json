@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ed4375f49280",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Estimate TT-680 reading: needle points toward lower-left, near the red zone around ~ -10? The scale: 0 at lower-left bottom (~225\u00b0 position), 120 at lower-right. The needle for TT-680 points to about the 0-ish position, slightly below 0 region... The needle tip at (75,248) from center (175,180): angle ~ atan2(68,-100) \u2192 about 214\u00b0 from standard, i.e., 34\u00b0 below horizontal left. The 0 tick is at about (128,288) from center (175,180): angle ~ atan2(-108,-47) \u2192 about 246\u00b0 standard. The 120 tick at (220,288): angle ~ atan2(-108,45) \u2192 about 293\u00b0. Span 0\u2192120 is 47\u00b0, so ~0.39\u00b0/unit... Actually 120 units over 47\u00b0? That's inconsistent; the arc spans ~270\u00b0-ish with ticks at 0 and 120 at bottom. Scale likely spans 225\u00b0 to -45\u00b0 (270\u00b0 total) for range 0-120? Then 0 at 225\u00b0 standard (lower-left), 120 at -45\u00b0. Ticks shown at 246\u00b0 and 293\u00b0 don't match that; but ticks at bottom are just the gauge ends... Using the labeled ends: needle at 214\u00b0 is beyond 225\u00b0 slightly \u2192 slightly below 0, around -5.\n\nTT-284 needle: from center (511,179) to (565,62): angle atan2(117,54) \u2248 65\u00b0 standard. Scale: 0 at 225\u00b0, 120 at -45\u00b0 \u2192 value = (225-65)/270*120 = 160/270*120 \u2248 71.\n\nDifference: -5 - 71 \u2248 -76.\n\n{\"answer\": -76, \"confidence\": 0.4}",
+  "answer": -76,
+  "confidence": 0.4,
+  "parsed": true,
+  "input_tokens": 1185,
+  "output_tokens": 549,
+  "cost_usd": 0.000393,
+  "latency_s": 4.05,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

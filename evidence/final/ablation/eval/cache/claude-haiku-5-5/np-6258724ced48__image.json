@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6258724ced48",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 80 and 100. Scale: 0 at left (180\u00b0 from top... ) and 100 at right end (horizontal). The needle is at roughly 20\u00b0 above horizontal on the right side. The arc spans 0 at left horizontal to 100 at right horizontal (180\u00b0 sweep). Each 10 units = 18\u00b0. Needle angle above horizontal: from center (512,368) to tip (758,267): dx=246, dy=101, angle \u2248 22.3\u00b0. Value = 100 - 22.3/1.8 \u2248 100 - 12.4 \u2248 87.6.\n\n{\"answer\": 88, \"confidence\": 0.8}",
+  "answer": 88,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 212,
+  "cost_usd": 0.000224,
+  "latency_s": 2.25,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

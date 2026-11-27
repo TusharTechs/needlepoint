@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5eb08be2ce4c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 1.5 and 2.0... Let's estimate. Scale: 0.0 at angle roughly upper-left (about 135\u00b0 from positive x-axis?), 1.0 at top (90\u00b0), 2.0 near angle ~30\u00b0, 2.5 at 0\u00b0, 3.0 at about -30\u00b0. Actually 2.5 is at horizontal right (0\u00b0), 2.0 at roughly 30\u00b0 above horizontal, 1.5 at about 60\u00b0, 1.0 at 90\u00b0. Spacing ~30\u00b0 per 0.5 bar.\n\nNeedle from center (512,368) to tip (735,223): dx=223, dy=145 (up). Angle = atan(145/223) \u2248 33\u00b0. That corresponds to 2.0 + (33-30)/60 \u2248 2.05.\n\n{\"answer\": 2.05, \"confidence\": 0.8}",
+  "answer": 2.05,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 279,
+  "cost_usd": 0.000257,
+  "latency_s": 1.78,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

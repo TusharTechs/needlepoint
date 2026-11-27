@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a0f6912628e8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "LT-537 needle points straight up at 2.5 approximately. LT-178 needle points left toward about 0.9-1.0. So LT-537 is higher.\n\n{\"answer\": \"LT-537\", \"confidence\": 0.9}",
+  "answer": "LT-537",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 76,
+  "cost_usd": 0.000158,
+  "latency_s": 0.9,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

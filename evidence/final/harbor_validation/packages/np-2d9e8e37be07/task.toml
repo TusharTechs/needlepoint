@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "needlepoint/np-2d9e8e37be07"
+version = "1.0.0"
+description = "NEEDLEPOINT visual task (SCALE, instruments): answer a question grounded in the image."
+authors = []
+keywords = ["visual", "needlepoint", "instruments", "scale"]
+
+[metadata]
+generator = "needlepoint"
+generator_version = "0.1.0"
+generator_seed = 20261206000224
+spec_hash = "sha256:a707936d7b816f5baa41a99e5073ee98c28e953106cc7f7cca935e2378a1a8f7"
+image_sha256 = "20f940f9e8f05914b6744131dd4f46cc6938f4c55284dc2e03a6cba54b471470"
+op = "SCALE"
+difficulty = 4
+license = "MIT"
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

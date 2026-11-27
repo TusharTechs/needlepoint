@@ -1,0 +1,16 @@
+{
+  "task_id": "w-e2d9b64d8553",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Wire from L3 curves down to cross near L4 region, ending at R4.\n\n{\"answer\": \"R4\", \"confidence\": 0.93}",
+  "answer": "R4",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1212,
+  "output_tokens": 47,
+  "cost_usd": 0.000145,
+  "latency_s": 0.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

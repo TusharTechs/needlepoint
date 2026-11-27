@@ -1,0 +1,16 @@
+{
+  "task_id": "np-30f63ec431ff",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left (about 225\u00b0 from top... ) to 300 at lower-right. The needle points toward the left-lower area, between 0 and 50. Let's estimate angles: center at (512,368). Needle tip at about (266,468). Vector: dx=-246, dy=100 (down). Angle below horizontal-left: atan(100/246)\u224822\u00b0. Scale: 0 at angle ~ -40\u00b0 below horizontal-left? The 0 tick at (338,542): dx=-174, dy=174 \u2192 45\u00b0 below horizontal-left. 50 tick at (267,367): horizontal left (0\u00b0). So 50 units = 45\u00b0, i.e., 0.9\u00b0/unit... check 250 tick at right horizontal (0\u00b0), 300 at (686,542) \u2192 45\u00b0 below right. So full scale 300 units spans 270\u00b0, 0.9\u00b0/unit. From 0 (45\u00b0 below left) to needle at 22\u00b0 below left: 23\u00b0 above 0 \u2192 23/0.9\u224825.6 units beyond 0... Wait, 50 is at 0\u00b0 (horizontal) and 0 at -45\u00b0, so 45\u00b0 corresponds to 50 units \u2192 1.11\u00b0/unit. Needle at 22\u00b0 below horizontal \u2192 50 - 22/0.9... Let's compute: from horizontal (50) going down 22\u00b0, value = 50 - 22/0.9 \u2248 50 - 24.4 \u2248 25.6.\n\n{\"answer\": 26, \"confidence\": 0.7}",
+  "answer": 26,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 481,
+  "cost_usd": 0.000358,
+  "latency_s": 2.98,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

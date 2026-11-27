@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c522e6862e61",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"TT-404\",\"confidence\":1}",
+  "answer": "TT-404",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1028,
+  "output_tokens": 15,
+  "cost_usd": 0.00011,
+  "latency_s": 2.56,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

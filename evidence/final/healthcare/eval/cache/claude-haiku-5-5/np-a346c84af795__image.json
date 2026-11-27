@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a346c84af795",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The BP-392 needle points at about 285 mmHg, which lies within the red zone (roughly 240\u2013300 mmHg on the scale).\n\n{\"answer\": \"yes\", \"confidence\": 0.9}",
+  "answer": "yes",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 67,
+  "cost_usd": 0.000156,
+  "latency_s": 1.39,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

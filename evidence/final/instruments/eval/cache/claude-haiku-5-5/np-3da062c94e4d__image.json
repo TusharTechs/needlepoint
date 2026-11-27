@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3da062c94e4d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-450 gauge needle points between 12 and 14, closer to 14... Let's estimate: 0 at bottom-left (~225\u00b0), 16 at bottom-right. The needle points toward about 13.5-14 position. The 14 tick is at roughly (958,390) and 12 at (934,331). The needle tip at (964,320) is near the 12 label area... Actually the needle tip near (965,318) is beyond \"12\" label (at ~(935,331)), close to the red arc start near 13. The needle appears at roughly 13.\n\n{\"answer\": 13, \"confidence\": 0.5}",
+  "answer": 13,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 195,
+  "cost_usd": 0.000215,
+  "latency_s": 1.9,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

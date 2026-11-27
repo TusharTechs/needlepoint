@@ -1,0 +1,7 @@
+{
+  "task_id": "np-39ae2a910d65",
+  "image": "image.png",
+  "question": "What is the reading of TEMP-489 minus the reading of TEMP-247, in \u00b0C?",
+  "answer_type": "number",
+  "unit": "\u00b0C"
+}

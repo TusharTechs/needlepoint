@@ -1,0 +1,16 @@
+{
+  "task_id": "np-055d040bbb38",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading SUCTION-543: needle points at about -90 kPa (between -80 and -100, closer to -90). Let's estimate: needle from center to left, slightly upward-left, angle toward roughly -91.\n\nSUCTION-194: needle points at about -79 kPa (slightly past -80 toward -100 side... actually pointing at about -78).\n\nDifference: -78 - (-91) = 13.\n\n{\"answer\": 13, \"confidence\": 0.5}",
+  "answer": 13,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1192,
+  "output_tokens": 152,
+  "cost_usd": 0.000195,
+  "latency_s": 1.56,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

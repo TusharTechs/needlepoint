@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b55e57c17be5",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"cannot determine\",\"confidence\":0.98}",
+  "answer": "cannot determine",
+  "confidence": 0.98,
+  "parsed": true,
+  "input_tokens": 1019,
+  "output_tokens": 91,
+  "cost_usd": 0.000147,
+  "latency_s": 2.49,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

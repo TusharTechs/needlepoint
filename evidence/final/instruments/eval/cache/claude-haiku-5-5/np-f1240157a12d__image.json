@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f1240157a12d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-713 gauge needle points to about 135 psi area... The red zone on the gauge spans from roughly 125 to 170+. The needle points at roughly 128 psi, which is within the red arc (the red arc starts near 120 and continues to 160-ish). The needle tip at angle appears to lie on the red arc near the 120-125 mark.\n\n{\"answer\": \"yes\", \"confidence\": 0.7}",
+  "answer": "yes",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 136,
+  "cost_usd": 0.00019,
+  "latency_s": 1.38,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-11f9888877cf",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle of TEMP-809 points between 39 and 40, closer to 40. Scale: 39 at about x=823,y=238 region, 40 at x=855,y=260. The needle tip near (878,222) which is just beyond the 40 tick label position... The needle tip points toward around 40.5.\n\n{\"answer\": 40.5, \"confidence\": 0.6}",
+  "answer": 40.5,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 120,
+  "cost_usd": 0.000178,
+  "latency_s": 1.56,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

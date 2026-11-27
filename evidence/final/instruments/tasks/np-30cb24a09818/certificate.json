@@ -1,0 +1,479 @@
+{
+  "task_id": "np-30cb24a09818",
+  "op": "DIFF",
+  "trace": [
+    "READ JT-390 -> 28.5",
+    "READ JT-129 -> 15.5",
+    "subtract -> 13"
+  ],
+  "steps": 3,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261206000318
+  },
+  "spec_hash": "sha256:257b523a725adf0b527acbbfa2ea625a3b6832d7a64218739b4916b0f875dd57",
+  "image_sha256": "e76ece168a0ef8cb3bb5401af7e88068f514860e223e911d1a8f383ac1c918cf",
+  "dhash": "b6b6b6b692b2b2b0",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "JT-390": {
+      "ok": true,
+      "value": 28.6070322675776,
+      "alarm": true,
+      "reason": "ok"
+    },
+    "JT-129": {
+      "ok": true,
+      "value": 15.526682804551378,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "DIFF",
+    "profile": "industrial",
+    "difficulty": 5,
+    "n_instruments": 5,
+    "target_kinds": [
+      "linear"
+    ],
+    "scale_family": [
+      "linear::5:1"
+    ],
+    "same_scale_distractors": true,
+    "steps": 3
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 13
+      },
+      {
+        "plate": [
+          238,
+          238,
+          230
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          120,
+          90,
+          180
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          40,
+          40,
+          44
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 17
+      },
+      {
+        "plate": [
+          236,
+          232,
+          214
+        ],
+        "ink": [
+          22,
+          22,
+          22
+        ],
+        "fill": [
+          40,
+          110,
+          210
+        ],
+        "label_px": 14
+      },
+      {
+        "plate": [
+          226,
+          232,
+          236
+        ],
+        "ink": [
+          18,
+          30,
+          72
+        ],
+        "fill": [
+          30,
+          150,
+          160
+        ],
+        "label_px": 17
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": null,
+    "twin_of": null
+  },
+  "targets": [
+    "JT-390",
+    "JT-129"
+  ],
+  "spec": {
+    "panel_id": "np-20261206000318",
+    "seed": 20261206000318,
+    "profile": "industrial",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "linear",
+        "tag": "JT-616",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 26.5,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 4.0
+          },
+          {
+            "lo": 21.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1451310033752083,
+          "len_frac": 0.727792049865964
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 13
+        },
+        "box": [
+          14,
+          14,
+          336,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "JT-721",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 28.5,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 4.0
+          },
+          {
+            "lo": 21.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1451310033752083,
+          "len_frac": 0.727792049865964
+        },
+        "style": {
+          "plate": [
+            238,
+            238,
+            230
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            120,
+            90,
+            180
+          ],
+          "label_px": 17
+        },
+        "box": [
+          350,
+          14,
+          673,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "JT-390",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 28.5,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 4.0
+          },
+          {
+            "lo": 21.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1451310033752083,
+          "len_frac": 0.727792049865964
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            40,
+            40,
+            44
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 17
+        },
+        "box": [
+          687,
+          14,
+          1010,
+          377
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "JT-281",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 17.5,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 4.0
+          },
+          {
+            "lo": 21.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1451310033752083,
+          "len_frac": 0.727792049865964
+        },
+        "style": {
+          "plate": [
+            236,
+            232,
+            214
+          ],
+          "ink": [
+            22,
+            22,
+            22
+          ],
+          "fill": [
+            40,
+            110,
+            210
+          ],
+          "label_px": 14
+        },
+        "box": [
+          14,
+          391,
+          336,
+          754
+        ],
+        "covered": false
+      },
+      {
+        "kind": "linear",
+        "tag": "JT-129",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 30.0,
+          "major_step": 5.0,
+          "minor_per": 5,
+          "unit": "kW",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 15.5,
+        "bands": [
+          {
+            "lo": 0.0,
+            "hi": 4.0
+          },
+          {
+            "lo": 21.0,
+            "hi": 30.0
+          }
+        ],
+        "geom": {
+          "label_every": 1,
+          "tube_frac": 0.1451310033752083,
+          "len_frac": 0.727792049865964
+        },
+        "style": {
+          "plate": [
+            226,
+            232,
+            236
+          ],
+          "ink": [
+            18,
+            30,
+            72
+          ],
+          "fill": [
+            30,
+            150,
+            160
+          ],
+          "label_px": 17
+        },
+        "box": [
+          350,
+          391,
+          673,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {
+      "blur": 0.9,
+      "noise": 3.4,
+      "jpeg": 65,
+      "light": 0.08,
+      "light_dir": 201.4,
+      "noise_seed": 357345615
+    },
+    "generator_version": "0.1.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-11affc5ca880",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "JT-225 needle points toward about 7-8 kW (pointing upper-left at around 7). JT-494 needle points toward about 26-27 kW. So JT-494 is higher.\n\n{\"answer\": \"JT-494\", \"confidence\": 0.93}",
+  "answer": "JT-494",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 84,
+  "cost_usd": 0.000162,
+  "latency_s": 0.92,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

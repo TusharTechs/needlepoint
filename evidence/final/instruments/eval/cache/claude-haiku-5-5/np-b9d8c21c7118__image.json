@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b9d8c21c7118",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-392 is a vertical gauge with a red zone at the top (around 170-230 region marked red bar at right side from about 170 to 230) and a small red zone near the bottom (30-50). The blue fill reaches about 220, which is within the red marked region at the top (red bar spans roughly from 170 to 230). The fill top appears at approximately 220, inside the red zone.\n\n{\"answer\": \"yes\", \"confidence\": 0.7}",
+  "answer": "yes",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 144,
+  "cost_usd": 0.000194,
+  "latency_s": 1.55,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

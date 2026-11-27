@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4a23760306f4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points toward the region between 10 and 15, closer to 10. The gauge spans 0 to 50 over a 270\u00b0 sweep? Let's estimate: 0 at about 225\u00b0 (lower-left), 50 at about -45\u00b0 (lower-right). The needle tip at (283,233) from center (512,368): dx=-229, dy=-135 (up). Angle from positive x-axis: atan2(135,-229) \u2248 180-30.5 = 149.5\u00b0. Zero at 225\u00b0, 50 at -45\u00b0 (315\u00b0). Span 270\u00b0 for 50 units \u2192 5.4\u00b0/unit. Value = (225-149.5)/5.4 \u2248 14.0.\n\nCheck tick: the major tick at 15 is at around (362,135)... the needle at 14 seems plausible.\n\n{\"answer\": 14, \"confidence\": 0.6}",
+  "answer": 14,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 270,
+  "cost_usd": 0.000253,
+  "latency_s": 2.2,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

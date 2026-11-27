@@ -1,0 +1,16 @@
+{
+  "task_id": "np-66a86b9220f2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 30 at lower-left, 70, 110, 150, 190, 230 at lower-right. Major ticks every 40\u00b0F, with minor ticks likely every 10\u00b0F (between 110 and 150 there are 3 minor ticks \u2192 10\u00b0F each).\n\nNeedle points slightly right of top. The top tick (center) appears at about 130\u00b0F (between 110 and 150, halfway = 130). The needle is slightly clockwise from the top tick, at about angle matching ~133.\n\nEstimating: the needle tip at (528,103) relative to center (512,368): dx=16, dy=-265, angle \u2248 3.5\u00b0 clockwise from vertical. Scale spans from 30 at about -135\u00b0... Total span: 30 at ~-127\u00b0, 230 at ~+127\u00b0, so 200\u00b0F over 254\u00b0 \u2192 1.27\u00b0/\u00b0F. 3.5\u00b0/1.27 \u2248 2.8\u00b0F above 130 \u2192 ~133.\n\n{\"answer\": 133, \"confidence\": 0.7}",
+  "answer": 133,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 322,
+  "cost_usd": 0.000278,
+  "latency_s": 3.12,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-9014364a5286",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left (about 225\u00b0 from top) to 600+ at lower-right, spanning roughly 270\u00b0. Major ticks: 0, 100, 200, 300, 400, 500, 600. The needle points toward a position between 500 and 600, slightly past 500. The needle tip is at about (775, 320) relative to center (512, 368): angle \u2248 atan2(48, 263) \u2248 10.3\u00b0 above horizontal to the right. Scale: 0 at -135\u00b0 from vertical-up... Let's map: 0 at 225\u00b0 (standard math angle, lower-left), 600 at -45\u00b0 (lower-right), total 270\u00b0 over 600 kPa \u2192 0.45\u00b0/kPa. Needle angle 10.3\u00b0 \u2192 value = (225 - 10.3)/0.45 \u2248 477? Check: 500 tick is at math angle about 225 - 500\u00b70.45 = 0\u00b0, horizontal right. Needle at 10.3\u00b0 is above horizontal, so value \u2248 (225-10.3)/0.45 = 477.\n\nHmm, but the 500 label sits at about the needle level; the tick at 500 appears at (790, 357) which is near horizontal (~ -3\u00b0). So the scale offset: 0 at 225\u00b0, 500 at ~0\u00b0, meaning 0.45\u00b0/kPa and 500 kPa \u2194 0\u00b0. Needle at +10\u00b0 \u2192 ~523 kPa.\n\n{\"answer\": 523, \"confidence\": 0.6}",
+  "answer": 523,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 478,
+  "cost_usd": 0.000356,
+  "latency_s": 3.15,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

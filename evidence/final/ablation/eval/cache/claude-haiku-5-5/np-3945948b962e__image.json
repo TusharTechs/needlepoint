@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3945948b962e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left (about 225\u00b0 position) to 600 at lower-right, with ticks every 50 kPa... Let's estimate. Labeled: 0 at angle ~ -135\u00b0 (bottom-left), 200 at upper-left, 400 upper-right, 600 lower-right. The major ticks appear every 100 kPa with minor ticks at 50 kPa intervals.\n\nPointer points straight up (0\u00b0 from vertical). The 200 label is at about -60\u00b0 from top... Let's compute positions: center (512,368). Tick at 0: (377,600) \u2192 angle from up: atan2(-135, -232)... direction vector (-135, 232 down) \u2192 angle \u2248 -150\u00b0 (i.e., 210\u00b0 clockwise from top). Tick at 600: (647,600) \u2192 vector (135,232) \u2192 +150\u00b0. So span is 300\u00b0 for 600 kPa \u2192 0.5\u00b0/kPa. Top (0\u00b0 from up) corresponds to 300 kPa (midpoint). Check: 400 tick at (718,194): vector (206,-174) \u2192 angle \u2248 130\u00b0 clockwise from top? Using 0 at -150\u00b0, 400 at -150+200=50\u00b0... the vector (206,-174) gives angle atan2(206,174)\u224849.8\u00b0. Yes, consistent.\n\nPointer at 0\u00b0 \u2192 value = 300 kPa.\n\n{\"answer\": 300, \"confidence\": 0.9}",
+  "answer": 300,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 456,
+  "cost_usd": 0.000345,
+  "latency_s": 3.26,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

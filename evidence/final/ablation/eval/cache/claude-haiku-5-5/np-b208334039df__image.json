@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b208334039df",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left (around 225\u00b0 from top... ) to 16 at bottom-right. The needle points from center (512,368) toward (241,480), which is toward the \"2\" label area, slightly beyond 2 toward the lower-left tick mark near 2.\n\nCompute angle: dx = -271, dy = 112 (downward). Angle below horizontal-left: atan(112/271) \u2248 22.5\u00b0. The scale: 0 at roughly (378,600) from center dx=-134, dy=232 \u2192 angle below horizontal \u2248 60\u00b0. 16 at (645,600): dx=133, dy=232 \u2192 60\u00b0 below horizontal on the right. So span is 300\u00b0 for 16 bar, 18.75\u00b0 per bar... wait, 0 at -240\u00b0 (i.e., 60\u00b0 below horizontal left) and 16 at 60\u00b0 below right, span 240\u00b0 total? From left-down 60\u00b0 going up over the top to right-down 60\u00b0: that's 360-120=240\u00b0. So 15 degrees per bar.\n\nNeedle angle measured from the 0 position: needle at 22.5\u00b0 below horizontal left, i.e., 67.5\u00b0 above the bottom-left at 60\u00b0 below... Let's compute: the position angle measured clockwise from the 0 mark. 0 mark is at 60\u00b0 below horizontal left (angle 240\u00b0 in standard, measured counterclockwise from +x). Needle at 180+22.5 = 202.5\u00b0 standard. Difference from 0 mark: 240 - 202.5 = 37.5\u00b0 clockwise. Value = 37.5/15 = 2.5 bar.\n\n{\"answer\": 2.5, \"confidence\": 0.75}",
+  "answer": 2.5,
+  "confidence": 0.75,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 531,
+  "cost_usd": 0.000383,
+  "latency_s": 3.22,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

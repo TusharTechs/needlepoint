@@ -1,0 +1,16 @@
+{
+  "task_id": "np-77b5a21f557f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left to 10 at bottom-right, with major ticks every 2 units. The needle points slightly above the 8 mark, toward the position between 8 and 9 ticks. The 8 label is at about (713, 337) and the needle tip is at about (778, 363). The center is at (512, 368). The angle of the needle is nearly horizontal, slightly upward (~ -2\u00b0 from horizontal, i.e., about 2.5\u00b0 above). The 8 tick is at angle roughly 17\u00b0 above horizontal (from center to (753, 327): dx=241, dy=41, ~9.7\u00b0 above). The 10 tick is at (685, 541) from center: dx=173, dy=-173, i.e., 45\u00b0 below horizontal. The full span from 0 (at -225\u00b0-ish, i.e., 45\u00b0 below left... ): 0 at (303, 576): dx=-209, dy=-208 \u2192 45\u00b0 below horizontal left. So the span is 270\u00b0, 27\u00b0 per unit. Needle angle \u2248 2.5\u00b0 above horizontal \u2192 from 0 at -225\u00b0 (in standard), needle at +2.5\u00b0 \u2192 rotation = 227.5\u00b0 from 0 position... 0 is at angle 225\u00b0 (standard math coords), 10 at -45\u00b0 (315\u00b0). Needle at 2.5\u00b0: sweep from 225\u00b0 going clockwise to 2.5\u00b0 = 222.5\u00b0. Value = 222.5/27 \u2248 8.24.\n\n{\"answer\": 8.2, \"confidence\": 0.7}",
+  "answer": 8.2,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 484,
+  "cost_usd": 0.000359,
+  "latency_s": 3.15,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

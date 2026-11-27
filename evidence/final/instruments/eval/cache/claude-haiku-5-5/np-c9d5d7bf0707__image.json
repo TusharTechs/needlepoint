@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c9d5d7bf0707",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ET-663 is a vertical bar gauge reading about 205 V on a 0\u2013300 scale. Red alarm markers appear at the top (around 220\u2013300 region, the red bar at top starts near ~220) and at the bottom (around 40\u201370). The current value (~205) is below the top red zone start (~220), so not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.8}",
+  "answer": "no",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 126,
+  "cost_usd": 0.000185,
+  "latency_s": 1.39,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

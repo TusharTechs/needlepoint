@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7e92f654efd0",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0 at upper-left area (~angle), 20 at top, 40 at right-upper, 60 at lower-right. Labels: 0 at (314,315), 20 at (512,165), 40 at (708,315), -20 at (409,545), 60 at (613,545). Center at (512,368).\n\nNeedle points from center (512,368) toward (387,133). Direction: dx=-125, dy=-235. Angle from vertical up: atan(125/235)\u224828\u00b0 to the left.\n\nScale: 20 at top (0\u00b0), 40 at (708-512=196, 315-368=-53) \u2192 angle \u2248 75\u00b0 right of vertical. So 20 units \u2248 75\u00b0, i.e., 3.75\u00b0 per unit... check 0: at (-198,-53) \u2192 angle \u2248 -75\u00b0, meaning 0 at -75\u00b0, 20 at 0\u00b0, 40 at +75\u00b0. Each 20\u00b0C = 75\u00b0, so 3.75\u00b0/\u00b0C.\n\nNeedle at -28\u00b0 \u2192 value = 20 + (-28/3.75) = 20 - 7.5 \u2248 12.5.\n\n{\"answer\": 12.5, \"confidence\": 0.7}",
+  "answer": 12.5,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 372,
+  "cost_usd": 0.000303,
+  "latency_s": 2.29,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

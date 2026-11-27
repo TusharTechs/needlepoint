@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f3d1877b3f41",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Estimate readings.\n\nPT-926: needle points from center (174,368) toward (108,484). Scale: 0.0 at about (127,448) direction, 1.6 at (233,470)... The gauge spans roughly 270\u00b0, with 0 at lower-left (~225\u00b0 from +x going CCW) and 1.6 at lower-right. Needle direction: dx=-66, dy=116 (down). Angle below horizontal-left: atan(116/66)\u224860.4\u00b0 below left horizontal, i.e., angle from 0 position. Zero is at about 225\u00b0 standard (down-left at 45\u00b0 below horizontal left? Actually 0.0 tick at (127,448): dx=-47, dy=80, angle \u2248 59.5\u00b0 below left horizontal). So 0 is at ~240\u00b0 standard... Let's use scale: 1.6 tick at (233,470): dx=59, dy=102 \u2192 60\u00b0 below right horizontal. Span from 0 (left, 60\u00b0 below horizontal) to 1.6 (right, 60\u00b0 below horizontal) going through top = 240\u00b0. Each MPa = 150\u00b0/MPa... 240/1.6=150\u00b0/MPa.\nPT-926 needle: angle below left horizontal = atan(116/66)=60.4\u00b0, so value \u2248 0 + (0.4\u00b0/150) \u2248 0.0 MPa.\n\nPT-653: center (511,368), tip at (622,424): dx=111, dy=56 \u2192 angle below right horizontal = atan(56/111)=26.8\u00b0. From right horizontal going clockwise-down to 1.6 position at 60\u00b0 below: value measured from the bottom-left start: angle from left-start going via top: angle position = 180 + 26.8... Use standard: direction angle below right horizontal 26.8\u00b0 means angle measured from the left-bottom start: the sweep from start (60\u00b0 below left) up through top to right side (60\u00b0 below right, i.e., 300\u00b0 of sweep ... ) Position \u03b8 (degrees swept from start) = 240 - ... Let's compute: 0 at sweep 0 corresponds to 240\u00b0 below... Simpler: right horizontal is at sweep 120\u00b0 (from start at 60\u00b0 below left, going up: left horizontal at 60\u00b0, top at 150... ). Start at -240 sweep? Let me define: sweep from start through top: at left horizontal sweep=60\u00b0, top=150\u00b0, right horizontal=240\u00b0, end (60\u00b0 below right)=300\u00b0? That gives span 240 with start at 60\u00b0 below left = sweep 0, left horizontal = 30\u00b0? Inconsistent; just use ratio: right-horizontal-ish 26.8\u00b0 below corresponds to sweep = 240 + (90-... ) Trust: 0 ",
+  "answer": 1.38,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1186,
+  "output_tokens": 1075,
+  "cost_usd": 0.000656,
+  "latency_s": 6.24,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

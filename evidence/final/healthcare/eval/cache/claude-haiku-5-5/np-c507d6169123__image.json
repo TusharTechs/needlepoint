@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c507d6169123",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The O2 CYL F display shows three digits with segments mostly unlit; the visible lit segments are only the middle horizontal segments, so the digits appear as \"-\" or unreadable. The reading cannot be determined reliably.\n\n{\"answer\": \"cannot determine\", \"confidence\": 0.3}",
+  "answer": "cannot determine",
+  "confidence": 0.3,
+  "parsed": true,
+  "input_tokens": 1177,
+  "output_tokens": 97,
+  "cost_usd": 0.000166,
+  "latency_s": 1.36,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

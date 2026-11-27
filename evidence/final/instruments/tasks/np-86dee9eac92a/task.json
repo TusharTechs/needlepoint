@@ -1,0 +1,7 @@
+{
+  "task_id": "np-86dee9eac92a",
+  "image": "image.png",
+  "question": "What is the reading of JT-211, in kW?",
+  "answer_type": "number",
+  "unit": "kW"
+}

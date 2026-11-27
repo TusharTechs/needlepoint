@@ -1,0 +1,16 @@
+{
+  "task_id": "np-34b58feeb86a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TT-168 gauge fill top is near the bottom, at about -19.5 \u00b0C. The scale: 0 at y=507, -20 at y=641, so 6.7 px per \u00b0C. The fill top at y\u2248634 gives (634-507)/6.7 \u2248 18.96 \u2192 -19.\n\n{\"answer\": -19, \"confidence\": 0.6}",
+  "answer": -19,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 116,
+  "cost_usd": 0.000175,
+  "latency_s": 1.57,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

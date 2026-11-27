@@ -1,0 +1,16 @@
+{
+  "task_id": "np-24a0f30c5065",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading TT-502: needle points toward between 80 and 100, close to 80 tick... The needle points at about 83\u00b0C (slightly past the 80 mark toward 100). Estimate ~84.\n\nReading TT-418: needle points at about 100-ish... Scale: 0 at lower-left (~225\u00b0 angle), 120 at lower-right. Needle for TT-418 goes from center (764,367) to (943,265). Angle: dx=179, dy=102 up \u2192 angle \u2248 29.7\u00b0 above horizontal. Scale: 0 at about -135\u00b0 (225\u00b0 standard), 120 at -45\u00b0... span 270\u00b0 for 120? Actually 0 at 225\u00b0 and 120 at -45\u00b0 (315\u00b0) spanning 270\u00b0, but tick 60 is at 90\u00b0. Check: 60 at 90\u00b0, so 0 at 225\u00b0 means 0\u2192225\u00b0, 60\u219290\u00b0: 135\u00b0 per 60 \u2192 2.25\u00b0/unit, 120 \u2192 -45\u00b0. Good. TT-418 angle 29.7\u00b0 \u2192 value = (90-29.7)/2.25 + 60 = 26.8+60 = 86.8 \u2248 87.\n\nTT-502: needle from (259,367) to (390,237): dx=131, dy=130 \u2192 angle 44.8\u00b0. Value = (90-44.8)/2.25+60 = 20.1+60 = 80.1 \u2248 80.\n\nDifference: 80 - 87 \u2248 -7.\n\n{\"answer\": -7, \"confidence\": 0.5}",
+  "answer": -7,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1185,
+  "output_tokens": 472,
+  "cost_usd": 0.000354,
+  "latency_s": 2.95,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

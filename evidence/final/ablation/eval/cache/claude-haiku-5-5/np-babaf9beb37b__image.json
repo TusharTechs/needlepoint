@@ -1,0 +1,16 @@
+{
+  "task_id": "np-babaf9beb37b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0 at bottom-left (around 225\u00b0 position), 160 at bottom-right, 80 at top. The needle points toward the left, slightly below horizontal, toward the 20 mark area. The needle tip is near (246, 384) from center (512, 368). Angle: dx = -266, dy = 16 (downward). The 20 tick is at (268, 368) roughly, i.e., horizontal left of center at angle ~180\u00b0. The needle is slightly below horizontal, by about atan(16/266) \u2248 3.4\u00b0.\n\nScale: 0 at angle ~225\u00b0 (lower-left), 160 at ~-45\u00b0 (lower-right), spanning 270\u00b0 over 160 psi, so 1.6875\u00b0/psi... actually 270/160 = 1.6875\u00b0 per psi. The 20 mark is at 225 - 20\u00d71.6875 = 191.25\u00b0 (above horizontal slightly; 180\u00b0 is horizontal). Needle at about 183.4\u00b0 (below horizontal by 3.4\u00b0, i.e., 180+3.4 = 183.4 in standard orientation going counterclockwise... ). Value = (225 - 183.4)/1.6875 \u2248 24.7.\n\n{\"answer\": 25, \"confidence\": 0.7}",
+  "answer": 25,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 404,
+  "cost_usd": 0.000319,
+  "latency_s": 2.76,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

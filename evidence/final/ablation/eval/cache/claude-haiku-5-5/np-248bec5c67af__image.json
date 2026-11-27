@@ -1,0 +1,16 @@
+{
+  "task_id": "np-248bec5c67af",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans from -20 at lower-left to 60 at lower-right with 0 at left, 20 at top, 40 at upper-right. The needle points toward a position between 40 and 60, closer to the red zone. Angle: center (512,368), needle tip at (762,470). Angle from horizontal: dy=102, dx=250 \u2192 about 22\u00b0 below horizontal.\n\nScale: 20 at top (90\u00b0), 40 at about angle 90-? The 40 label at (708,315): dx=196, dy=-53 \u2192 angle \u2248 15\u00b0 above horizontal. So 20 degrees of temperature \u2248 75\u00b0 of arc (from 90\u00b0 to 15\u00b0), i.e., 3.75\u00b0 per unit. The 0 label at (314,315): dx=-198, dy=-53 \u2192 angle \u2248 165\u00b0. From 20 (90\u00b0) to 0 (165\u00b0) is 75\u00b0, consistent.\n\nNeedle at -22\u00b0 (below horizontal). From 40 at 15\u00b0, going clockwise: 15 - (-22) = 37\u00b0 \u2192 37/3.75 \u2248 9.9 units. So value \u2248 40 + 10 = 50.\n\n{\"answer\": 50, \"confidence\": 0.8}",
+  "answer": 50,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 385,
+  "cost_usd": 0.00031,
+  "latency_s": 2.82,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-fddcb505e830",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"O2 CYL E\",\"confidence\":0.99}",
+  "answer": "O2 CYL E",
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1032,
+  "output_tokens": 19,
+  "cost_usd": 0.000113,
+  "latency_s": 2.65,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

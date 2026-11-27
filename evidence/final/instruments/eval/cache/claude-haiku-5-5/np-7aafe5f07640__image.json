@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7aafe5f07640",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TT-215 gauge has a scale from -20 to 60 with needle pointing between 40 and 50, closer to 40-ish. Needle tip near the \"40\" label area; the needle points toward roughly 42-44.\n\n{\"answer\": 42, \"confidence\": 0.5}",
+  "answer": 42,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 92,
+  "cost_usd": 0.000163,
+  "latency_s": 1.1,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d19c44a60841",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Gauge IT-818 scale: 0 at bottom-left, 50 at bottom-right, major ticks every 10. The needle points slightly right of the 30 tick... The 30 tick is at angle near top-right; needle is between 30 and 20? Let's estimate: center (511,368). Needle tip at (542,250). Angle from vertical: dx=31, dy=-118, angle \u2248 14.7\u00b0 right of vertical. Top (25 mark) at vertical (511,238 tick). Major ticks: 0 at about -128\u00b0 from top? Scale spans roughly 270\u00b0: 0 at -135\u00b0, 50 at +135\u00b0, so 5.4\u00b0 per unit. Angle 14.7\u00b0 \u2192 (14.7)/5.4 \u2248 2.7 units above 25 \u2192 \u224827.7.\n\n{\"answer\": 27.7, \"confidence\": 0.6}",
+  "answer": 27.7,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 281,
+  "cost_usd": 0.000258,
+  "latency_s": 2.16,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c671972a510e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from -20 at the left (about 210\u00b0) to 60 at the right (about -30\u00b0... ending at the horizontal right). The needle points from center (512,368) toward (783,257). Angle: dx=271, dy=111 up \u2192 angle \u2248 atan(111/271) \u2248 22.3\u00b0 above horizontal.\n\nThe scale: -20 at 180\u00b0 (horizontal left), 60 at 0\u00b0 (horizontal right). So 80 units span 180\u00b0, 2.25\u00b0 per unit. Value at 22.3\u00b0 above horizontal: from 0\u00b0 point (60) going 22.3\u00b0 counterclockwise direction corresponds to decreasing value by 22.3/2.25 \u2248 9.9 \u2192 about 50.\n\n{\"answer\": 50, \"confidence\": 0.85}",
+  "answer": 50,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 249,
+  "cost_usd": 0.000242,
+  "latency_s": 2.12,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

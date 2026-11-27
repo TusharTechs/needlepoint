@@ -1,0 +1,16 @@
+{
+  "task_id": "np-855ea000975e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-966 gauge: scale 0 to 100 (with labels 0, 20, 40, 60, 80, 100). Needle points between 20 and 0... The needle starts at center and points toward upper-left, ending near the 20 mark area. The needle tip is at about (733,148) relative to center (848,180). Angle: dx=-115, dy=-32 (up). The 0 label is at bottom-left (~800,260), 100 at bottom-right (~912,290)... Scale spans from about 225\u00b0 (bottom-left) sweeping clockwise to -45\u00b0 (bottom-right), total 270\u00b0. The 20 label at (752,180) corresponds to angle ~ 180\u00b0+? Center (848,180), 20 at dx=-96, dy=0 \u2192 angle 180\u00b0 (left). Needle angle: atan2(32,115) above horizontal \u2248 15.5\u00b0 above left horizontal, i.e., 180\u00b0-15.5\u00b0 = ... Values: 0 at 225\u00b0 (dx=-1,dy=+1 down-left), 20 at 180\u00b0, so 20 units = 45\u00b0, 1 unit=2.25\u00b0. Needle at 164.5\u00b0 (measured counterclockwise from +x, upward positive): 180-164.5=15.5\u00b0 beyond 20 \u2192 20+15.5/2.25\u224827.\n\n{\"answer\": 27, \"confidence\": 0.6}",
+  "answer": 27,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 438,
+  "cost_usd": 0.000337,
+  "latency_s": 3.44,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

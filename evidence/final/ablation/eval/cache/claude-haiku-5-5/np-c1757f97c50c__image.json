@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c1757f97c50c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 30 at the left to 230 at the right. Major labels: 30, 70, 110, 150, 190, 230 (spacing 40). The needle points between 150 and 190, closer to 150. The needle angle: center at (512,368), tip at about (595,113). Angle from vertical: dx=83, dy=-255, angle \u2248 18\u00b0 right of vertical.\n\nThe scale spans from about -135\u00b0 (at 30) to +135\u00b0 (at 230), total 270\u00b0 for 200 units, so 1.35\u00b0 per unit. Vertical (0\u00b0) corresponds to 130. 18\u00b0/1.35 \u2248 13.3, so value \u2248 130 + 13 \u2248 143.\n\nCheck with tick marks: 150 label is at about 17\u00b0 right of vertical... the label \"150\" sits near x=575, which is angle atan(63/255)\u224814\u00b0, corresponding to ~140 by my scale; the needle at 18\u00b0 would be ~143. Estimate \u2248 143.\n\n{\"answer\": 143, \"confidence\": 0.7}",
+  "answer": 143,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 337,
+  "cost_usd": 0.000286,
+  "latency_s": 2.28,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

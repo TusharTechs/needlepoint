@@ -1,0 +1,16 @@
+{
+  "task_id": "np-af8cc9b55aa8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Comparing needle positions: PT-134 points toward about 11 bar (between 10 and 12). PT-220 points toward about 2 bar (just below 0-2 area, near 1.5 bar). PT-134 is higher.\n\n{\"answer\": \"PT-134\", \"confidence\": 0.9}",
+  "answer": "PT-134",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 98,
+  "cost_usd": 0.000169,
+  "latency_s": 1.07,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ff52c7e3b1f2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left to 16 at bottom-right, spanning about 270 degrees. The needle points between 10 and 12, closer to 11.\n\nCenter at (512, 368). Needle tip at (689, 172): dx=177, dy=-196 (up). Angle from vertical-up: atan2(177, 196) \u2248 42\u00b0clockwise from top.\n\nScale: 0 at angle -135\u00b0 (bottom-left), 16 at +135\u00b0. Each unit = 270/16 = 16.875\u00b0. Value at 42\u00b0: (42+135)/16.875 \u2248 10.5.\n\n{\"answer\": 10.5, \"confidence\": 0.8}",
+  "answer": 10.5,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 222,
+  "cost_usd": 0.000228,
+  "latency_s": 1.64,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

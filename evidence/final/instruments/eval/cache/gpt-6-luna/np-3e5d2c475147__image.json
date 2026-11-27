@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3e5d2c475147",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"ST-205\",\"confidence\":0.99}",
+  "answer": "ST-205",
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1028,
+  "output_tokens": 50,
+  "cost_usd": 0.000128,
+  "latency_s": 2.53,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

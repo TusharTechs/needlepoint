@@ -1,0 +1,16 @@
+{
+  "task_id": "np-33a8ba5d2a8b",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans 0 to 300 V over a 270\u00b0 arc from left (0) to right (300). The needle points slightly right of vertical top. Top (vertical) corresponds to 150 V. The needle is at about 8\u00b0 right of vertical, so value \u2248 150 + 8/270*300 \u2248 150 + 9 \u2248 159.\n\n{\"answer\": 159, \"confidence\": 0.7}",
+  "answer": 159,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 133,
+  "cost_usd": 0.000184,
+  "latency_s": 1.31,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

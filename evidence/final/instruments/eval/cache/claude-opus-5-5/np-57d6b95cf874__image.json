@@ -1,0 +1,16 @@
+{
+  "task_id": "np-57d6b95cf874",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "ST-328 has a scale from 0 to 8 (\u00d71000 rpm), with labels at 0, 2, 4, 6 and 8.\n\nReading the dial geometry: the 0 label sits at lower left, at about 225\u00b0 (math convention, counterclockwise from east). The 8 label sits at lower right, at about -45\u00b0. The scale therefore sweeps 270\u00b0 clockwise across 8 units, or 33.75\u00b0 per unit. The 4 label is at the top (90\u00b0), which confirms this.\n\nThe needle runs from the center at (175,179) to its tip at (293,211). That gives dx = 118 and dy = 32 downward, so the needle angle is about -15.2\u00b0.\n\nThe needle is 225 - (-15.2) = 240.2\u00b0 clockwise from 0. Dividing by 33.75\u00b0 per unit gives about 7.12. Applying the \u00d71000 multiplier gives roughly 7120 rpm.\n\n{\"answer\": 7120, \"confidence\": 0.8}",
+  "answer": 7120,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1196,
+  "output_tokens": 314,
+  "cost_usd": 0.011064,
+  "latency_s": 4.45,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

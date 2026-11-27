@@ -1,0 +1,7 @@
+{
+  "task_id": "np-3e2a4080a4c2",
+  "image": "image.png",
+  "question": "What is the reading of FT-299, in L/min?",
+  "answer_type": "number",
+  "unit": "L/min"
+}

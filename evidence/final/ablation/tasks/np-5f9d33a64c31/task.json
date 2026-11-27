@@ -1,0 +1,7 @@
+{
+  "task_id": "np-5f9d33a64c31",
+  "image": "image.png",
+  "question": "What is the reading of PT-465, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

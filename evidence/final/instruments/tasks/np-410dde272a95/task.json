@@ -1,0 +1,7 @@
+{
+  "task_id": "np-410dde272a95",
+  "image": "image.png",
+  "question": "What is the reading of PT-912, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

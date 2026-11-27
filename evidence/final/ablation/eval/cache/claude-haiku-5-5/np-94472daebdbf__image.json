@@ -1,0 +1,16 @@
+{
+  "task_id": "np-94472daebdbf",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Scale: 0 at lower-left (around 225\u00b0 from top clockwise... ), 50 at lower-right. The gauge spans from 0 at about 225\u00b0 (bottom-left) to 50 at about -45\u00b0... let's estimate via positions. Center (512,368). Needle tip at (760,265): angle from vertical: dx=248, dy=-103. Angle above horizontal = atan(103/248)\u224822.5\u00b0. Zero mark at (300,490): dx=-212, dy=122 below \u2192 angle below horizontal \u224829.9\u00b0 (lower-left). 50 mark at (723,490): dx=211, dy=122 below \u2192 30\u00b0 below horizontal lower-right. So scale spans from -210\u00b0 (i.e., 210\u00b0 clockwise... ) let's define: 0 at 210\u00b0 (measured counterclockwise from +x: lower-left is 210\u00b0), 50 at -30\u00b0 (330\u00b0). Total sweep 240\u00b0 for 50 units \u2192 4.8\u00b0/unit. Needle at +22.5\u00b0 angle: from 210\u00b0 going clockwise to 22.5\u00b0: 210 \u2192 22.5 is a decrease of 187.5\u00b0, value = 187.5/4.8 \u2248 39.1.\n\nCheck with 40 label at (705,305): the 40 tick should be at angle 210-192=18\u00b0. Needle at 22.5\u00b0 gives ~39. \n\n{\"answer\": 39, \"confidence\": 0.8}",
+  "answer": 39,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 445,
+  "cost_usd": 0.00034,
+  "latency_s": 2.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

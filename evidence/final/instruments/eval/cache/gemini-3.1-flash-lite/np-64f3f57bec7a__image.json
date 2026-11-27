@@ -1,0 +1,16 @@
+{
+  "task_id": "np-64f3f57bec7a",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"ST-532\", \"confidence\": 1.0}",
+  "answer": "ST-532",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 160,
+  "cost_usd": 0.000181,
+  "latency_s": 2.7,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

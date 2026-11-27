@@ -1,0 +1,16 @@
+{
+  "task_id": "np-bd66ce0f0b02",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans 0 at bottom-left (about -135\u00b0 from top) to 300 at bottom-right (+135\u00b0). The needle points from center (512,368) toward (266,468). Angle: dx=-246, dy=100 (downward). Angle from vertical-up: atan2(-246, -100)... Let's compute angle measured from the upward direction clockwise: direction vector (dx=-246, dy_up=-100). The angle from up toward left-down: the angle from negative-y axis = atan(246/100)\u224867.9\u00b0 to the left, so clockwise angle = -67.9\u00b0... Scale: 0 at -135\u00b0, 300 at +135\u00b0, so 270\u00b0 span for 300 V, i.e., 0.9\u00b0/V. Value = (-67.9 + 135)/0.9 \u2248 67.1/0.9 \u2248 74.6.\n\nCheck with 50 at tick (217,368): that's angle -90\u00b0, value=(\u221290+135)/0.9=50. Consistent. Needle at ~75.\n\n{\"answer\": 75, \"confidence\": 0.8}",
+  "answer": 75,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 343,
+  "cost_usd": 0.000289,
+  "latency_s": 2.32,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

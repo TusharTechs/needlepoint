@@ -1,0 +1,16 @@
+{
+  "task_id": "np-39ae2a910d65",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading TEMP-489: needle points slightly below 32 toward 31... The needle goes from center (259,368) to (75,392). Scale: 31 at about (100,410)? Tick 32 at (88,361) region. Angle: needle direction from center to tip: dx=-184, dy=24 (down). Angle below horizontal-left \u2248 atan(24/184)\u22487.4\u00b0. The 32 label position at about (117,363) relative to center: dx=-142, dy=-5 \u2192 roughly horizontal left (slightly above). The 31 tick at around (60,412) relative: dx=-199, dy=44 \u2192 angle 12.5\u00b0 below. So 32 at ~2\u00b0above, 31 at ~12.5\u00b0 below: ~14.5\u00b0 per degree. Needle at 7.4\u00b0 below \u2192 32 - (9.4/14.5)\u2248 31.35 \u2192 ~31.4.\n\nTEMP-247: needle from center (764,368) to tip (890,233): dx=126, dy=-135 \u2192 angle 47\u00b0 above horizontal-right. Ticks: 40 at about (856,260)? Tick 40 label at (856,260): dx=92, dy=-108 \u2192 angle 49.6\u00b0. 41 label at (882,289): dx=118, dy=-79 \u2192 angle 33.8\u00b0. Needle at 47\u00b0: between 40 and 41: 40 + (49.6-47)/(49.6-33.8)=40+0.16\u224840.2.\n\nDifference: 31.4 - 40.2 \u2248 -8.8\n\n{\"answer\": -8.8, \"confidence\": 0.5}",
+  "answer": -8.8,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1189,
+  "output_tokens": 507,
+  "cost_usd": 0.000372,
+  "latency_s": 3.08,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

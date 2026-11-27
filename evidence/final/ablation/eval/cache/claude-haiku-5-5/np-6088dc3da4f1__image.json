@@ -1,0 +1,16 @@
+{
+  "task_id": "np-6088dc3da4f1",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left to 30 at lower-right, with 10 and 20 at upper positions. The gauge spans roughly 270 degrees. Major ticks: 0 at about (-225\u00b0 from top... ) Let's estimate: 0 at angle ~ 225\u00b0 (lower-left), 30 at ~ -45\u00b0 (lower-right), so 270\u00b0 over 30 units, 9\u00b0 per kW... 10 at about 135\u00b0/... check: 10 tick at upper-left (~-130\u00b0 from top), i.e., 0 at -225\u00b0, 10 at -135\u00b0... consistent with 9\u00b0 per unit.\n\nNeedle tip at (255, 435) from center (512, 368): dx = -257, dy = 67 (downward). Angle from top measured clockwise: atan2(dx, -dy) = atan2(-257, -67) \u2192 angle \u2248 -104.6\u00b0 (i.e., 255.4\u00b0). Position relative to 0 at -225\u00b0: (-104.6 - (-225)) = 120.4\u00b0, divided by 9 \u2248 13.4.\n\n{\"answer\": 13.4, \"confidence\": 0.6}",
+  "answer": 13.4,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 360,
+  "cost_usd": 0.000297,
+  "latency_s": 2.32,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

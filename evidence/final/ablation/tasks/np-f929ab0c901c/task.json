@@ -1,0 +1,7 @@
+{
+  "task_id": "np-f929ab0c901c",
+  "image": "image.png",
+  "question": "What is the reading of JT-451, in kW?",
+  "answer_type": "number",
+  "unit": "kW"
+}

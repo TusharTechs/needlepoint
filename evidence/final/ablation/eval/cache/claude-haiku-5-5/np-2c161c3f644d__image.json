@@ -1,0 +1,16 @@
+{
+  "task_id": "np-2c161c3f644d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points from center (512,368) toward lower-left at (303,576). The gauge scale: 0 at about (367,513) direction, 10 at (656,513). Center at (512,368). Angle of needle: dx=-209, dy=208 (down), so angle ~225\u00b0 (measured standard down-left). The 0 label direction: dx=-145, dy=145 \u2192 also 225\u00b0. The 10 label: dx=144, dy=145 \u2192 315\u00b0 direction (down-right). So the scale spans from 225\u00b0 to 315\u00b0 going through the top? Actually the scale goes from 0 at bottom-left (225\u00b0) clockwise through top to 10 at bottom-right (-45\u00b0=315\u00b0)... Span is 270\u00b0, so 10 bar = 270\u00b0 sweep? Check: 2 at (309,336): dx=-203, dy=-32 \u2192 angle ~171\u00b0 (left). From 225\u00b0 going clockwise (decreasing standard angle in screen terms) 225\u2192171 is 54\u00b0 for 2 bar, implying 27\u00b0 per bar, total 270\u00b0 for 10 bar. Consistent.\n\nNeedle at 225\u00b0 corresponds to 0. So the needle reads 0.\n\n{\"answer\": 0, \"confidence\": 0.9}",
+  "answer": 0,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 381,
+  "cost_usd": 0.000308,
+  "latency_s": 2.66,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

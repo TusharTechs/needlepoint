@@ -1,0 +1,16 @@
+{
+  "task_id": "np-daf216d882c7",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "IT-724 is an analog gauge with range 0-50 A. The blue fill reaches about 3 A. Red zones are at roughly 0-3 region (bottom red bar from ~8 to 0) and top red bar from ~38 to 50. The current value ~3 A is within the lower red zone (red bar spans about 0 to 8 at the bottom right of the scale). The bottom red bar spans from 0 up to about 8, so the value is in alarm range.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 172,
+  "cost_usd": 0.000208,
+  "latency_s": 1.45,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

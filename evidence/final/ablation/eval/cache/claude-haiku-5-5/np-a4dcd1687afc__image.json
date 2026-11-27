@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a4dcd1687afc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left to 300 at bottom-right, with 150 at top. The needle points toward lower-right, between 250 and 300. Angle estimation: center at (512,368). Needle tip at about (758,468): dx=246, dy=100 (downward). Angle below horizontal-right: atan(100/246)\u224822\u00b0. The 250 mark is at 0\u00b0 (horizontal right), and 300 is at about -45\u00b0 (down-right at (720,575): dx=208, dy=207, 45\u00b0). So the scale spans 0\u00b0 to 45\u00b0 below horizontal for 250\u2192300, i.e., 50 units per 45\u00b0, so 22\u00b0 corresponds to 250 + 22/45\u00b750 \u2248 250 + 24.4 \u2248 274.\n\n{\"answer\": 274, \"confidence\": 0.7}",
+  "answer": 274,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 268,
+  "cost_usd": 0.000251,
+  "latency_s": 2.01,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b0e6e7a734a3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: -1.0 at lower-left (around 225\u00b0), 3.0 at lower-right (around -45\u00b0). The needle points toward upper-left, between 0.0 and -0.5 region... Let's estimate angles. Center at (512,368). Needle tip at about (257,285): dx=-255, dy=83 (up). Angle = atan2(83,-255) \u2248 162\u00b0.\n\nScale: 0.0 label at (334,266): dx=-178, dy=102 \u2192 angle \u2248 150\u00b0. -0.5 at (307,368): dx=-205, dy=0 \u2192 180\u00b0. So -0.5 at 180\u00b0, 0.0 at ~150\u00b0, implying 0.5 bar per 30\u00b0... check 1.0 at top (90\u00b0): from 0.0 at 150\u00b0 to 1.0 at 90\u00b0 is 60\u00b0 for 1 bar, consistent with 60\u00b0/bar. Then -0.5 at 180\u00b0 \u2713.\n\nNeedle at 162\u00b0: value = 0.0 - (162-150)/60 = -0.2.\n\n{\"answer\": -0.2, \"confidence\": 0.8}",
+  "answer": -0.2,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 353,
+  "cost_usd": 0.000294,
+  "latency_s": 2.13,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

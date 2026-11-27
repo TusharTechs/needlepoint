@@ -1,0 +1,7 @@
+{
+  "task_id": "np-c5de5dac7514",
+  "image": "image.png",
+  "question": "What is the reading of PUMP-413, in mL/h?",
+  "answer_type": "number",
+  "unit": "mL/h"
+}

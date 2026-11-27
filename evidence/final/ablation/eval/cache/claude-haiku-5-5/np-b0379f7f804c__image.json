@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b0379f7f804c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left (about 225\u00b0 from top clockwise... ) to 120 at lower-right, with 100 at the right horizontal and 60 at top. The needle points toward upper-left, between 40 and 20-ish... Let's compute: center at (512,368). Needle tip at (363,146): dx=-149, dy=-222 (up). Angle from vertical (up) counterclockwise: atan(149/222)\u224833.9\u00b0. Scale: 60 at top (0\u00b0), 100 at right (90\u00b0 clockwise). So 40 units per 90\u00b0, i.e., 0.444 units/degree... Check 0 at lower-left at -135\u00b0... 60 at 0\u00b0, 0 at -135\u00b0: 60 units over 135\u00b0, so 0.444 per degree. Needle at -33.9\u00b0 \u2192 60 - 33.9\u00d70.444 \u2248 60 - 15.1 = 44.9.\n\n{\"answer\": 45, \"confidence\": 0.85}",
+  "answer": 45,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 315,
+  "cost_usd": 0.000275,
+  "latency_s": 2.11,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

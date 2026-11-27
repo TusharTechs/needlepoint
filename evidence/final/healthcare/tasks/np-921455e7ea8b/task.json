@@ -1,0 +1,7 @@
+{
+  "task_id": "np-921455e7ea8b",
+  "image": "image.png",
+  "question": "What is the reading of BP-403, in mmHg?",
+  "answer_type": "number",
+  "unit": "mmHg"
+}

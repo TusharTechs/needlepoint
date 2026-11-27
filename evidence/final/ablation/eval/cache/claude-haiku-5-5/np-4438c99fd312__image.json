@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4438c99fd312",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left (around 225\u00b0 from top... ) to 300 at lower-right. The needle points toward the lower-left region, between 0 and 50, near the 25-ish mark.\n\nEstimating: the needle tip at (293, 519) from center (512, 368). Angle: dx=-219, dy=151 (downward). Angle below horizontal-left: atan(151/219)\u224834.6\u00b0. The scale: 0 at about (365,622) \u2192 dx=-147, dy=254, angle below horizontal \u2248 60\u00b0. 300 at (659,622) \u2192 dx=147, dy=254, angle \u2248 60\u00b0 on the right. So the scale spans from 240\u00b0 (0) to -60\u00b0 sweep... total 300\u00b0 span over 300 V, i.e., 1 V per degree. The 0 mark is at 60\u00b0 below horizontal on the left; the needle is at 34.6\u00b0 below horizontal on the left, which is 25.4\u00b0 further toward the top, i.e., 25.4\u00b0 past zero along the sweep \u2192 about 25 V.\n\n{\"answer\": 25, \"confidence\": 0.8}",
+  "answer": 25,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 353,
+  "cost_usd": 0.000294,
+  "latency_s": 2.43,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

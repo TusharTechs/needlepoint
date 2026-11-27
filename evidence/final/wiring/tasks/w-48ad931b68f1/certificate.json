@@ -1,0 +1,85 @@
+{
+  "task_id": "w-48ad931b68f1",
+  "op": "TRACE",
+  "family": "wiring",
+  "trace": [
+    "follow L3 -> R2"
+  ],
+  "generator": {
+    "version": "0.2.0",
+    "seed": 20261208000010
+  },
+  "spec_hash": "sha256:633c738526c1026c3bf82a48836ec8294d944c8fced34d78ac4e984431f7364e",
+  "image_sha256": "76889efd236839add20ea8757756934262d6830261a6fa9ca5673a171d80acec",
+  "gates": {
+    "W1_crossing_angle": {
+      "pass": true,
+      "detail": "min crossing 115.5 deg"
+    },
+    "W2_image_tracer": {
+      "pass": true,
+      "detail": "tracer R2 vs R2"
+    },
+    "W3_legibility": {
+      "pass": true,
+      "detail": "labels 16px bold, contrast > 10:1 (fixed design)"
+    },
+    "W4_leak": {
+      "pass": true,
+      "detail": "no leak"
+    }
+  },
+  "tracer_full_agreement": true,
+  "variation_signature": {
+    "op": "TRACE",
+    "family": "wiring",
+    "difficulty": 1,
+    "n_wires": 4,
+    "shuffle_cols": 3,
+    "max_jump": 1,
+    "crossings_total": 2,
+    "crossings_on_query_wire": 1
+  },
+  "targets": [],
+  "spec": {
+    "seed": 20261208000010,
+    "n": 4,
+    "cols": 3,
+    "jump": 1,
+    "slots": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "query": 2,
+    "palette": "mono",
+    "stroke": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3b8a87cbe95a",
+  "model": "claude-opus-5-5",
+  "mode": "blind",
+  "raw": "{\"answer\": \"O2 CYL F\", \"confidence\": 0.5}",
+  "answer": "O2 CYL F",
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 190,
+  "output_tokens": 41,
+  "cost_usd": 0.00158,
+  "latency_s": 1.68,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

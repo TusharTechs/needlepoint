@@ -1,0 +1,16 @@
+{
+  "task_id": "np-665c9d4ce4e2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The FT-382 gauge scale runs 0 to 50 L/min with the needle pointing between 0 and 10, near the 0 side. The needle tip sits roughly at about 4 on the scale (between 0 at lower-left and 10 above it).\n\n{\"answer\": 4.5, \"confidence\": 0.5}",
+  "answer": 4.5,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 104,
+  "cost_usd": 0.00017,
+  "latency_s": 1.23,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

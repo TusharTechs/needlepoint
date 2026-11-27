@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ee043d5e3c16",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 225\u00b0 position) to 50 at the right. The needle points between 40 and 45... Let's estimate: the needle tip is at roughly (735, 207) from center (512, 368). Angle: dx=223, dy=-161 \u2192 angle above horizontal \u2248 atan(161/223) \u2248 35.8\u00b0.\n\nScale: 0 at angle from center to (267,368) \u2192 horizontal left, i.e., 180\u00b0. 50 at (757,368) \u2192 0\u00b0. So the scale spans 180\u00b0 over 50 units, 3.6\u00b0 per unit, with 0 at 180\u00b0 and 50 at 0\u00b0.\n\nNeedle at 35.8\u00b0 above horizontal \u2192 value = (180 \u2212 35.8)/3.6 \u2248 40.05.\n\n{\"answer\": 40, \"confidence\": 0.85}",
+  "answer": 40,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 268,
+  "cost_usd": 0.000251,
+  "latency_s": 2.26,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

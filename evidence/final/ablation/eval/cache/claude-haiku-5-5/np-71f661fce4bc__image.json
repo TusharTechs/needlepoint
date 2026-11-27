@@ -1,0 +1,16 @@
+{
+  "task_id": "np-71f661fce4bc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0.0 at about angle -... Let's map. Labels: -1.0 at lower-left (~-130\u00b0 from top?), 0.0 at left-upper, 0.5, 1.0 at top, 1.5, 2.0, 2.5, 3.0 at lower right.\n\nCenter at (512,368). Pointer tip at (512,100), straight up, which is the 1.0 position (top). Scale spans from -1.0 at angle about -135\u00b0 (lower-left) to 3.0 at about +135\u00b0... Check: 3.0 tick at (647,600): direction dx=135, dy=232 \u2192 angle from top clockwise = 180 - atan(135/232)=180-30=150\u00b0. Hmm, 1.0 at 0\u00b0, so 3.0 is at 150\u00b0? Then 2.0 at ~ (770,295): dx=258, dy=-73 \u2192 angle=90+atan(73/258)=90+15.8=105.8\u00b0... spacing per unit: 1.0 at 0\u00b0, 2.0 at ~105\u00b0, 3.0 at ~150\u00b0? Inconsistent, so likely nonlinear or my estimates off. Use label positions: 1.5 at (635,207): dx=123, dy=-161 \u2192 angle \u2248 37\u00b0. 0.5 at (387,207): angle \u2248 -37\u00b0. So 0.5 units \u2248 37\u00b0, i.e., 74\u00b0 per unit. 2.0 at (708,315): dx=196, dy=-53 \u2192 angle \u2248 75\u00b0. Hmm, 1.5 at 37\u00b0, 2.0 at 75\u00b0: consistent ~38\u00b0 per 0.5. So linear with 74\u00b0/unit: 0.0 at -74\u00b0, 3.0 at 148\u00b0. Matches 3.0 tick ~150\u00b0.\n\nPointer at 0\u00b0 \u2192 value = 1.0.\n\n{\"answer\": 1.0, \"confidence\": 0.9}",
+  "answer": 1.0,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 608,
+  "cost_usd": 0.000421,
+  "latency_s": 3.62,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f57a88e50038",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: labels 30 (at lower-left), 70, 110, 150, 190, 230 (lower-right). Spacing 40 per major label. The needle points just right of the top, between 110 and 150 region... Let's estimate angles. Center at (512,368). Needle tip at (528,103): dx=16, dy=-265, angle from vertical \u2248 3.5\u00b0 clockwise.\n\nLabel 110 at (418,186): dx=-94, dy=-182, angle \u2248 -27.3\u00b0 (counterclockwise from vertical). Label 150 at (604,186): dx=92, dy=-182, angle \u2248 +26.8\u00b0. So 40\u00b0F spans ~54\u00b0, i.e., 1\u00b0F \u2248 1.35\u00b0. Needle at +3.5\u00b0 \u2192 130 + (3.5+27.3)... Let's compute: from 110 at -27.3\u00b0, needle at 3.5\u00b0, difference 30.8\u00b0 \u2192 30.8/1.35 \u2248 22.8. So \u2248 133.\n\n{\"answer\": 133, \"confidence\": 0.6}",
+  "answer": 133,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 346,
+  "cost_usd": 0.00029,
+  "latency_s": 2.2,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

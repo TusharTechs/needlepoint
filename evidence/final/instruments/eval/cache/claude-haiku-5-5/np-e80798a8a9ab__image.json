@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e80798a8a9ab",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TT-886 digital display shows \"1088\" possibly... reading digits: first display shows \"1 0 8 8\"? The segments appear as \"1088\" with decimal? The display shows digits like \"1 0 8 8\" hmm; the alarm limit is 312.8 which suggests reading near 300s. The digits visible: \"1\", \"0\"... Looking at the rendering: first digit appears as \"0\" shape with segments, second \"0\"/\"8\"... Likely reading \"0.0\"? Given alarm limit 312.8, the reading is likely \"308.8\" or similar. The display shows four digits: \"3\", \"0\", \"8\", \"8\"? Best guess: 308.8.\n\n{\"answer\": 308.8, \"confidence\": 0.3}",
+  "answer": 308.8,
+  "confidence": 0.3,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 234,
+  "cost_usd": 0.000234,
+  "latency_s": 1.68,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

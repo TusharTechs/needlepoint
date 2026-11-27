@@ -1,0 +1,16 @@
+{
+  "task_id": "np-af95f185ce60",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-814 digital display reads approximately 104.7? The display shows \"104.7\"? Let's read: digits appear as \"1 0 4 . 7\"? The visible digits: first segment blank-ish, then \"1\", \"0\", \"4\"... The display shows four digits with decimal; the value appears to be 104.7 matching the alarm limit 104.7. At/above alarm limit counts as alarm. The reading equals the limit, so it is at the alarm limit.\n\n{\"answer\": \"yes\", \"confidence\": 0.6}",
+  "answer": "yes",
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 169,
+  "cost_usd": 0.000207,
+  "latency_s": 1.32,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

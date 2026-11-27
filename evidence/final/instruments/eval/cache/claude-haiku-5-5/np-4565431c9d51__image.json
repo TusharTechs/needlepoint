@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4565431c9d51",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Estimating readings:\n\nPT-862: needle pointing nearly horizontal to the right, slightly above horizontal toward ~1.6 region. Scale: 0.0 at lower-left (~225\u00b0), 1.6 at lower-right. The needle points to about 1.5 position... Let's estimate: needle at ~(630,553) from center (511,555), angle nearly 0\u00b0 (east), which corresponds to roughly 1.2\u20131.3 area on the scale. The 0.8 mark is at top (90\u00b0), 1.2 at upper right (~30\u00b0... ). Angle from 0.8 (90\u00b0) to 1.2 is roughly 45\u00b0 per 0.4, so 0\u00b0 corresponds to ~1.2+ (30\u00b0/45\u00b0*0.4)\u22481.47. So PT-862 \u2248 1.5.\n\nPT-649: needle pointing lower-left, from center (848,556) to (740,613), angle \u2248 208\u00b0 (measured counterclockwise from east, below horizontal). 0.0 is at ~225\u00b0, 0.4 at ~165\u00b0... so 208\u00b0 corresponds to 0.0 + (225-208)/60*0.4 \u2248 0.11... Let's check spacing: 0.0 at ~225\u00b0, 0.4 at ~160\u00b0, so 0.4 spans ~65\u00b0. Angle 208\u00b0 \u2192 (225-208)/65*0.4 \u2248 0.10.\n\nDifference: 0.10 \u2212 1.5 \u2248 \u22121.4.\n\n{\"answer\": -1.4, \"confidence\": 0.4}",
+  "answer": -1.4,
+  "confidence": 0.4,
+  "parsed": true,
+  "input_tokens": 1186,
+  "output_tokens": 494,
+  "cost_usd": 0.000366,
+  "latency_s": 3.47,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

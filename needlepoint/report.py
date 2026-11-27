@@ -177,7 +177,10 @@ def build_report(run_dirs: list[Path], out_dir: Path, title: str = "NEEDLEPOINT 
     out_dir = Path(out_dir)
     assets = out_dir / "report_assets"
     assets.mkdir(parents=True, exist_ok=True)
-    C = collect(run_dirs)
+    run_dirs = [Path(r) for r in run_dirs]
+    ablation_dirs = [r for r in run_dirs if (r / "ablation_manifest.json").exists()]
+    main_runs = [r for r in run_dirs if r not in ablation_dirs]      # ablation tasks never pool into main tables
+    C = collect(main_runs)
     MT = model_tables(C)
     md = [f"# {title}\n", f"Runs: {', '.join(str(r) for r in run_dirs)} · tasks: {len(C['tasks'])} · "
                           f"models: {', '.join(MT['models']) or 'none'}\n"]
@@ -218,7 +221,7 @@ def build_report(run_dirs: list[Path], out_dir: Path, title: str = "NEEDLEPOINT 
 
     # variation
     md.append("\n## Meaningful variation (ledger)\n")
-    for rd in run_dirs:
+    for rd in main_runs:
         L = build_ledger(Path(rd))
         s = L["structural"]
         md.append(f"- `{rd}`: {L['n_tasks']} tasks · {s['unique_signatures']} distinct structural signatures "
@@ -260,11 +263,13 @@ def build_report(run_dirs: list[Path], out_dir: Path, title: str = "NEEDLEPOINT 
 
     # human + ablation
     for rd in run_dirs:
-        p = Path(rd) / "human_check" / "score.json"
+        p = Path(rd) / "human_check_pilot" / "score.json"
+        if not p.exists():
+            p = Path(rd) / "human_check" / "score.json"
         if p.exists():
             h = json.loads(p.read_text())
-            md.append(f"\n## Blind human audit\n\nHuman: {h['correct']:.0f}/{h['n']} ({h['accuracy']:.0%}). Misses are classified in "
-                      "`strategy/06_feasibility_experiments.md` (2 human slips, 1 generator defect, since fixed by gate G8).\n")
+            md.append(f"\n## Blind human audit (pilot set)\n\nHuman: {h['correct']:.0f}/{h['n']} ({h['accuracy']:.0%}) on 30 random pilot tasks. Misses: "
+                      "2 human slips and 1 generator defect (a red liquid fill read as an alarm zone), since fixed by gate G8.\n")
         p = Path(rd) / "ablation_report.json"
         if p.exists():
             a = json.loads(p.read_text())

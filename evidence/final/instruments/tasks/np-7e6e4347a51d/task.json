@@ -1,0 +1,7 @@
+{
+  "task_id": "np-7e6e4347a51d",
+  "image": "image.png",
+  "question": "What is the reading of PT-197 minus the reading of PT-882, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

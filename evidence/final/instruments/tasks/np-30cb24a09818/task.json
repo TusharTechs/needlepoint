@@ -1,0 +1,7 @@
+{
+  "task_id": "np-30cb24a09818",
+  "image": "image.png",
+  "question": "What is the reading of JT-390 minus the reading of JT-129, in kW?",
+  "answer_type": "number",
+  "unit": "kW"
+}

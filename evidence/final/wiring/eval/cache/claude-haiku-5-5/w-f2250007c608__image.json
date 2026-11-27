@@ -1,0 +1,16 @@
+{
+  "task_id": "w-f2250007c608",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Tracing L1: starts horizontal at y=110, goes right to about x=315, then crosses down/up... The wire from L1 goes to (315,110) then slopes down to (390,188) \u2014 crossing at around x=350 with the L2 wire. Then horizontal at y=188 to x=475, then slopes up to (550,110), horizontal... then down to (630,188), up to (710,110), then horizontal to R1 at (875,110).\n\nFollowing: L1 \u2192 y=110 at x=315 \u2192 descends to y=188 at x=390 \u2192 horizontal to 475 \u2192 rises to 110 at 550 \u2192 descends to 188 at 630 \u2192 rises to 110 at 710 \u2192 horizontal to R1.\n\n{\"answer\": \"R1\", \"confidence\": 0.9}",
+  "answer": "R1",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1212,
+  "output_tokens": 244,
+  "cost_usd": 0.000243,
+  "latency_s": 2.22,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

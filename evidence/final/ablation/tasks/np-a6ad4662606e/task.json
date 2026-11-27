@@ -1,0 +1,7 @@
+{
+  "task_id": "np-a6ad4662606e",
+  "image": "image.png",
+  "question": "What is the reading of PT-505, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

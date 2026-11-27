@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8a3e425980e1",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-814 digital display reads approximately 104.7? The display shows \"104.7\"? Let's read: digits appear as \"1\", \"0\", \"4\"? The display shows segments: first digit \"1\" (only right segments), second \"0\", third \"4\"... The alarm limit is 104.7. The reading appears to be around 104.x, possibly equal or just below. The displayed value seems \"104.7\"-like but digits appear as \"1 0 4 . 7\"? Hard to be certain; the visible digits read roughly \"104.8\" or \"104.7\". Since the alarm limit is 104.7 and reading is near it, it's ambiguous. Typically the alarm triggers at/above the limit. The reading appears to be 104.7 or slightly above, so likely yes.\n\n{\"answer\": \"yes\", \"confidence\": 0.5}",
+  "answer": "yes",
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 262,
+  "cost_usd": 0.000253,
+  "latency_s": 1.79,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

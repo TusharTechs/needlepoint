@@ -1,0 +1,16 @@
+{
+  "task_id": "np-45ae17f56bed",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-938 is a vertical bar gauge in \u00b0C with scale 0\u2013120. The teal fill reaches about 75, and the red zone starts around 90 (red marker from ~90 to 120). Fill at ~75 is below the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 98,
+  "cost_usd": 0.000171,
+  "latency_s": 1.36,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

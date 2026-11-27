@@ -1,0 +1,16 @@
+{
+  "task_id": "np-590e1e45fbc3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "JT-293 shows \"88\" (appears as 88 with decimal point), JT-884 shows \"81\" roughly (or \"1\" with segments). Reading: JT-293 displays 88.; JT-884 displays 8 with partial digit ~ 81 or 84? The second digit of JT-884 looks like \"1\" (right segments only lit) with left segments dim... Actually JT-884 first digit \"8\" with dim segments and bright ones on right? It shows 8 partially lit \u2014 top and right segments bright on second digit. Either way, JT-293 at 88 is higher than something like 8x unless JT-884 reads 88 too. JT-884's first digit appears as 8 with bright segments on lower-left and bottom, so it's roughly 8.? with second digit \"1\" mostly. JT-293 is higher.\n\n{\"answer\": \"JT-293\", \"confidence\": 0.8}",
+  "answer": "JT-293",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 285,
+  "cost_usd": 0.000262,
+  "latency_s": 2.46,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

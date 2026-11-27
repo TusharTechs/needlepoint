@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d3fa4d49a333",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"ST-661\", \"confidence\": 1.0}",
+  "answer": "ST-661",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1179,
+  "output_tokens": 167,
+  "cost_usd": 0.000185,
+  "latency_s": 2.38,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

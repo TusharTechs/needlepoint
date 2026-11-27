@@ -1,0 +1,16 @@
+{
+  "task_id": "np-24a0f30c5065",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "Read each gauge from its needle angle. The scale runs from 0 to 120 across 240\u00b0, so each 20\u00b0 division is 10 \u00b0C. The 0 mark sits at 210\u00b0, 60 at 90\u00b0, and 120 at -30\u00b0, measured from the positive x-axis.\n\n**TT-502**\n- Center (259, 368), needle tip (390, 237): dx = 131, dy = 131 upward, so the angle is 45\u00b0.\n- From 90\u00b0 (the 60 mark), that is 45\u00b0 clockwise, or 22.5 units.\n- Reading: 82.5 \u00b0C.\n\n**TT-418**\n- Center (764, 368), needle tip (942, 266): dx = 178, dy = 102, so the angle is atan(0.573) \u2248 29.8\u00b0.\n- From 90\u00b0, that is 60.2\u00b0 clockwise, or about 30.1 units.\n- Reading: about 90.1 \u00b0C, which I take as 90.\n\n**Difference:** 82.5 \u2212 90 = \u22127.5\n\n{\"answer\": -7.5, \"confidence\": 0.8}",
+  "answer": -7.5,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1187,
+  "output_tokens": 337,
+  "cost_usd": 0.011488,
+  "latency_s": 4.34,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

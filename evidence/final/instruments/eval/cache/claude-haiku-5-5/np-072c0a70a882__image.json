@@ -1,0 +1,16 @@
+{
+  "task_id": "np-072c0a70a882",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-672 gauge needle points at about 37 rpm\u00d7100 on a 0\u201340 scale, and the red zone starts around 30 (the red arc spans from ~31 to 40 on the right side). The needle tip lies on the red arc region near 36-37.\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 105,
+  "cost_usd": 0.000175,
+  "latency_s": 1.2,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

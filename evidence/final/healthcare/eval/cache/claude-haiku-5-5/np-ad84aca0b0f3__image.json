@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ad84aca0b0f3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The thermometer fill (teal) top is at about 34, with the scale ticks at 34 aligned near the fill top. The red marker is near 41.5 but that's a limit marker, not the reading.\n\n{\"answer\": 34, \"confidence\": 0.8}",
+  "answer": 34,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 84,
+  "cost_usd": 0.00016,
+  "latency_s": 1.09,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

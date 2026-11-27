@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4dd4eb1e0db3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 180\u00b0) to 100 at the right (about 0\u00b0). The needle points from center (512,368) toward (777,334). Angle: dx=265, dy=34 (upward). Angle \u2248 atan(34/265) \u2248 7.3\u00b0 above horizontal. Scale spans 180\u00b0 over 100 units, so 7.3\u00b0 above the right horizontal corresponds to 100 - 7.3/1.8 \u2248 100 - 4.1 \u2248 96.\n\n{\"answer\": 96, \"confidence\": 0.8}",
+  "answer": 96,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 185,
+  "cost_usd": 0.00021,
+  "latency_s": 1.38,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

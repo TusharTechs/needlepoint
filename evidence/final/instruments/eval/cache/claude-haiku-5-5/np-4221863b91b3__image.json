@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4221863b91b3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-137 needle points near 400-ish (between 300 and 500, around 430). PT-958 needle points near 600 (around 590-600). Let's compare: PT-958 needle points to the right side near the 600 mark, slightly below 600 tick? The needle tip is at about (445, 400), pointing to the red zone near 600. PT-137 points to about 400-450. So PT-958 is higher.\n\n{\"answer\": \"PT-958\", \"confidence\": 0.85}",
+  "answer": "PT-958",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 155,
+  "cost_usd": 0.000197,
+  "latency_s": 1.27,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

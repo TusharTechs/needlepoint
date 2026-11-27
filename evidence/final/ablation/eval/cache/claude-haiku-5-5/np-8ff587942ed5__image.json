@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8ff587942ed5",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (180\u00b0 from top... actually at horizontal left) to 300 at horizontal right, a 270\u00b0 sweep. Major ticks at 0, 100, 200, 300 each 90\u00b0 apart... 0 at left (\u2212135\u00b0 from top), 300 at right (+135\u00b0). Each 100 units = 90\u00b0.\n\nThe needle points from center (512,368) to (656,146). Angle: dx=144, dy=-222 (up). Angle from vertical = atan(144/222) \u2248 32.9\u00b0 clockwise from top.\n\nValue = 150 + 32.9/135 \u00d7 150 \u2248 150 + 36.6 \u2248 186.6... Let me check using the scale: 200 label is at about x=614, which is at angle atan(102/..) \u2014 the 200 tick at (647,135) relative to center: dx=135, dy=-233, angle \u2248 30\u00b0. So 200 corresponds to ~30\u00b0, and 0 at \u2212135\u00b0, 300 at +135\u00b0. Then 100 at \u221245\u00b0? Check: the 100 major tick at (377,135): dx=-135, dy=-233, angle \u221230\u00b0. So 100 \u2194 \u221230\u00b0, 200 \u2194 +30\u00b0, scale is 60\u00b0 per 100 in this region, meaning 300 \u2194 90\u00b0? But the 300 label is at horizontal right (+90\u00b0), consistent. And 0 at \u221290\u00b0. So the full sweep is 180\u00b0, with 0 at \u221290\u00b0, 300 at +90\u00b0.\n\nNeedle at 32.9\u00b0 \u2192 value = 150 + 32.9/90 \u00d7 150 \u2248 150 + 54.8 \u2248 204.8. Using the 200 tick at 30\u00b0: needle slightly past it, \u2248 205.\n\n{\"answer\": 205, \"confidence\": 0.8}",
+  "answer": 205,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 570,
+  "cost_usd": 0.000402,
+  "latency_s": 3.48,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

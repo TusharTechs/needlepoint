@@ -1,0 +1,16 @@
+{
+  "task_id": "np-aa0f9c374fdf",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans 0 at lower-left to 20 at lower-right presumably (0 at ~225\u00b0 from top... ). Labels: 0 at lower-left (~-135\u00b0 from top), 4 at upper-left, 8 at top, 12 at upper-right, 16 at lower-right. So 4 units per ~45\u00b0... Let's compute: 0 at angle -135\u00b0 (measured clockwise from top), 8 at 0\u00b0, so 8 units = 135\u00b0, 1 unit = 16.875\u00b0. Needle points toward upper-right at about (700,180) from center (512,368): dx=188, dy=-188, angle 45\u00b0 clockwise from top. Value = (45+135)/16.875 = 10.67.\n\nCheck: 12 label at 12 units \u2192 angle 135-... 12 units = 202.5-135=67.5\u00b0. Needle at 45\u00b0 \u2192 ~10.7.\n\n{\"answer\": 10.7, \"confidence\": 0.7}",
+  "answer": 10.7,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 298,
+  "cost_usd": 0.000266,
+  "latency_s": 2.14,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

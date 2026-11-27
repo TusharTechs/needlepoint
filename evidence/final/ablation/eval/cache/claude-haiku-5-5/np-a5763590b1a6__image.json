@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a5763590b1a6",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: -1.0 at lower-left (~ angle), 0.0, 1.0 at top, 2.0, 3.0 at lower-right. Needle points toward lower-left, between -1.0 and 0.0 region. Let's estimate angles.\n\nCenter at (512, 368). Needle tip at (263, 463): dx=-249, dy=95 (down). Angle below horizontal-left: atan(95/249)\u224820.9\u00b0.\n\nTick positions: 1.0 at top (90\u00b0). 0.0 label at (334,266): dx=-178, dy=102 up \u2192 angle \u2248150\u00b0. -1.0 at (334,470): dx=-178, dy=-102 \u2192 angle \u2248210\u00b0. So 1.0 unit \u2248 60\u00b0, with 0.0 at 150\u00b0, -1.0 at 210\u00b0. Wait, 1.0 at 90\u00b0 and 0.0 at 150\u00b0 gives 60\u00b0 per unit; -1.0 at 210\u00b0. Consistent.\n\nNeedle angle: 180+20.9 = 200.9\u00b0. Value = (150 - 200.9)/60 = -0.85... i.e., value = 0 - (200.9-150)/60 = -0.85.\n\n{\"answer\": -0.85, \"confidence\": 0.8}",
+  "answer": -0.85,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 405,
+  "cost_usd": 0.00032,
+  "latency_s": 2.29,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

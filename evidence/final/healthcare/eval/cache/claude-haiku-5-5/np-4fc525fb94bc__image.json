@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4fc525fb94bc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "O2 FLOW F reads \"8.5\" or \"8.3\"? Display F shows \"0.8.5\"-like digits: \"08.5\"? The digits appear as \"8.5\" (leading zero dim). O2 FLOW C shows \"18.8\"-ish: \"1 8 . 8\"? Let's read: C display shows \"1\" then \"8\" then \"8\" with a decimal \u2014 approximately 18.8 (or 18.6). F shows 8.5 or 8.3. C is higher.\n\n{\"answer\": \"O2 FLOW C\", \"confidence\": 0.85}",
+  "answer": "O2 FLOW C",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1205,
+  "output_tokens": 181,
+  "cost_usd": 0.000211,
+  "latency_s": 1.56,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

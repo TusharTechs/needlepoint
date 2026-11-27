@@ -1,0 +1,7 @@
+{
+  "task_id": "np-aae65de0ecd8",
+  "image": "image.png",
+  "question": "What is the reading of LT-429, in m?",
+  "answer_type": "number",
+  "unit": "m"
+}

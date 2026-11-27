@@ -1,0 +1,16 @@
+{
+  "task_id": "np-98d3590dc62d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 150 and 170. The labels: 150 at angle near (605,187), 170 at (677,248). Center at (512,368). Needle tip at (673,157).\n\nAngle of needle: dx=161, dy=-211 \u2192 angle from vertical \u2248 atan(161/211)\u224837.3\u00b0.\nAngle of 150 label: dx=93, dy=-181 \u2192 \u224827.2\u00b0. Angle of 170: dx=165, dy=-120 \u2192 \u224854\u00b0.\nMajor ticks at 130 (0\u00b0), 150 (~27\u00b0), 170 (~54\u00b0)... so 20\u00b0F per ~27\u00b0, i.e., ~0.74\u00b0/\u00b0F? Check: 130 to 150 spans 27.2\u00b0, so 20\u00b0F per 27.2\u00b0, 1\u00b0F per 1.36\u00b0. Needle at 37.3\u00b0 \u2192 150 + (37.3-27.2)/1.36 \u2248 150 + 7.4 \u2248 157.\n\n{\"answer\": 157, \"confidence\": 0.6}",
+  "answer": 157,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 321,
+  "cost_usd": 0.000278,
+  "latency_s": 2.3,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

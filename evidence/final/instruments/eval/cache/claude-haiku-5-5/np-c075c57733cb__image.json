@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c075c57733cb",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading PT-981: digits appear \"888\" in orange with dim segments\u2014ambiguous; the lit segments show \"888\"? Let's examine: PT-981 display shows digits with many segments lit; appears to be \"888\" (all segments). PT-273 shows \"808\" or \"8 0 8\" with some segments dim, reading approximately \"808\"... Looking at PT-273: first digit \"0\", second \"0\"/\"8\", third \"8\" partially dim. Likely value ~\"088\" or \"808\". PT-981 reads higher in either case (888 vs under 900 for PT-273 with lit segments). Answer PT-981.\n\n{\"answer\": \"PT-981\", \"confidence\": 0.6}",
+  "answer": "PT-981",
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 219,
+  "cost_usd": 0.000229,
+  "latency_s": 1.94,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

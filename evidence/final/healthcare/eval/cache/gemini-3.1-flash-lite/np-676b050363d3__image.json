@@ -1,0 +1,16 @@
+{
+  "task_id": "np-676b050363d3",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"O2 FLOW A\", \"confidence\": 1.0}",
+  "answer": "O2 FLOW A",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 137,
+  "cost_usd": 0.000172,
+  "latency_s": 1.53,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

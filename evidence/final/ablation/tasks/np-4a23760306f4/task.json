@@ -1,0 +1,7 @@
+{
+  "task_id": "np-4a23760306f4",
+  "image": "image.png",
+  "question": "What is the reading of FT-184, in L/min?",
+  "answer_type": "number",
+  "unit": "L/min"
+}

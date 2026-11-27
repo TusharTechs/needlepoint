@@ -1,0 +1,16 @@
+{
+  "task_id": "np-42986ca13e88",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "LT-515 is a vertical bar gauge with a red zone indicated at the top right near 95-100. The green fill reaches about 68%, which is below the red zone. The red marker is at the top (around 95-100), and the fill does not reach it.\n\n{\"answer\": \"no\", \"confidence\": 0.93}",
+  "answer": "no",
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 99,
+  "cost_usd": 0.000172,
+  "latency_s": 1.02,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "w-e97e086ba652",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "{\"answer\": \"R6\", \"confidence\": 0.3}",
+  "answer": "R6",
+  "confidence": 0.3,
+  "parsed": true,
+  "input_tokens": 1212,
+  "output_tokens": 21,
+  "cost_usd": 0.000132,
+  "latency_s": 0.79,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

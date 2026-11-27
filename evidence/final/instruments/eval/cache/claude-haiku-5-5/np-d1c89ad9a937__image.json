@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d1c89ad9a937",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-840 needle points near 10.5 bar; PT-595 needle points near 14.3 bar. So PT-595 is higher.\n\n{\"answer\": \"PT-595\", \"confidence\": 0.9}",
+  "answer": "PT-595",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1197,
+  "output_tokens": 68,
+  "cost_usd": 0.000154,
+  "latency_s": 0.86,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

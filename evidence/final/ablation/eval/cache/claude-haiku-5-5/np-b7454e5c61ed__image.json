@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b7454e5c61ed",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0.0 at lower-left (about 225\u00b0 from top... let's estimate). Center at (512,368). 0.0 tick at (321,558): angle from center: dx=-191, dy=190 (down). Using standard: angle measured from up clockwise. Position lower-left at ~-135\u00b0 (i.e., 225\u00b0). 0.8 at top (0\u00b0). 1.6 at lower-right at (702,558): dx=190, dy=190 \u2192 +135\u00b0. So span 270\u00b0 for 1.6 MPa, 0.8 at 0\u00b0, so 0.4 at -67.5\u00b0... wait check: 0.0 at -135\u00b0, 0.8 at 0\u00b0, 1.6 at +135\u00b0. Each 0.4 = 67.5\u00b0.\n\nNeedle tip at (259,284): dx=-253, dy=-84 (up). Angle from up, clockwise: atan2(dx, -dy) = atan2(-253, 84) \u2248 -71.6\u00b0. Value = (-71.6 + 135)/270*1.6 = 63.4/270*1.6 \u2248 0.376.\n\nAnswer approximately 0.38.\n\n{\"answer\": 0.38, \"confidence\": 0.8}",
+  "answer": 0.38,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 382,
+  "cost_usd": 0.000309,
+  "latency_s": 2.42,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-9cdffd6e4473",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0 at angle left-ish, 20 at top, 40 at right-upper. Major ticks: 0 at roughly (228,292)-(275,305) region, -20 at bottom-left, 20 at top (vertical), 40 at right. The needle points from center (512,368) to (426,116). Angle: dx=-86, dy=-252 (up). Angle from vertical up: atan(86/252)\u224818.8\u00b0 to the left.\n\nScale: 20 at 0\u00b0 (top), 10 at (360,134) label position... Tick at (332,134)-(363,172) is major tick for 10: direction from center: dx=-166, dy=-234 \u2192 angle \u2248 35.4\u00b0 left. So 10 units \u2248 35.4\u00b0? Check 0 tick at (228,292)-(275,305): dx=-250, dy=-76 \u2192 angle \u2248 73\u00b0 left. So 10 units \u2248 37.5\u00b0... approximate 36\u00b0 per 10 units? Let's check 20 at 0\u00b0 and 10 at ~36\u00b0: spacing ~36\u00b0/10. Then 0 at 72\u00b0, consistent with 73\u00b0. Good: 3.6\u00b0 per unit.\n\nNeedle at 18.8\u00b0 left of top \u2192 value = 20 \u2212 18.8/3.6 \u2248 20 \u2212 5.2 \u2248 14.8.\n\n{\"answer\": 15, \"confidence\": 0.7}",
+  "answer": 15,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 446,
+  "cost_usd": 0.00034,
+  "latency_s": 2.75,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

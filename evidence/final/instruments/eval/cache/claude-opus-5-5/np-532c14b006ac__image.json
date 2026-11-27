@@ -1,0 +1,16 @@
+{
+  "task_id": "np-532c14b006ac",
+  "model": "claude-opus-5-5",
+  "mode": "image",
+  "raw": "Gauge geometry: 0.0 sits at about 225\u00b0 (lower left) and 1.6 at about -45\u00b0 (lower right), so the scale sweeps 270\u00b0 over 1.6 MPa, or 168.75\u00b0 per MPa. 0.8 is straight up at 90\u00b0.\n\nPT-900: the needle runs from the center (259,368) to the tip (373,197). That gives dx = 114 and dy = 171, an angle of about 56.3\u00b0 from horizontal. This is 33.7\u00b0 clockwise of vertical, or 0.1997 MPa, so the reading is about 1.0 MPa.\n\nPT-788: the needle runs from the center (764,368) to the tip (889,230). That gives dx = 125 and dy = 138, an angle of about 47.8\u00b0. This is 42.2\u00b0 past vertical, or 0.25 MPa, so the reading is about 1.05 MPa.\n\nThe difference is 1.05 \u2212 1.0 = 0.05 MPa.\n\n{\"answer\": 0.05, \"confidence\": 0.8}",
+  "answer": 0.05,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1188,
+  "output_tokens": 330,
+  "cost_usd": 0.011352,
+  "latency_s": 4.24,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

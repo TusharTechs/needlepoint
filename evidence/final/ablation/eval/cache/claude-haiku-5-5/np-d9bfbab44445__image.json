@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d9bfbab44445",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 70 and 80... Let's estimate. Scale: 0 at left (180\u00b0 from top-left... ), 100 at right at horizontal. The gauge spans 270\u00b0 roughly: 0 at angle 225\u00b0 (bottom-left... actually 0 at horizontal left), 100 at horizontal right, 50 at top. So 0 is at left horizontal, 100 at right horizontal, a 180\u00b0 sweep from left to right through top. Each 10% = 18\u00b0.\n\nNeedle from center (512,368) to tip (721,205): dx=209, dy=163 (upward). Angle from positive x-axis = atan(163/209) \u2248 37.9\u00b0. Scale angle from left: 180\u00b0 - 37.9\u00b0 = 142.1\u00b0 from the left horizontal. Value = 142.1/180 \u00d7 100 \u2248 79.\n\n{\"answer\": 79, \"confidence\": 0.85}",
+  "answer": 79,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 286,
+  "cost_usd": 0.00026,
+  "latency_s": 2.13,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

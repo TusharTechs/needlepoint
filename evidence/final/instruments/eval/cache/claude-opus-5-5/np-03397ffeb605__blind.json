@@ -1,0 +1,16 @@
+{
+  "task_id": "np-03397ffeb605",
+  "model": "claude-opus-5-5",
+  "mode": "blind",
+  "raw": "{\"answer\": 65, \"confidence\": 0.05}",
+  "answer": 65,
+  "confidence": 0.05,
+  "parsed": true,
+  "input_tokens": 161,
+  "output_tokens": 85,
+  "cost_usd": 0.002344,
+  "latency_s": 1.87,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-00c52e6bda4a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading TT-502: digits show \"888\"? Left display: lit segments in orange show \"2 8 8\"? Let's parse: first digit dim (dark) segments appear unlit mostly, with some lit segments... The orange display: first digit appears mostly dim (unlit) with top/bottom dim, second digit \"8\" lit with top, upper-right, middle, lower-right, bottom lit, left lit partially... Third digit lit: top, upper-left, upper-right, middle, lower-left, lower-right, bottom \u2192 \"9\"? Hard to say; the alarm limit is 206, suggesting reading near 2xx.\n\nReading TT-502 appears to be \"188\"? Lit segments: second digit: top, upper-right, middle, lower-right, bottom, and upper-left (dim vs lit) \u2192 \"3\"-like or \"9\"; third digit: top, upper-left, upper-right, middle, lower-left, lower-right, bottom \u2192 \"8\" with dim lower-left? The first digit is dim except segments appear dim, so it's a blank/leading zero.\n\nTT-883: first digit dim (blank), second \"8\" lit fully, third \"8\" lit: top, upper-right, lower-right, middle, bottom... The cyan display shows \"1\" lit? Its first digit dim fully, second digit: top, upper-left, upper-right, middle, lower-left, lower-right, bottom \u2192 \"8\"; third digit: top, upper-right, lower-right \u2192 \"7\"? Lit: top, upper-right, lower-right, with others dim \u2192 \"7\".\n\nSo TT-883 \u2248 87? Leading blank digit suggests two-digit readings: TT-883 = 87, TT-502 = 88? Hard. Difference \u2248 -1 ... Low confidence.\n\n{\"answer\": -1, \"confidence\": 0.2}",
+  "answer": -1,
+  "confidence": 0.2,
+  "parsed": true,
+  "input_tokens": 1185,
+  "output_tokens": 588,
+  "cost_usd": 0.000412,
+  "latency_s": 4.89,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

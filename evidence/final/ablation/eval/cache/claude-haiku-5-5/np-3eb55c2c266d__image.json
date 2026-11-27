@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3eb55c2c266d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 0.2 and 0.4 region... Let's estimate. Gauge: 0.0 at lower-left (around angle 225\u00b0), 0.8 at top (90\u00b0), 1.6 at lower-right (~-45\u00b0). Scale spans 270\u00b0 over 1.6 MPa? Actually 0.0 at ~225\u00b0 and 1.6 at ~-45\u00b0, so 270\u00b0 for 1.6 MPa, i.e., 168.75\u00b0 per MPa.\n\nNeedle: center (512,368), tip at (273,250). Vector: dx=-239, dy=-118 (up is positive: dy=+118). Angle = atan2(118, -239) \u2248 180\u00b0 - 26.3\u00b0 = 153.7\u00b0.\n\nValue = (225 - 153.7)/168.75 \u00d7 ... compute: (225-153.7)=71.3\u00b0, /168.75 = 0.4226 MPa... Check with 0.4 tick at about angle 225-0.4\u00d7168.75=157.5\u00b0, close to 153.7\u00b0, so ~0.42.\n\n{\"answer\": 0.42, \"confidence\": 0.8}",
+  "answer": 0.42,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 348,
+  "cost_usd": 0.000291,
+  "latency_s": 2.17,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-db40398bd879",
+  "image": "image.png",
+  "question": "Is O2 CYL G currently in its alarm range? (The alarm range is the red zone on analog instruments, or at/above the printed ALARM LIMIT on digital displays.) Answer yes or no.",
+  "answer_type": "yesno",
+  "unit": ""
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f65dd7422899",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 100 and 125. The 100 mark is at top (angle 90\u00b0), 125 at about 50\u00b0 from... Let's estimate: scale from 0 at lower-left (~225\u00b0) to 200 at lower-right (~-45\u00b0), spanning 270\u00b0 over 200 units, 1.35\u00b0 per unit. Needle tip at (567,107) from center (512,368): dx=55, dy=261 up. Angle from vertical = atan(55/261)\u224811.9\u00b0 clockwise. Value = 100 + 11.9/1.35 \u2248 100 + 8.8 \u2248 109.\n\n{\"answer\": 109, \"confidence\": 0.7}",
+  "answer": 109,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1182,
+  "output_tokens": 210,
+  "cost_usd": 0.000223,
+  "latency_s": 1.62,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

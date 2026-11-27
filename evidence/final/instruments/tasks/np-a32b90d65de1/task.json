@@ -1,0 +1,7 @@
+{
+  "task_id": "np-a32b90d65de1",
+  "image": "image.png",
+  "question": "What is the reading of PT-160, in psi?",
+  "answer_type": "number",
+  "unit": "psi"
+}

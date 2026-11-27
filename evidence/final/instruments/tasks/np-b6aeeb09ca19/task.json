@@ -1,0 +1,7 @@
+{
+  "task_id": "np-b6aeeb09ca19",
+  "image": "image.png",
+  "question": "What is the reading of ET-303, in V?",
+  "answer_type": "number",
+  "unit": "V"
+}

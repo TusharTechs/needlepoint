@@ -1,0 +1,16 @@
+{
+  "task_id": "np-44a913883340",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points into the red zone (around 53-55\u00b0C), and the red arc spans from about 53 to 60+. The needle tip lies within the red band.\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 69,
+  "cost_usd": 0.000157,
+  "latency_s": 1.0,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

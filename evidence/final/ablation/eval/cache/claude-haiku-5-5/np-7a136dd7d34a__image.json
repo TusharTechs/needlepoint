@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7a136dd7d34a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points straight up, at the midpoint between 40 and 60 marks, which corresponds to 50.\n\n{\"answer\": 50, \"confidence\": 0.93}",
+  "answer": 50,
+  "confidence": 0.93,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 55,
+  "cost_usd": 0.000145,
+  "latency_s": 1.57,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

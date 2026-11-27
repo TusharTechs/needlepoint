@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b40e49b8ebec",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TT-565 gauge needle points at about -13 on the scale... let's examine: the scale labels are -20 at lower left, -10, 0, 10, 20, 30, 40, 50, 60. The needle points toward the left slightly below the -10 mark, roughly at -15.\n\n{\"answer\": -15, \"confidence\": 0.6}",
+  "answer": -15,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 112,
+  "cost_usd": 0.000173,
+  "latency_s": 1.59,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4ddd9bc2ee1e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 30 at left (about 210\u00b0 sweep) to 230 at the right end. The needle points slightly above the horizontal toward the right, at a position between 210 and 230 marks.\n\nTicks: 30 at the left end (angle ~180\u00b0), 230 at the right end (angle ~0\u00b0). So the scale spans 200\u00b0, 1\u00b0F per 1\u00b0... actually 200\u00b0F over 180\u00b0, roughly 1.11\u00b0F per degree.\n\nThe needle tip is at about (778, 348) from center (512, 368). Angle = atan2(20, 266) \u2248 4.3\u00b0 above horizontal. Value = 230 \u2212 4.3 \u00d7 (200/180) \u2248 230 \u2212 4.8 \u2248 225.\n\n{\"answer\": 225, \"confidence\": 0.8}",
+  "answer": 225,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 253,
+  "cost_usd": 0.000244,
+  "latency_s": 1.84,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

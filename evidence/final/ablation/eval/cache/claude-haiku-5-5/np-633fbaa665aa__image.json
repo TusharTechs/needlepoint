@@ -1,0 +1,16 @@
+{
+  "task_id": "np-633fbaa665aa",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge ranges from 0 at bottom-left (around 225\u00b0 from top) to 60 at bottom-right, with major ticks every 10 units. The needle points slightly above the 40 mark... Let's estimate: 0 at angle ~-135\u00b0 (lower-left), 10 at ~-90\u00b0... Actually 10 is at left horizontal (-90\u00b0 from top), 20 at upper-left, 30 at upper-right, 40 at right horizontal-ish (slightly above, at ~+90\u00b0... ). The needle points to the right horizontal line at 40 label level, slightly past 40 tick? The needle ends at x\u2248778, while the 40 major tick is at x\u2248806 at the right horizontal. Tick spacing: the needle is at about 40 minus a bit. Center (512,368), needle tip (778,368): length 266. The 40 tick at (806,368): length 294 radius. Angle for 40 is 0\u00b0 from horizontal; the needle is horizontal, so it reads 40 exactly in angle terms, but the needle is horizontal and the scale 10 is at 180\u00b0 left, so 40 at 0\u00b0... Scale spans 270\u00b0 over 60 units \u2192 4.5\u00b0 per unit; 10 at left (180\u00b0), 40 at right? From 10 (left, 180\u00b0) to 40 (right, 0\u00b0) is 150\u00b0 for 30 units = 5\u00b0/unit, so 40 is at horizontal-right. Needle is horizontal \u2192 40.\n\n{\"answer\": 40, \"confidence\": 0.85}",
+  "answer": 40,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 482,
+  "cost_usd": 0.000358,
+  "latency_s": 3.05,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

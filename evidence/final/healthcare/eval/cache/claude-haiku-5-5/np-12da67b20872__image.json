@@ -1,0 +1,16 @@
+{
+  "task_id": "np-12da67b20872",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The SUCTION-962 gauge has a red bar on the right side spanning from 0 down to about -30 kPa. The fill level is at about -5 kPa (teal region starts near top at ~-5). The red zone is -0 to -30 on the scale, and the current value is around -5, which lies within the red zone's range.\n\nHowever, the red marker is a vertical bar beside the tube, spanning from top (0) to about -30. The reading at about -5 kPa falls within that span, so it is in the alarm range.\n\n{\"answer\": \"yes\", \"confidence\": 0.7}",
+  "answer": "yes",
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1227,
+  "output_tokens": 184,
+  "cost_usd": 0.000215,
+  "latency_s": 1.5,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

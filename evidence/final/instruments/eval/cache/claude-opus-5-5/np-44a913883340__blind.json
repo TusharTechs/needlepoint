@@ -1,0 +1,16 @@
+{
+  "task_id": "np-44a913883340",
+  "model": "claude-opus-5-5",
+  "mode": "blind",
+  "raw": "I can't see the image, so this is a guess. Instruments are more often shown in their normal range than in alarm, so \"no\" is the likelier answer.\n\n{\"answer\": \"no\", \"confidence\": 0.55}",
+  "answer": "no",
+  "confidence": 0.55,
+  "parsed": true,
+  "input_tokens": 211,
+  "output_tokens": 67,
+  "cost_usd": 0.002184,
+  "latency_s": 1.75,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

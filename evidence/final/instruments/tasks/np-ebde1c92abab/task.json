@@ -1,0 +1,7 @@
+{
+  "task_id": "np-ebde1c92abab",
+  "image": "image.png",
+  "question": "What is the actual value shown by ST-732, in rpm? Apply any multiplier printed on the instrument.",
+  "answer_type": "number",
+  "unit": "rpm"
+}

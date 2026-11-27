@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0ed3e1ea7184",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points slightly to the right of the 150 major tick mark. The scale runs from 0 at lower-left to 300 at lower-right, with 150 at top. Minor ticks appear every 10 units (between 150 and 200 there are 4 minor ticks, so 10 V each). The needle is just right of 150, roughly at 157.\n\n{\"answer\": 157, \"confidence\": 0.7}",
+  "answer": 157,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 130,
+  "cost_usd": 0.000182,
+  "latency_s": 1.33,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

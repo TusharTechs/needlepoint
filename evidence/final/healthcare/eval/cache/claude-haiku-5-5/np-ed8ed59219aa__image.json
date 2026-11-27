@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ed8ed59219aa",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The O2 CYL F bar's fill top is at about 155 kgf/cm\u00b2 (between 150 and 175, roughly 155).\n\n{\"answer\": 155, \"confidence\": 0.8}",
+  "answer": 155,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1182,
+  "output_tokens": 63,
+  "cost_usd": 0.00015,
+  "latency_s": 0.92,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

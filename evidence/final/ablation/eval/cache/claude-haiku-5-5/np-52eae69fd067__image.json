@@ -1,0 +1,16 @@
+{
+  "task_id": "np-52eae69fd067",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the lower-left (about 225\u00b0 from top clockwise... ) to 400+ at lower-right. Major ticks: 0 at about (378,600) relative to center (512,368), 100 at (265,300), 200 at top (512,123), 300 at (709,316), 400 at (645,600).\n\nNeedle points from center (512,368) toward (750,251). Angle: dx=238, dy=-117 \u2192 angle above horizontal \u2248 atan(117/238) \u2248 26.2\u00b0.\n\nScale: 0 at angle \u2248 -133\u00b0 from horizontal-right (lower-left), 200 at 90\u00b0, 300 at \u2248 0\u00b0+... let's check: 300 label at (709,316): dx=197, dy=52 \u2192 angle \u2248 14.8\u00b0. 200 at 90\u00b0. 100 at (265,300): dx=-247, dy=68 \u2192 angle \u2248 164.5\u00b0. So 100 units \u2248 75\u00b0. 300 at 14.8\u00b0 and 200 at 90\u00b0: 100 units \u2248 75\u00b0, consistent.\n\nNeedle at 26.2\u00b0: value = 300 - (26.2-14.8)/75*100 = 300 - 15.2 \u2248 285.\n\n{\"answer\": 285, \"confidence\": 0.6}",
+  "answer": 285,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 414,
+  "cost_usd": 0.000324,
+  "latency_s": 2.65,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

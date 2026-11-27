@@ -1,0 +1,150 @@
+{
+  "task_id": "np-0a6a0ed0ab2d",
+  "op": "THRESH",
+  "trace": [
+    "READ BP-840 -> 109",
+    "in alarm band -> no"
+  ],
+  "steps": 2,
+  "generator": {
+    "version": "0.1.0",
+    "seed": 20261207000023
+  },
+  "spec_hash": "sha256:ac3840195d6f9a0e879fc5b1ee402ade86f3547e9dee6949425ebe8615208ff0",
+  "image_sha256": "6ffa392b896444451e031f6c8aebf7974d4eb736c0d4b740dea551974036b899",
+  "dhash": "4c96b2a296062830",
+  "gates": {
+    "G0_determinism": {
+      "pass": true,
+      "detail": "re-render identical"
+    },
+    "G1_glyphs": {
+      "pass": true,
+      "detail": "all glyphs covered"
+    },
+    "G2_legibility": {
+      "pass": true,
+      "detail": "labels legible"
+    },
+    "G3_visibility": {
+      "pass": true,
+      "detail": "evidence unoccluded"
+    },
+    "G4_decoder": {
+      "pass": true,
+      "detail": "decoder agrees"
+    },
+    "G5_margin": {
+      "pass": true,
+      "detail": "margins ok"
+    },
+    "G6_leak": {
+      "pass": true,
+      "detail": "no leak"
+    },
+    "G8_reserved_red": {
+      "pass": true,
+      "detail": "red reserved for alarm bands"
+    }
+  },
+  "decoder_reads": {
+    "BP-840": {
+      "ok": true,
+      "value": 109.0,
+      "alarm": false,
+      "reason": "ok"
+    }
+  },
+  "variation_signature": {
+    "op": "THRESH",
+    "profile": "healthcare",
+    "difficulty": 1,
+    "n_instruments": 1,
+    "target_kinds": [
+      "digital"
+    ],
+    "scale_family": [
+      "digital::1:1"
+    ],
+    "same_scale_distractors": false,
+    "steps": 2
+  },
+  "surface": {
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "styles": [
+      {
+        "seg": [
+          90,
+          220,
+          255
+        ],
+        "digit_frac": 0.6495744978046436
+      }
+    ]
+  },
+  "twin": {
+    "twin_id": "np-1ca821517cca",
+    "twin_of": null
+  },
+  "targets": [
+    "BP-840"
+  ],
+  "spec": {
+    "panel_id": "np-20261207000023",
+    "seed": 20261207000023,
+    "profile": "healthcare",
+    "width": 1024,
+    "height": 768,
+    "background": [
+      110,
+      118,
+      112
+    ],
+    "instruments": [
+      {
+        "kind": "digital",
+        "tag": "BP-840",
+        "scale": {
+          "vmin": 0.0,
+          "vmax": 300.0,
+          "major_step": 20.0,
+          "minor_per": 1,
+          "unit": "mmHg",
+          "factor": 1.0,
+          "decimals": 0
+        },
+        "value": 109.0,
+        "bands": [
+          {
+            "lo": 185.0,
+            "hi": 300.0
+          }
+        ],
+        "geom": {
+          "n_digits": 3
+        },
+        "style": {
+          "seg": [
+            90,
+            220,
+            255
+          ],
+          "digit_frac": 0.6495744978046436
+        },
+        "box": [
+          14,
+          14,
+          1010,
+          754
+        ],
+        "covered": false
+      }
+    ],
+    "degrade": {},
+    "generator_version": "0.1.0"
+  }
+}

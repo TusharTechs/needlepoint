@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "needlepoint/np-82ecfb995bb8"
+version = "1.0.0"
+description = "NEEDLEPOINT visual task (THRESH, instruments): answer a question grounded in the image."
+authors = []
+keywords = ["visual", "needlepoint", "instruments", "thresh"]
+
+[metadata]
+generator = "needlepoint"
+generator_version = "0.1.0"
+generator_seed = 20261206000287
+spec_hash = "sha256:d75030291e4acceb1f79806319c6ad3f01e69905f4af6b4c921ee44d04ca5081"
+image_sha256 = "5f9a0036611eaf67e30f32460ce80ae79991a998f4aabf23b82c0ba2f25bd5e0"
+op = "THRESH"
+difficulty = 3
+license = "MIT"
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

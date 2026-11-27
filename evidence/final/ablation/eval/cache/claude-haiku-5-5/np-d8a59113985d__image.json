@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d8a59113985d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 300 and 400, closer to 300. The major ticks: 300 at top (angle ~90\u00b0 from center?), 400 tick at upper right. Needle tip at (558,105), center (512,368). Angle: dx=46, dy=263 \u2192 angle from vertical \u2248 9.9\u00b0 clockwise. Tick 300 at top (512,73 tick, center 368 \u2192 vertical), so 300 is at 0\u00b0. Tick 400 at (670,180) relative: dx=158, dy=-188 \u2192 angle \u2248 40\u00b0 clockwise. So 100 kPa spans ~40\u00b0, meaning 10 kPa per ~4\u00b0. Needle at ~9.9\u00b0 \u2192 300 + 9.9/40*100 \u2248 325.\n\n{\"answer\": 325, \"confidence\": 0.7}",
+  "answer": 325,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 259,
+  "cost_usd": 0.000247,
+  "latency_s": 2.09,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

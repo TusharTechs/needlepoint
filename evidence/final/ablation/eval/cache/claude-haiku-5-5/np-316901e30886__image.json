@@ -1,0 +1,16 @@
+{
+  "task_id": "np-316901e30886",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 200 and 250, closer to 200. The scale: 0 at bottom-left (225\u00b0 from top... ), 300 at bottom-right. Major ticks every 50 units with minor ticks every 10 units.\n\nNeedle tip at about (715, 195) from center (512, 368). Angle: dx=203, dy=-173 \u2192 angle from vertical-up clockwise: atan2(203, 173) \u2248 49.6\u00b0. The 150 tick is at 0\u00b0 (top), 200 tick at (703,172) \u2192 dx=191, dy=-196 \u2192 about 44.3\u00b0... wait, the 200 label tick mark at (703,177): dx=191, dy=-191 \u2192 45\u00b0. So 200 corresponds to 45\u00b0, 250 at 90\u00b0 (dx=294, dy=0 \u2192 90\u00b0). So 50 V = 45\u00b0, 0.9 V/deg. Needle at 49.6\u00b0 \u2192 200 + 4.6\u00b7(50/45) \u2248 205.\n\n{\"answer\": 205, \"confidence\": 0.8}",
+  "answer": 205,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 328,
+  "cost_usd": 0.000281,
+  "latency_s": 2.21,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

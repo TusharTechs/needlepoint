@@ -1,0 +1,7 @@
+{
+  "task_id": "np-cf28d09a1e95",
+  "image": "image.png",
+  "question": "What is the reading of PT-714, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

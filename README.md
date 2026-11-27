@@ -95,29 +95,35 @@ Every accepted task ships `certificate.json`: seed, generator version, spec hash
 
 ---
 
-## Findings so far (26 Nov 2026)
+## Findings: final frozen evaluation (27 Nov 2026, commit f90dee2)
 
-Accuracy on certified tasks; 95% Wilson CIs are in `runs/*/pilot_report.json`.
+**Frozen dataset** (seeds 20261206–09): 300 industrial instrument tasks (difficulty 1–5, 55 answer-flip twins), 60 healthcare-profile instrument tasks (perceptual reading only), 96 wiring tasks (16 per level), and 80 surface/structure ablation triples. Full report with CIs, charts and tables: **`evidence/final/report/report.html`**. Every task's JSON and every model response is in `evidence/final/`. Images regenerate byte-for-byte from the seeds: `python scripts/verify_evidence.py` (last run 696/696 identical).
 
-| Task set | gpt-6.2-astra | claude-opus-5-5 | gpt-6-luna | claude-haiku-5-5 |
-|---|---|---|---|---|
-| Instrument panels, difficulty 1–3 (105) | **100%** | 92.4% | 80.0% | 65.7% |
-| Instrument panels, difficulty 4–5, degraded capture (70) | **100%** | 98.6% | 87.1% | 74.3% |
-| Wiring ladder level 1 → 6 (8 each) | 8,8,8,7,8,7 /8 | 8,8,7,8,**4,1** /8 | 5,5,2,3,1,2 /8 | 8,5,4,3,1,**0** /8 |
-| Text-only blind floor (105) | 0% (declines to guess) | 25.7% (≈ chance) | — | — |
+| Set | gpt-6.2-astra | claude-opus-5-5 | gpt-6-luna | claude-haiku-5-5 | gemini-3.1-flash-lite* |
+|---|---|---|---|---|---|
+| Instruments, industrial (300) | **99.7%** | 98.3% | 83.7% | 75.3% | 71% (290 answered) |
+| Instruments, healthcare profile (60) | 98.3% | 98.3% | 81.7% | 63.3% | 62% (56 answered) |
+| **Wiring (96)** | **95.8%** | **80.2%** | 41.7% | 40.6% | 22% (45 answered) |
+| Wiring level 6 (14 wires, 18 stages) | 14/16 | **6/16** | 2/16 | 2/16 | 0/5 |
+| Text-only blind floor (456) | 0–9% | 18–27% | — | — | — |
 
-1. **Frontier models have largely solved clean instrument reading.** GPT-6.2-astra scored 100% on 175 certified instrument tasks, including camera-degraded panels with 5–6 gauges.
-2. **Wire tracing exposes a calibratable failure region.** Claude Opus 5.5 falls from 100% to 12% as wires and crossings grow. Haiku 5.5 reaches 0% at the top level. Accuracy falls almost monotonically with the difficulty knob.
-3. **Cheaper models fail in attributable ways.** Automatic error attribution: `off_by_one_minor_tick`, `snapped_to_major_tick`, `interpolation_error_2_3_ticks`, `binding_error_read_other_instrument`, `count_off_by_one`. They also read a gauge correctly but take the wrong alarm decision on 20–40% of pairs.
-4. **Validity changes conclusions.** An unvalidated wiring probe suggested "GPT-6.2-astra fails wire tracing 50% of the time". Every one of those tasks contained near-tangent crossings (1.9–5.7°). On certified tasks (all crossings ≥ 22°, image-only tracer agrees) astra scores **16/16**, even on the hardest long-jump layouts. **Naive generation overstated the failure rate.**
-5. **The human audit catches what gates cannot.** In a 30-task blind hand-check the human scored 27/30 (astra 30, Opus 27, Luna 20, Haiku 16). One miss was a real generator defect that both the human and Opus fell for: a red liquid fill read as an alarm zone. Red is now reserved for alarm meaning, enforced by gate G8.
-6. **Structure moves models more than surface (where they are not at ceiling).** Each of 40 dial tasks had its colours changed (same reading) or its geometry changed (same reading). Haiku 5.5 flipped correctness on 25% of colour-only edits and 45% of geometry edits, and only geometry lowered accuracy (82.5% → 72.5%). Luna 6 sat at ceiling, so neither kind of edit moved it. The CIs overlap at n = 40, so a larger run is planned.
-7. **No text shortcut.** Blind accuracy is at chance (and astra refuses to guess), except a guessable answer prior for COUNT_ALARM, which is being re-balanced.
+*Gemini 3.1 Flash-Lite answers were limited by free-tier quota (`429`). Only answered tasks are scored, so its cells are partial samples. Gemini Pro was unavailable (billing).
+
+1. **Frontier models have largely solved clean instrument reading.** astra 99.7% and Opus 98.3% on 300 certified tasks, including camera-degraded 5–6-gauge panels (difficulty 5: astra 44/44, Opus 42/44).
+2. **Wiring separates models and its difficulty is calibratable.** Opus goes 16, 16, 14, 14, 11, 6 out of 16 across levels 1–6. Luna and Haiku collapse from level 3 (≤ 6/16). astra holds at 14/16 on the hardest levels.
+3. **Cheaper models fail on specific, attributable operations.** On readable-or-not (ABSTAIN) tasks, Flash-Lite answered correctly only 38% and Haiku 65%: they report a number for an instrument whose indicator is missing. On DIFF, Haiku scores 45% and Luna 62%. On COUNT_ALARM, Luna scores 65% and Flash-Lite 36%. Attribution is automatic: tick-snapping, off-by-one-minor-tick, wrong-gauge binding, count off by one.
+4. **Validity changes conclusions.** An unvalidated wiring probe suggested astra fails 50%. Those tasks contained 2–6° near-tangent crossings. On certified tasks astra scores 92/96.
+5. **The human audit catches what gates cannot.** In a 30-task blind hand-check the human scored 27/30. One miss was a generator defect (a red liquid fill read as an alarm zone) that Opus also fell for. It's fixed by gate G8.
+6. **Surface robustness is its own weakness.** Recolouring a dial (same reading) flips correctness on 26% of Haiku's and 10% of Luna's answers. Changing its geometry flips 30% and 12.5% (n = 80 triples, CIs overlap). An earlier n = 40 pilot suggested geometry mattered about twice as much; the larger run did not replicate that. We count structural variation as "meaningful" because it changes what must be perceived, and report surface robustness separately.
+7. **No text shortcut.** The text-only blind floor is at or below chance (astra mostly declines to guess). Answers are balanced per group (χ² p = 0.26–1.0).
+
+**Harbor:** all 456 main tasks are exported. A random 12-task sample passes the organizer's matrix **24/24** (nop 0.0, oracle 1.0).
+**Gate fault injection on the final configuration:** 100% recall for all 6 defect classes (100 each). Clean candidates wrongly rejected: 17%. That's yield loss, driven by the image-only decoder declining to certify camera-degraded hard-tier panels; those tasks are discarded, never shipped.
 
 ## Cost
 - Generation and validation: **no API cost**, CPU only. Throughput is 16–37 certified tasks/s (instruments) on one laptop core.
 - Evaluation (measured): about $0.009–0.014 per task for gpt-6.2-astra or claude-opus-5-5 at low reasoning effort; about $0.0002 for gpt-6-luna or claude-haiku-5-5.
-- Total API spend for every experiment above: **≈ $7**.
+- Total API spend for all experiments including the final evaluation: **≈ $18** (Anthropic $9.24, OpenAI $8.71, Gemini $0.08).
 
 ## Declared models and tools
 - **Models under test:** `gpt-6.2-astra`, `gpt-6-luna` (OpenAI Responses API, reasoning effort low, image detail high); `claude-opus-5-5` (effort low; thinking cannot be disabled on this model), `claude-haiku-5-5` (thinking disabled); `gemini-3.1-flash-lite` (thinking level low). No model is used to generate tasks, questions or answers.

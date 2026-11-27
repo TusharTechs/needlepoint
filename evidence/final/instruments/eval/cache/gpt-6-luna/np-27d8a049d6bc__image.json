@@ -1,0 +1,16 @@
+{
+  "task_id": "np-27d8a049d6bc",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":\"PT-880\",\"confidence\":0.99}",
+  "answer": "PT-880",
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1028,
+  "output_tokens": 52,
+  "cost_usd": 0.000129,
+  "latency_s": 2.56,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

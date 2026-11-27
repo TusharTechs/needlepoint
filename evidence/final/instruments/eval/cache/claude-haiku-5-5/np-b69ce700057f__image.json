@@ -1,0 +1,16 @@
+{
+  "task_id": "np-b69ce700057f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The FT-270 gauge needle points at approximately 42 m\u00b3/h, well below the red zone which begins around 70 m\u00b3/h.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 63,
+  "cost_usd": 0.000154,
+  "latency_s": 0.96,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

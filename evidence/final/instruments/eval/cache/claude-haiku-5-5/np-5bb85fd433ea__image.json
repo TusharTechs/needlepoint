@@ -1,0 +1,16 @@
+{
+  "task_id": "np-5bb85fd433ea",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-669 gauge needle points at about 12.6 bar, which lies within the red zone (the red arc starts around 12.5 bar and extends to 16+).\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 75,
+  "cost_usd": 0.00016,
+  "latency_s": 1.18,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

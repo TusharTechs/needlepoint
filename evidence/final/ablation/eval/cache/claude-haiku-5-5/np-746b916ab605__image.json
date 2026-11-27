@@ -1,0 +1,16 @@
+{
+  "task_id": "np-746b916ab605",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left (about 225\u00b0 from top going clockwise... ) to 400 at lower-right. Major ticks: 0 at angle ~-135\u00b0 (lower-left), 400 at ~+135\u00b0... Let's compute geometry: center (512,367). Needle points to (777,385): dx=265, dy=18 (downward). Angle from positive x-axis: atan2(-18,265) in screen terms... The needle is slightly below horizontal to the right, about 3.9\u00b0 below horizontal.\n\nScale: 200 at top (90\u00b0 up). 0 at lower-left at angle -135\u00b0 from horizontal (i.e., 225\u00b0 standard). 400 at lower-right at -45\u00b0... Span 270\u00b0 over 400 units, so 0.675\u00b0/unit. Check: 200 at top = 90\u00b0 standard. From 0 at 225\u00b0 going clockwise by 270\u00b0 to -45\u00b0(315\u00b0): value 200 at 225-135=90\u00b0. \u2713.\n\nNeedle at standard angle -3.9\u00b0 = 356.1\u00b0. From 225\u00b0 going clockwise: 225 - 356.1 = -131.1 \u2192 +360 = 228.9\u00b0 clockwise... Clockwise distance from 225\u00b0 decreasing: 225 - (-3.9) = 228.9\u00b0. Value = 228.9/0.675 \u2248 339.\n\n{\"answer\": 339, \"confidence\": 0.8}",
+  "answer": 339,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 438,
+  "cost_usd": 0.000336,
+  "latency_s": 3.68,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e3e89e016760",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-760 needle points to about 6 m\u00b3/h (slightly above 0, between 0 and 10 near the low end). Let's estimate: the scale runs from 0 at about angle -135\u00b0 to 100 at +135\u00b0... The FT-760 needle points toward lower-left, roughly at value ~5.\n\nFT-147 needle points toward upper-left, at about 25 m\u00b3/h (between 20 and 30, closer to 27 maybe). Estimate ~27.\n\nDifference: 5 - 27 = -22.\n\n{\"answer\": -22, \"confidence\": 0.5}",
+  "answer": -22,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1187,
+  "output_tokens": 184,
+  "cost_usd": 0.000211,
+  "latency_s": 1.53,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

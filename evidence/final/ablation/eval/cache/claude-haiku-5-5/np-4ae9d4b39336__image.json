@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4ae9d4b39336",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left (about -135\u00b0... actually 0 at angle ~225\u00b0 from positive x) to 100 at bottom-right, with 120 likely at the end of the red zone. Major ticks: 0, 20, 40, 60, 80, 100 spaced at 36\u00b0 intervals? Let's check: 0 at (338,541) relative to center (512,369): dx=-174, dy=172 \u2192 angle ~225\u00b0 (measured standard, y up). 100 at (685,541)... tick at (702,575): dx=190, dy=-206 \u2192 angle ~-47\u00b0(313\u00b0). Span from 225\u00b0 to -47\u00b0 going clockwise through top = 270\u00b0, so 100 units = 270\u00b0, 2.7\u00b0 per unit.\n\nPointer tip at (707,188): dx=195, dy=181 \u2192 angle \u2248 42.9\u00b0. From 225\u00b0 going clockwise: 225-42.9=182.1\u00b0, /2.7 \u2248 67.4.\n\nCheck with 60 label: 60 at angle 225-162=63\u00b0, tick at (645,105): dx=133, dy=264 \u2192 angle 63\u00b0. Consistent.\n\nReading \u2248 67.\n\n{\"answer\": 67, \"confidence\": 0.85}",
+  "answer": 67,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 391,
+  "cost_usd": 0.000313,
+  "latency_s": 2.62,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

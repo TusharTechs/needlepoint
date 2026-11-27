@@ -1,0 +1,16 @@
+{
+  "task_id": "np-db27ca4765eb",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each instrument:\n\n- TT-684: needle at about 118-120 \u00b0C, in red zone (red arc starts ~110). In alarm.\n- PT-592: needle at about 8.7 bar, red zone starts ~8.2. In alarm.\n- ST-811: needle at about 7.0 (\u00d71000 rpm), red zone starts ~6.5. In alarm.\n- FT-295: digital reads 42? The display shows \"88\" style digits partially... the reading appears to be 88 or similar, but the alarm limit is 42. The digits shown are ambiguous; the visible value appears to be above 42 (likely 88), so in alarm.\n\nTotal: 4.\n\n{\"answer\": 4, \"confidence\": 0.7}",
+  "answer": 4,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 238,
+  "cost_usd": 0.00024,
+  "latency_s": 2.17,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f50247732ff7",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-677 needle points toward about 40 on scale, which is in the white zone; red zone starts around 60+ on the right side and around -20 to -30 on the left. The needle at ~35-40 is not in red.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 89,
+  "cost_usd": 0.000167,
+  "latency_s": 2.22,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

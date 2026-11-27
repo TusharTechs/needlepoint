@@ -1,0 +1,7 @@
+{
+  "task_id": "np-8ca6cffbad5a",
+  "image": "image.png",
+  "question": "What is the reading of PT-319, in bar?",
+  "answer_type": "number",
+  "unit": "bar"
+}

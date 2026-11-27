@@ -1,0 +1,16 @@
+{
+  "task_id": "w-189d5725b44c",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"R4\",\"confidence\":0.99}",
+  "answer": "R4",
+  "confidence": 0.99,
+  "parsed": true,
+  "input_tokens": 1036,
+  "output_tokens": 44,
+  "cost_usd": 0.010048,
+  "latency_s": 4.71,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

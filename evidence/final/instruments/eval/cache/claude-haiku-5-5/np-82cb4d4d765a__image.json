@@ -1,0 +1,16 @@
+{
+  "task_id": "np-82cb4d4d765a",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-612 has scale 0 to 40 (\u00d7100 rpm). The needle points slightly below the 0 mark on the left... actually the needle points toward the left, near 0 \u2014 it's at about 0 (pointing to left side near the 0 tick at left, which is at the horizontal left position). The 0 label is at the lower-left near the horizontal line, and the needle points toward the left end at about 0.\n\nReading: needle at roughly 0 \u2192 0 rpm.\n\n{\"answer\": 0, \"confidence\": 0.7}",
+  "answer": 0,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1194,
+  "output_tokens": 170,
+  "cost_usd": 0.000204,
+  "latency_s": 1.85,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

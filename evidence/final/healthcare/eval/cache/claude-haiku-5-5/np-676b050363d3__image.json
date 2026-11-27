@@ -1,0 +1,16 @@
+{
+  "task_id": "np-676b050363d3",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Reading the gauges:\n- O2 FLOW D: needle points near 6 (about 5.7).\n- O2 FLOW A: needle points near 7 (about 6.9).\n- O2 FLOW F: needle points near 4 (about 3.9).\n\nHighest is O2 FLOW A.\n\n{\"answer\": \"O2 FLOW A\", \"confidence\": 0.85}",
+  "answer": "O2 FLOW A",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1214,
+  "output_tokens": 125,
+  "cost_usd": 0.000184,
+  "latency_s": 1.1,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

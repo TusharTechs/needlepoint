@@ -1,0 +1,16 @@
+{
+  "task_id": "np-33eb2669c6bc",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at about the lower-left-ish position (around 225\u00b0 from top?) to 30 at lower-right. Let's estimate geometry: center (512,368). Label \"0\" at (410,545), tick at (377,580). Label \"30\" at (614,545), tick at (645,600). Major ticks at 10 (tick ~ (305,195)), 20 (tick ~ (718,195)). So 0 at angle: vector from center to (377,580): dx=-135, dy=212 \u2192 angle from top clockwise: atan2(dx, -dy) = atan2(-135, -212) \u2248 -147.5\u00b0 (i.e., 212.5\u00b0). 30 at (645,600): dx=133, dy=232 \u2192 angle = atan2(133,-232) \u2248 150\u00b0. So span \u2248 297.5\u00b0 for 30 units... roughly 0 to 30 spans from -147.5\u00b0 to 150\u00b0, i.e., ~9.9\u00b0 per unit. Between 10 and 20 ticks: 10 at (305,195): dx=-207, dy=-173 \u2192 angle atan2(-207,173) \u2248 -50\u00b0. Check: 0 at -147.5, +10 units = 99\u00b0 would give -48.5\u00b0. Consistent.\n\nNeedle tip at (270,480): dx=-242, dy=112 \u2192 angle = atan2(-242,-112) \u2248 -115\u00b0. Value = (-115 - (-147.5))/9.9 \u2248 32.5/9.9 \u2248 3.3.\n\n{\"answer\": 3.3, \"confidence\": 0.6}",
+  "answer": 3.3,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 503,
+  "cost_usd": 0.000369,
+  "latency_s": 3.01,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

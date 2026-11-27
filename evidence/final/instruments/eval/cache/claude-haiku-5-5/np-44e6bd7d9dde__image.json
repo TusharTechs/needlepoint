@@ -1,0 +1,16 @@
+{
+  "task_id": "np-44e6bd7d9dde",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The PT-669 needle points at about 1.5-2 bar, well below the red zone which starts around 12.5 bar.\n\n{\"answer\": \"no\", \"confidence\": 0.95}",
+  "answer": "no",
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 60,
+  "cost_usd": 0.000152,
+  "latency_s": 1.03,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

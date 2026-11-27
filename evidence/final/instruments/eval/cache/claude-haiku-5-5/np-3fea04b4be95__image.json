@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3fea04b4be95",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-310 is an analog gauge with red zone starting around 40\u00b0C. The needle points near 55-58\u00b0C, which is within the red zone.\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 66,
+  "cost_usd": 0.000155,
+  "latency_s": 1.24,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

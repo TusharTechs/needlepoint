@@ -1,0 +1,16 @@
+{
+  "task_id": "np-8b6b9b908d70",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-161 shows a fill level near -0.95 bar (bottom). The red zones are at roughly 2.5\u20133.0 (top) and -0.5 to -1.0 (bottom). The fill is at about -0.95, which is within the bottom red zone.\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 106,
+  "cost_usd": 0.000175,
+  "latency_s": 1.43,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

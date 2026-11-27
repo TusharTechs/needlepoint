@@ -1,0 +1,16 @@
+{
+  "task_id": "np-48d3008d69bb",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left to 160 at lower-right, with major ticks at 0, 40, 80, 120, 160. The needle points toward the left, slightly below horizontal, at a position near the red zone start. The needle tip is at about (256, 438) from center (512, 368). Angle: dx = -256, dy = 70 (downward). Angle below horizontal-left \u2248 atan(70/256) \u2248 15.3\u00b0.\n\nThe scale: 0 at about angle 225\u00b0 (lower-left, pointing to (338,541) from center: dx=-174, dy=173 \u2192 135\u00b0 below... let me compute in standard terms). 0 tick direction: dx=-174, dy=+173 (down), angle from left-horizontal downward \u2248 44.8\u00b0. 160 tick: dx=+174, dy=+173, angle \u2248 44.8\u00b0 below right horizontal. So the sweep is from 135\u00b0 (down-left at 45\u00b0 below horizontal) through the top to 45\u00b0 below right: total sweep 270\u00b0, so 160 psi spans 270\u00b0 \u2192 0.5926\u00b0/psi... i.e., 1 psi = 1.6875\u00b0.\n\nNeedle angle measured from the 0 position (which is 44.8\u00b0 below left-horizontal): needle is 15.3\u00b0 below left-horizontal, so it is 44.8 \u2212 15.3 = 29.5\u00b0 from the \"0\" direction going clockwise (upward). Value \u2248 29.5 / 1.6875 \u2248 17.5 psi.\n\n{\"answer\": 17.5, \"confidence\": 0.6}",
+  "answer": 17.5,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 505,
+  "cost_usd": 0.00037,
+  "latency_s": 3.13,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

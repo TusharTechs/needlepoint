@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e6ede6742b8c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Gauge TT-374 has labels 30 to 230 with major ticks at 30,50,70,90,110,130,150,170,190,210,230. The needle points slightly below the center horizontal line, toward the left side near 50-ish... Let's estimate: center at (848,368). Needle tip at (727,361). Angle: dx=-121, dy=-7 (up slightly). The scale: 130 at top (90\u00b0 up), 30 at lower-left. Each 20\u00b0F spans roughly 360/... The 30 tick at (732,432) relative to center: dx=-116, dy=64 \u2192 angle about 209\u00b0 from +x (counterclockwise with y up: dy=-64 \u2192 angle 180+29=209\u00b0). The 130 top at 90\u00b0. So from 130 (90\u00b0) to 30 (209\u00b0): 119\u00b0 over 100\u00b0F, i.e., 1.19\u00b0/\u00b0F... Actually span 100\u00b0F over 119\u00b0, so 1.19\u00b0/\u00b0F. Needle angle: dx=-121, dy=+7 (up) \u2192 angle \u2248 176\u00b0. From 90\u00b0 at 130: difference 86\u00b0 \u2192 86/1.19 \u2248 72\u00b0F above 130 in the other direction... Going counterclockwise from 130 is toward higher values (right side is 230). Angle 176 is counterclockwise from 90, so it's toward the left, i.e., lower values: 130 - 86/1.19 \u2248 130 - 72 = 58.\n\nEstimate \u2248 58.\n\n{\"answer\": 58, \"confidence\": 0.6}",
+  "answer": 58,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 487,
+  "cost_usd": 0.000361,
+  "latency_s": 3.13,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

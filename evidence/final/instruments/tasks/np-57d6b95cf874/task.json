@@ -1,0 +1,7 @@
+{
+  "task_id": "np-57d6b95cf874",
+  "image": "image.png",
+  "question": "What is the actual value shown by ST-328, in rpm? Apply any multiplier printed on the instrument.",
+  "answer_type": "number",
+  "unit": "rpm"
+}

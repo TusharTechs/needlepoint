@@ -1,0 +1,16 @@
+{
+  "task_id": "np-4fc525fb94bc",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"O2 FLOW C\",\"confidence\":1}",
+  "answer": "O2 FLOW C",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1030,
+  "output_tokens": 16,
+  "cost_usd": 0.00888,
+  "latency_s": 3.41,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,55 @@
+{
+  "n_tasks": 240,
+  "families": {
+    "instruments": 240
+  },
+  "ops": {
+    "READ": 240
+  },
+  "structural": {
+    "unique_signatures": 26,
+    "entropy_nats": 3.093,
+    "normalized_entropy": 0.949,
+    "effective_number_of_signatures": 22.0,
+    "share_unique": 0.108
+  },
+  "coverage": {
+    "cells_filled": 1,
+    "cells": {
+      "instruments|READ|d3": 240
+    },
+    "ops": [
+      "READ"
+    ],
+    "difficulties": [
+      3
+    ]
+  },
+  "reasoning_steps": {
+    "1": 240
+  },
+  "duplicates": {
+    "true_duplicates": 12,
+    "definition": "same spec and same question, or visually near-identical (dHash-256 Hamming <= 8) with the same question and answer",
+    "similar_looking_pairs_with_different_answers": 48,
+    "designed_twin_pairs": 0
+  },
+  "surface_variation_not_counted": {
+    "background": 5,
+    "face": 4,
+    "ink": 3,
+    "needle": 3,
+    "bezel": 4
+  },
+  "answer_balance": {
+    "READ/scale_quartile": {
+      "counts": {
+        "3": 63,
+        "0": 60,
+        "1": 33,
+        "2": 84
+      },
+      "chi2_p_uniform": 0.0001
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3d8bc069884c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 225\u00b0 position) to 16 at the right. The needle points toward between 4 and 6, closer to 5.\n\nCalculating: 0 at angle 180\u00b0 (left horizontal), 16 at 0\u00b0 (right horizontal), so sweep is 180\u00b0 for 16 units, ~11.25\u00b0 per unit. The needle tip is at (386,133) from center (512,368): dx=-126, dy=235 (upward). Angle from positive x-axis = atan2(235,-126) \u2248 118.2\u00b0. Value from left: (180-118.2)/11.25 \u2248 5.49.\n\n{\"answer\": 5.5, \"confidence\": 0.85}",
+  "answer": 5.5,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 223,
+  "cost_usd": 0.000229,
+  "latency_s": 1.74,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-fc8852dd6645",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points into the red zone (red arc from about 26 to 32 kW region), so the gauge is in alarm range.\n\n{\"answer\": \"yes\", \"confidence\": 0.9}",
+  "answer": "yes",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 60,
+  "cost_usd": 0.000152,
+  "latency_s": 1.0,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

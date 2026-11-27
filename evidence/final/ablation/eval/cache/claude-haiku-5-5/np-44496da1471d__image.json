@@ -1,0 +1,16 @@
+{
+  "task_id": "np-44496da1471d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 30 at the left (about 225\u00b0 position) to 230 at the right (about -45\u00b0). The needle points from center toward the upper-left, at roughly the position between 30 and 70. Let's estimate: 70 label at about (347,248), center at (512,368). The needle tip is at about (252,305). Angle of needle: dx=-260, dy=63 \u2192 angle \u2248 166\u00b0 (measured from +x, counterclockwise with y up: dy=+63 up means angle = atan2(63,-260) \u2248 166.4\u00b0). Angle of 30 tick: (267,368)-(512,368) \u2192 180\u00b0. Angle of 70 label: (347,248): dx=-165, dy=120 \u2192 atan2(120,-165) \u2248 144\u00b0. So 30\u2192180\u00b0, 70\u2192144\u00b0, slope \u2248 36\u00b0/40 units = 0.9\u00b0/unit. Needle at 166.4\u00b0: 30 + (180-166.4)/0.9 \u2248 30 + 15 \u2248 45.\n\nCheck with 230 at -45\u00b0-ish: from 30 (180\u00b0) to 230 (about -15\u00b0?) ... 200 units \u00d7 0.9 = 180\u00b0, ending at 0\u00b0, which fits the 230 tick at horizontal (756\u2013806, 368), i.e., 0\u00b0. Consistent.\n\n{\"answer\": 45, \"confidence\": 0.7}",
+  "answer": 45,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 439,
+  "cost_usd": 0.000337,
+  "latency_s": 2.98,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

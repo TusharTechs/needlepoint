@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ed33999edd3e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TT-652 gauge is a temperature gauge in \u00b0C with scale from -20 to 60+. The needle is absent; the gauge appears to show a red zone near 40-60 but no visible needle. There is no pointer visible on TT-652, so the reading cannot be determined.\n\n{\"answer\": \"cannot determine\", \"confidence\": 0.2}",
+  "answer": "cannot determine",
+  "confidence": 0.2,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 114,
+  "cost_usd": 0.000174,
+  "latency_s": 1.17,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

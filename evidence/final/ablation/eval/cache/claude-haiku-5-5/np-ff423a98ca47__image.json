@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ff423a98ca47",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left to 30 at bottom-right, with 10 at upper-left and 20 at upper-right, major ticks every 10 units, minor ticks every 2 units. The needle points between 20 and 30, slightly below the horizontal (which corresponds to 25 on this scale... let's check: the horizontal left tick at 15 is at the 9 o'clock position, and the right horizontal tick is at 25 in this layout).\n\nGauge geometry: 0 at about 225\u00b0 (bottom-left), 30 at about -45\u00b0 (bottom-right), total sweep 270\u00b0, so 9\u00b0 per unit. Horizontal right tick (0\u00b0 angle) corresponds to 22.5 units... Let's compute: from 0 at 225\u00b0, going clockwise to 0\u00b0 is 225\u00b0 of sweep \u2192 225/9 = 25. So the right horizontal tick is 25.\n\nThe needle points at roughly -14\u00b0 (slightly below horizontal: from center (512,368) to tip (780,410), angle = atan(42/268) \u2248 8.9\u00b0 below horizontal). Angle \u2248 -9\u00b0, so from 225\u00b0 clockwise to -9\u00b0 (=351\u00b0... ) : sweep = 225 - (-9) = 234\u00b0 \u2192 234/9 = 26.\n\n{\"answer\": 26, \"confidence\": 0.8}",
+  "answer": 26,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 429,
+  "cost_usd": 0.000332,
+  "latency_s": 3.11,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

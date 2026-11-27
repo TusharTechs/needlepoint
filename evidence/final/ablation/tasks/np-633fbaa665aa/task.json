@@ -1,0 +1,7 @@
+{
+  "task_id": "np-633fbaa665aa",
+  "image": "image.png",
+  "question": "What is the reading of FT-515, in L/min?",
+  "answer_type": "number",
+  "unit": "L/min"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-382b4187e8b4",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-534 display reads approximately 0.0880... let's parse: digits shown \"0 0 8 8 0\"? The display shows segments: first digit 0, second 0 (with decimal?), third 8, fourth 8, fifth 0 approx. Reading as roughly 0.0880 or 00.880... Either way the value is well below alarm limit 67.26.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 139,
+  "cost_usd": 0.000192,
+  "latency_s": 1.28,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

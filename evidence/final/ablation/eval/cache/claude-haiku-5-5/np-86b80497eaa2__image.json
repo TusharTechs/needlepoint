@@ -1,0 +1,16 @@
+{
+  "task_id": "np-86b80497eaa2",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0.0 at the lower-left (about 225\u00b0 position) to about 2.0 at lower-right. Labeled: 0.0 at bottom-left, 0.4, 0.8 at top, 1.2, 1.6 at lower right. Major ticks at 0.0, 0.4, 0.8, 1.2, 1.6, and presumably 2.0 at the end (around the red zone end, near angle -45\u00b0).\n\nThe needle points toward upper-right, between 0.8 (top) and 1.2 (upper-right). The needle tip at approximately (637, 132), center at (512, 368). Angle from vertical: dx=125, dy=-236, angle \u2248 27.9\u00b0 clockwise from top.\n\nScale: 0.0 at about -135\u00b0 (bottom-left), 0.8 at 0\u00b0(top), so 0.8 MPa spans 135\u00b0, i.e., 0.4 MPa per 67.5\u00b0, so 1 MPa = 168.75\u00b0... Let's check: 1.2 should be at +67.5\u00b0, which matches the 1.2 major tick at around (748,300) \u2192 angle atan(236/-... ) roughly 60-70\u00b0, consistent.\n\nNeedle at 27.9\u00b0 \u2192 value = 0.8 + 27.9/168.75 \u2248 0.8 + 0.165 \u2248 0.97.\n\n{\"answer\": 0.97, \"confidence\": 0.6}",
+  "answer": 0.97,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 456,
+  "cost_usd": 0.000345,
+  "latency_s": 2.74,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7bc43ceaf757",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-847 reads about 0.85 MPa (needle slightly right of 0.8 mark, roughly 0.84). PT-714 reads about 0.45 MPa (needle pointing between 0.4 and 0.6, near 0.43).\n\nDifference \u2248 0.84 \u2212 0.43 \u2248 0.41.\n\n{\"answer\": 0.4, \"confidence\": 0.5}",
+  "answer": 0.4,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1186,
+  "output_tokens": 131,
+  "cost_usd": 0.000184,
+  "latency_s": 1.23,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

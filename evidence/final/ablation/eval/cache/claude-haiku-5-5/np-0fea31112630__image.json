@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0fea31112630",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs 0 at lower-left (about 225\u00b0) to 30+ at lower-right, with 15 at top. The needle points left of center, slightly above horizontal, toward around the 4-5 region... Let's estimate: center at (512,368). Needle tip at (245,377). Angle: dx=-267, dy=+9 (down slightly). The 0 mark at (300,490) and 5 at (310,332). The scale spans 270\u00b0 from 0 at angle ~225\u00b0 (lower-left) clockwise to 30 at ~-45\u00b0. Needle at roughly 180\u00b0+ slightly below \u2192 angle \u2248 182\u00b0 measured standard (y up: dy=-9, so angle \u2248 182\u00b0). From 0 at 225\u00b0, the sweep is 225-182=43\u00b0 of 270\u00b0 over 30 units \u2192 \u2248 4.8 kW.\n\n{\"answer\": 4.8, \"confidence\": 0.8}",
+  "answer": 4.8,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 294,
+  "cost_usd": 0.000264,
+  "latency_s": 2.41,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-6a6872c3b7ce",
+  "image": "image.png",
+  "question": "What is the reading of PT-281, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

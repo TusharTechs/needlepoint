@@ -1,0 +1,16 @@
+{
+  "task_id": "np-3de21a1af292",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Gauge FT-611 has scale 0 to 50, with 0 at bottom-left (~225\u00b0 from top) and 50 at bottom-right. The needle points toward roughly between 45 and 50, closer to 47. Estimating: needle tip near (963, 411) from center (848, 368). Angle: dx=115, dy=43 (downward). Angle from vertical-down: atan(115/43)\u224869.5\u00b0 toward right of downward direction... Scale spans 270\u00b0, with 25 at top. Downward direction is 135\u00b0 from... Let's compute: 0 at -135\u00b0 from top (clockwise positive), 50 at +135\u00b0. Needle direction: angle from top clockwise = 90\u00b0 + atan(43/115)... The direction vector (115, 43) points right and slightly down; angle from top clockwise = 90 + atan(43/115)=90+20.5=110.5\u00b0. Value = (110.5+135)/270*50 = 245.5/270*50 \u2248 45.5.\n\n{\"answer\": 45.5, \"confidence\": 0.8}",
+  "answer": 45.5,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1175,
+  "output_tokens": 337,
+  "cost_usd": 0.000286,
+  "latency_s": 2.39,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

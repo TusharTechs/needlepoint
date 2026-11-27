@@ -1,0 +1,16 @@
+{
+  "task_id": "np-18b4da50e655",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Check each instrument:\n- PT-805: reads 1.6? Display shows \"1.6\" approximately; alarm limit 1.2. Value appears 1.6 or 1.8, above 1.2 \u2192 in alarm.\n- ET-306: reads 208 (or 200-something); alarm limit 202.0. Displayed \"208\"? The digits look like 8,0,8 \u2192 208 \u2265 202 \u2192 in alarm.\n- TT-827: reads 00? Display shows \"20\" or \"0 0\"... digits appear as \"0\" with a \"1\"-like shape and \"0\": reads roughly 10 or 20, below 72 \u2192 not in alarm.\n- ST-371: needle at about 12 rpm\u00d7100, red zone starts around 35 \u2192 not in alarm.\n\nCount = 2.\n\n{\"answer\": 2, \"confidence\": 0.7}",
+  "answer": 2,
+  "confidence": 0.7,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 271,
+  "cost_usd": 0.000256,
+  "latency_s": 2.17,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

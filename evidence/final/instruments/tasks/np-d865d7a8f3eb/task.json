@@ -1,0 +1,7 @@
+{
+  "task_id": "np-d865d7a8f3eb",
+  "image": "image.png",
+  "question": "What is the reading of PT-214 minus the reading of PT-726, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

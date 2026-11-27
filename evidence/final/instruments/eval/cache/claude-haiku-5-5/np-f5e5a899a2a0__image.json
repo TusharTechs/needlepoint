@@ -1,0 +1,16 @@
+{
+  "task_id": "np-f5e5a899a2a0",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ST-498 is an analog gauge with a red alarm marker at around 7.5 (rpm \u00d71000). The blue fill reaches roughly 7.2, which is below the red zone start (~7.5). So not in alarm.\n\n{\"answer\": \"no\", \"confidence\": 0.85}",
+  "answer": "no",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 94,
+  "cost_usd": 0.000169,
+  "latency_s": 1.22,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

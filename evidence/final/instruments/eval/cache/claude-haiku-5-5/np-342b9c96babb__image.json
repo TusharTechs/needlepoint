@@ -1,0 +1,16 @@
+{
+  "task_id": "np-342b9c96babb",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-815 is an analog vertical gauge with a red marker at the top from about 38 to 50 L/min. The current value is the purple fill reaching about 5 L/min, which is well below the red zone.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 86,
+  "cost_usd": 0.000165,
+  "latency_s": 1.12,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-c823db26840d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "FT-974 needle points at about 47-48 L/min on a 0-50 scale, and the red zone starts around 40-45. The needle lies within the red arc region near the end.\n\n{\"answer\": \"yes\", \"confidence\": 0.85}",
+  "answer": "yes",
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 78,
+  "cost_usd": 0.000161,
+  "latency_s": 1.15,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

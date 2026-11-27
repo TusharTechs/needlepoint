@@ -1,0 +1,7 @@
+{
+  "task_id": "np-cfdff312299d",
+  "image": "image.png",
+  "question": "What is the reading of PUMP-548, in mL/h?",
+  "answer_type": "number",
+  "unit": "mL/h"
+}

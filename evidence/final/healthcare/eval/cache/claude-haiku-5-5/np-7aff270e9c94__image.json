@@ -1,0 +1,16 @@
+{
+  "task_id": "np-7aff270e9c94",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The TEMP-216 thermometer fill top is at about 34.7 \u00b0C (fill reaches slightly above 34, between 34 and 35, roughly 34.7).\n\n{\"answer\": 34.7, \"confidence\": 0.8}",
+  "answer": 34.7,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1176,
+  "output_tokens": 77,
+  "cost_usd": 0.000156,
+  "latency_s": 0.97,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

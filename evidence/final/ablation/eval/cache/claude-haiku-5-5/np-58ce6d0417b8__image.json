@@ -1,0 +1,16 @@
+{
+  "task_id": "np-58ce6d0417b8",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at bottom-left (around 225\u00b0 position) to 400 at bottom-right, with 200 at top. The needle points from center toward the left, slightly below horizontal, toward around 85-90 on the scale... Let's estimate: 0 at angle ~-135\u00b0 (bottom-left), 400 at ~-45\u00b0... Actually 0 at bottom-left (approx 225\u00b0 from +x axis going counterclockwise), 200 at top (90\u00b0), 400 at bottom-right (-45\u00b0). So 0 to 400 spans 270\u00b0, i.e., 0.675\u00b0/unit.\n\nNeedle tip at (245, 356) from center (512, 368): dx = -267, dy = 12 (upward +12). Angle = atan2(12, -267) \u2248 177.4\u00b0. Value = (225 - 177.4)/0.675 \u2248 70.5... Check: 225\u00b0 corresponds to 0; going clockwise decreasing angle. 225-177.4 = 47.6\u00b0, /0.675 \u2248 70.5.\n\nCheck with 100 tick at (285, 272): dx=-227, dy=96 \u2192 angle \u2248 157\u00b0; (225-157)/0.675 \u2248 100.7. Consistent.\n\n{\"answer\": 70, \"confidence\": 0.75}",
+  "answer": 70,
+  "confidence": 0.75,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 417,
+  "cost_usd": 0.000326,
+  "latency_s": 2.5,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-1230d7f5282d",
+  "image": "image.png",
+  "question": "What is the reading of PT-747, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-2fae1166f474",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Checking each gauge:\n\n- FT-546: needle at ~105 m\u00b3/h, which is within the red zone (red arc starts ~95). In alarm.\n- LT-366: needle at ~2.4 m, not in red zone (red starts at ~4.5 and ~0-0.5 region). Not in alarm.\n- TT-167: needle at ~17\u00b0C, not in red zone (red at -20 to -15 and 60+). Not in alarm.\n- FT-308: needle at ~3 L/min, not in red zone (red at ~47+). Not in alarm.\n\n{\"answer\": 1, \"confidence\": 0.9}",
+  "answer": 1,
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 203,
+  "cost_usd": 0.000222,
+  "latency_s": 1.5,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

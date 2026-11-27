@@ -1,0 +1,63 @@
+{
+  "seed": 20261207,
+  "profile": "healthcare",
+  "requested": 60,
+  "accepted": 60,
+  "candidates": 55,
+  "acceptance_rate": 0.9375,
+  "rejections": 4,
+  "rejections_by_gate": {
+    "G4_decoder": 4
+  },
+  "ops": {
+    "THRESH": 18,
+    "DIFF": 10,
+    "COUNT_ALARM": 4,
+    "BIND": 3,
+    "READ": 14,
+    "ABSTAIN": 5,
+    "COMPARE": 6
+  },
+  "twins": 9,
+  "seconds": 4.95,
+  "tasks_per_second": 12.12,
+  "balance_skips": 3,
+  "answer_balance": {
+    "THRESH": {
+      "yes": 9,
+      "no": 9
+    },
+    "DIFF/sign": {
+      "True": 4,
+      "False": 6
+    },
+    "COUNT_ALARM/n4": {
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 2
+    },
+    "READ/scale_quartile": {
+      "0": 4,
+      "1": 3,
+      "2": 4,
+      "3": 3
+    },
+    "BIND/scale_quartile": {
+      "0": 1,
+      "1": 0,
+      "2": 1,
+      "3": 1
+    },
+    "COMPARE/k2": {
+      "0": 2,
+      "1": 2
+    },
+    "COMPARE/k3": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+    }
+  }
+}

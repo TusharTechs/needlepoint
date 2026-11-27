@@ -1,0 +1,7 @@
+{
+  "task_id": "np-f9fbe3a6213f",
+  "image": "image.png",
+  "question": "What is the reading of LT-863, in %?",
+  "answer_type": "number",
+  "unit": "%"
+}

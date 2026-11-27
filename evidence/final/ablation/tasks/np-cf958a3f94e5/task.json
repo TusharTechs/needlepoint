@@ -1,0 +1,7 @@
+{
+  "task_id": "np-cf958a3f94e5",
+  "image": "image.png",
+  "question": "What is the reading of PT-787, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

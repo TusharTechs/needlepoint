@@ -1,0 +1,7 @@
+{
+  "task_id": "np-1406cc1cd95a",
+  "image": "image.png",
+  "question": "Is TT-281 currently in its alarm range? (The alarm range is the red zone on analog instruments, or at/above the printed ALARM LIMIT on digital displays.) Answer yes or no.",
+  "answer_type": "yesno",
+  "unit": ""
+}

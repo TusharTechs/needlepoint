@@ -1,0 +1,16 @@
+{
+  "task_id": "np-24b3ff3de860",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale: 0 at bottom-left (~225\u00b0 from top... ), 100 at bottom-right, 50 at top. The needle points slightly right of top, around 52.\n\nCalculate: needle tip at (525,100), center (512,368). Angle from vertical: dx=13, dy=268 \u2192 atan(13/268)\u22482.8\u00b0 clockwise. Scale spans 270\u00b0 for 0\u2013100 (0 at -135\u00b0, 100 at +135\u00b0), so 2.8\u00b0 corresponds to 2.8/2.7 \u2248 1.04 units above 50 \u2192 ~51.\n\n{\"answer\": 51, \"confidence\": 0.85}",
+  "answer": 51,
+  "confidence": 0.85,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 205,
+  "cost_usd": 0.00022,
+  "latency_s": 1.71,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a085fe2efc61",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points straight up at the 15 mark (midpoint between 10 and 20 is 15, and the needle is vertical at top).\n\n{\"answer\": 15, \"confidence\": 0.95}",
+  "answer": 15,
+  "confidence": 0.95,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 63,
+  "cost_usd": 0.000149,
+  "latency_s": 0.94,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

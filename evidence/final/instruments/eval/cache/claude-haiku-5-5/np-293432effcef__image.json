@@ -1,0 +1,16 @@
+{
+  "task_id": "np-293432effcef",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "PT-473 gauge needle points at about 1.0-1.1 MPa area (between 1.0 and 1.2 label region, around 0.95-1.05). The red zone on this gauge spans roughly 0.3-0.5 low range and 1.4-1.6 high range. Needle at ~1.05 is not in red.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 126,
+  "cost_usd": 0.000185,
+  "latency_s": 1.12,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

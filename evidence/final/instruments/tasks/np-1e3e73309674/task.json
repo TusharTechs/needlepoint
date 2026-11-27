@@ -1,0 +1,7 @@
+{
+  "task_id": "np-1e3e73309674",
+  "image": "image.png",
+  "question": "What is the reading of PT-398, in kPa?",
+  "answer_type": "number",
+  "unit": "kPa"
+}

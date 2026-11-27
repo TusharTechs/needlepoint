@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d7203a6df856",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "ET-575 reads 203 V (digits \"2\",\"0\",\"3\"). ET-854 reads 185 V (\"1\",\"8\",\"5\" \u2013 first digit appears as \"1\"? The display shows segments: first digit has top, upper-right, lower-left, bottom, lower-right? Looking at it: first digit shows top, upper-right, upper-left-dim, lower-left, bottom... it appears as \"2\" shape with lower-right dim... Standard reading: left digit segments: top (lit), upper-right (lit), middle (lit?), lower-left (lit), bottom (lit), lower-right (dim). That's \"2\". Second digit: top dim, upper-right dim, middle dim, lower-left dim... looks like \"8\" dim with \"1\"? Lit segments in second digit: upper-right and lower-right are dim-ish, actually the second digit appears to be \"0\"-like with lit top, left, bottom... Ambiguous.\n\nReading ET-854 as \"285\"? Third digit: top, upper-right, middle, lower-right, bottom lit = \"5\"? Lower-left lit, upper-left lit \u2014 \"5\" has upper-left, middle, lower-right, bottom, top. Lit segments: top, upper-left, middle, lower-right, bottom \u2192 \"5\". Second digit: top dim, upper-left dim, upper-right lit, middle dim, lower-left dim, lower-right lit, bottom dim \u2192 mostly dim, lit: upper-right and lower-right \u2192 \"1\". First digit: top, upper-left, middle, lower-left, bottom lit with upper-right? Shows lit top, upper-right lit, middle lit? The first digit appears to be \"2\": top, upper-right, middle, lower-left, bottom lit. So ET-854 = 215.\n\nDifference: 203 \u2212 215 = \u221212.\n\n{\"answer\": -12, \"confidence\": 0.5}",
+  "answer": -12,
+  "confidence": 0.5,
+  "parsed": true,
+  "input_tokens": 1184,
+  "output_tokens": 604,
+  "cost_usd": 0.00042,
+  "latency_s": 3.77,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-38d79da54e1d",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points from center (512,368) toward (777,334). Angle: dx=265, dy=-34 \u2192 angle above horizontal \u2248 atan(34/265) \u2248 7.3\u00b0.\n\nThe gauge spans from 0 at left (180\u00b0 from... ) \u2014 0 is at (267,368) i.e., horizontal left, and 100 at (757,368) horizontal right, so the scale spans 180\u00b0 total with 0 at 180\u00b0 and 100 at 0\u00b0. Each % = 1.8\u00b0. Needle at 7.3\u00b0 above right horizontal \u2192 value \u2248 100 \u2212 7.3/1.8 \u2248 100 \u2212 4.1 \u2248 96.\n\n{\"answer\": 96, \"confidence\": 0.8}",
+  "answer": 96,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 231,
+  "cost_usd": 0.000233,
+  "latency_s": 1.74,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

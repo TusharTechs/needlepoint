@@ -1,0 +1,16 @@
+{
+  "task_id": "np-26f0bbbdf41e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 180\u00b0) to 10 at the right (about 0\u00b0), spanning 270\u00b0 sweep? Let's estimate: 0 tick at left horizontal (y=367, x=267 relative to center 512,367), so 0 is at 180\u00b0. 10 is at 0\u00b0 (horizontal right). That's a 180\u00b0 sweep for 10 units, i.e., 18\u00b0 per unit.\n\nThe needle points from center (512,367) to (333,172). Vector: dx=-179, dy=195 (upward). Angle from positive x-axis: atan2(195,-179) \u2248 180\u00b0 - 47.4\u00b0 = 132.6\u00b0. Measured from the 0 position (180\u00b0): 180 - 132.6 = 47.4\u00b0 sweep. 47.4/18 \u2248 2.63.\n\nCheck with tick at 2 (at about 150\u00b0? tick \"2\" label at x=346,y=248, major tick near (327,215)...). Major tick at 2 would be at 180-36=144\u00b0; needle at 132.6\u00b0 is past it, consistent with ~2.6.\n\n{\"answer\": 2.6, \"confidence\": 0.8}",
+  "answer": 2.6,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 363,
+  "cost_usd": 0.000299,
+  "latency_s": 2.56,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

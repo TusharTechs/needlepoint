@@ -1,0 +1,16 @@
+{
+  "task_id": "np-e74626da1b84",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The needle points between 120 and 140, closer to 140. The gauge spans 0 at left (about 225\u00b0-ish) to 160 at right. Needle angle: center at (512,368), tip at (746,242). Vector: dx=234, dy=126 up. Angle above horizontal = atan(126/234) \u2248 28.3\u00b0. The 0 mark is at horizontal left (180\u00b0) and 160 at horizontal right (0\u00b0)? The 0 tick is at y=368 (horizontal) and 160 tick also horizontal at y=368, so the scale spans 270\u00b0 over 160 psi... Actually 0 at left horizontal and 160 at right horizontal, with 80 at top (90\u00b0). So scale spans 180\u00b0 over 160 psi: 1.125\u00b0 per psi... 28.3\u00b0 above horizontal on the right side corresponds to value = 80 + (90-28.3)/180*160... Let's compute: angle from top = 90-28.3 = 61.7\u00b0 to the right of top. Value = 80 + 61.7/90*80 = 80 + 54.8 = 134.8.\n\n{\"answer\": 135, \"confidence\": 0.8}",
+  "answer": 135,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 367,
+  "cost_usd": 0.000301,
+  "latency_s": 2.3,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "np-590e1e45fbc3",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "```json\n{\"answer\": \"JT-293\", \"confidence\": 1.0}\n```",
+  "answer": "JT-293",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 145,
+  "cost_usd": 0.000175,
+  "latency_s": 1.93,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

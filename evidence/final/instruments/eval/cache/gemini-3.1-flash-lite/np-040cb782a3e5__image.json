@@ -1,0 +1,16 @@
+{
+  "task_id": "np-040cb782a3e5",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"PT-773\", \"confidence\": 1.0}",
+  "answer": "PT-773",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1179,
+  "output_tokens": 159,
+  "cost_usd": 0.000181,
+  "latency_s": 1.96,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

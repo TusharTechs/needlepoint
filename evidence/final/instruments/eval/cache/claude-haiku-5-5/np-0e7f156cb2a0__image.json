@@ -1,0 +1,16 @@
+{
+  "task_id": "np-0e7f156cb2a0",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Examining each instrument:\n\n- PT-646: needle at about 9.8 bar, within red zone (red arc from ~8.5 to 10). In alarm.\n- JT-949: vertical bar at about 15.5 kW; red zones are at ~0-6 and ~24-30 region markers (red bars on the side at ~24-29 and ~6-2). Value 15.5 is not in red. Not in alarm.\n- JT-704: needle at about 2.5 kW; red zone is near 30+. Not in alarm.\n- IT-372: needle at about 32 A; red zone starts around 40 and near 10 low end (red arc from ~0 to 10 and ~40 to 50). Needle at ~32 is not in red. Not in alarm.\n\nCount = 1.\n\n{\"answer\": 1, \"confidence\": 0.8}",
+  "answer": 1,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1208,
+  "output_tokens": 271,
+  "cost_usd": 0.000256,
+  "latency_s": 2.79,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

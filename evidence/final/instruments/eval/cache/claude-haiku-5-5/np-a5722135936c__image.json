@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a5722135936c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The IT-309 gauge is an analog ammeter with scale 0 to 50+ A. The needle is not visible as a distinct pointer; there's a red arc from about 40 to 50 region indicating a red zone, but no needle is shown. Cannot determine reading.\n\n{\"answer\": \"cannot determine\", \"confidence\": 0.3}",
+  "answer": "cannot determine",
+  "confidence": 0.3,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 112,
+  "cost_usd": 0.000173,
+  "latency_s": 1.27,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

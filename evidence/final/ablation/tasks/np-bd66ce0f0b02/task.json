@@ -1,0 +1,7 @@
+{
+  "task_id": "np-bd66ce0f0b02",
+  "image": "image.png",
+  "question": "What is the reading of ET-564, in V?",
+  "answer_type": "number",
+  "unit": "V"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-30fb066862f6",
+  "image": "image.png",
+  "question": "Which of these instruments shows the highest reading: BP-905, BP-395, BP-584? Answer with the tag.",
+  "answer_type": "tag",
+  "unit": ""
+}

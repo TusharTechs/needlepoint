@@ -1,0 +1,16 @@
+{
+  "task_id": "np-a3f793fafc9f",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at lower-left to 16 at lower-right, with 8 at top and 4 and 12 at the sides. The needle points between 8 and 12, closer to 12. The needle angle: from center (512,368) toward (706,186). Angle from vertical: dx=194, dy=-182, angle \u2248 46.8\u00b0 clockwise from top. Full scale spans from about -135\u00b0 (0) to +135\u00b0 (16)? Check: 8 is at top (0\u00b0), 0 at -135\u00b0, 16 at +135\u00b0, so 270\u00b0 spans 16 bar, 16.875\u00b0 per bar. 46.8/16.875 \u2248 2.77 bar above 8 \u2192 \u2248 10.8 bar.\n\n{\"answer\": 10.8, \"confidence\": 0.6}",
+  "answer": 10.8,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 253,
+  "cost_usd": 0.000244,
+  "latency_s": 1.81,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

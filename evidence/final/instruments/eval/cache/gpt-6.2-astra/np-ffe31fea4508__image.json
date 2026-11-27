@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ffe31fea4508",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":\"cannot determine\",\"confidence\":1}",
+  "answer": "cannot determine",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1019,
+  "output_tokens": 14,
+  "cost_usd": 0.008712,
+  "latency_s": 2.55,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

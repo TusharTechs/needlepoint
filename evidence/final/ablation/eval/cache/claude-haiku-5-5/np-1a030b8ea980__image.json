@@ -1,0 +1,16 @@
+{
+  "task_id": "np-1a030b8ea980",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge scale runs from 0 at the left (about 210\u00b0) to 30 at the right (about 0\u00b0/-0\u00b0). The needle points from center toward the upper-left, at roughly the position between 0 and 5 major divisions... Let's estimate: needle tip at about (248, 326) from center (512, 368). Angle: dx=-264, dy=42 (upward). Angle \u2248 180\u00b0 - atan(42/264) \u2248 180 - 9 = 171\u00b0. Scale: 0 at 180\u00b0 (left, tick at (217,367) horizontal... actually 0 tick is at ~180\u00b0), 30 at ~0\u00b0. So 6\u00b0 per kW... total span 180\u00b0 over 30 units = 6\u00b0 per unit. Needle at 171\u00b0 corresponds to (180-171)/6 = 1.5 kW.\n\n{\"answer\": 1.5, \"confidence\": 0.6}",
+  "answer": 1.5,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 279,
+  "cost_usd": 0.000257,
+  "latency_s": 2.01,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

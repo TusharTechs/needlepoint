@@ -1,0 +1,16 @@
+{
+  "task_id": "np-ebde1c92abab",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The ST-732 gauge reads \"rpm \u00d7100\". The needle points between 25 and 30... let's estimate. Scale: 0 at bottom-left (~225\u00b0 position), 40 at bottom-right. Major ticks: 0, 5, 10, 15, 20, 25, 30, 35, 40 spaced evenly around the arc. Needle points toward upper-right, between 25 (at ~top-right) and 30. The needle tip at approximately (277, 300) from center (175, 368). Angle: dx=102, dy=68 up \u2192 angle \u2248 atan(68/102) \u2248 33.7\u00b0 above horizontal.\n\nScale mapping: 0 at about -135\u00b0 (bottom-left, pointing to (110,480): dx=-65, dy=-112 \u2192 angle \u2248 -120\u00b0 from +x axis... let's use standard: 0 at 240\u00b0 (lower-left), 40 at -60\u00b0 (lower-right), sweep 300\u00b0 over 40 units, 7.5\u00b0 per unit.\nNeedle at 33.7\u00b0: from 240\u00b0 going clockwise: 240 - 33.7 = 206.3\u00b0 \u2192 would be going down? Use angle measured clockwise from the 0 position: 0 at 240\u00b0, clockwise decreasing angle means going up through 90\u00b0 (top = 20). Top (90\u00b0) corresponds to 20 units: (240-90)/7.5 = 20 \u2713. Needle at 33.7\u00b0: (240-33.7)/7.5 = 27.5.\n\nSo value \u2248 27.5 \u00d7100 = 2750.\n\n{\"answer\": 2750, \"confidence\": 0.6}",
+  "answer": 2750,
+  "confidence": 0.6,
+  "parsed": true,
+  "input_tokens": 1194,
+  "output_tokens": 512,
+  "cost_usd": 0.000375,
+  "latency_s": 3.08,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

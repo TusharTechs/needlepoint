@@ -1,0 +1,16 @@
+{
+  "task_id": "w-5bec6a429ffd",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "Tracing from L3: the wire goes down-right to cross at around x=240, then up to x=330 peak at y\u2248475, then crosses at x=420, then goes to the top at y\u2248475 flat to x\u2248700, then descends crossing at x\u2248785 and ends at R4.\n\n{\"answer\": \"R4\", \"confidence\": 0.9}",
+  "answer": "R4",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1212,
+  "output_tokens": 110,
+  "cost_usd": 0.000176,
+  "latency_s": 1.23,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

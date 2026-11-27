@@ -1,0 +1,16 @@
+{
+  "task_id": "np-d1dcf4dd63e7",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The BP-392 needle points at roughly 100-110 mmHg, which is well below the red zone (starting around 250+ on the high end and below ~30 on the low end... the red arc on the left spans about 0-25 and on the right about 240-300). The needle is in the white region.\n\n{\"answer\": \"no\", \"confidence\": 0.9}",
+  "answer": "no",
+  "confidence": 0.9,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 109,
+  "cost_usd": 0.000177,
+  "latency_s": 1.29,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

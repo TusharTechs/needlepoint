@@ -1,0 +1,16 @@
+{
+  "task_id": "np-45bd7ed4d60c",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "TT-565 needle points at about 350-360 on its scale, which is within the red zone (red arc starts around 360 and extends to 400+). Let's check: the red arc on TT-565 starts near 300-ish on the right side and extends down to 0 on the left side. Actually the red arc on the left spans from about 0 to 100 region (left lower), and on the right from ~300 to 400+. The needle points toward roughly 350, which lies in the red arc on the right side.\n\nLooking closely: the red band on the right runs from about 300 (top right) down to 400 (bottom right). The needle tip lies at about the red band near 340-350. So it is in the alarm range.\n\n{\"answer\": \"yes\", \"confidence\": 0.8}",
+  "answer": "yes",
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1224,
+  "output_tokens": 236,
+  "cost_usd": 0.00024,
+  "latency_s": 1.92,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "np-b7454e5c61ed",
+  "image": "image.png",
+  "question": "What is the reading of PT-257, in MPa?",
+  "answer_type": "number",
+  "unit": "MPa"
+}

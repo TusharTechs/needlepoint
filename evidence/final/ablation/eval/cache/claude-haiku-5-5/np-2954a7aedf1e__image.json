@@ -1,0 +1,16 @@
+{
+  "task_id": "np-2954a7aedf1e",
+  "model": "claude-haiku-5-5",
+  "mode": "image",
+  "raw": "The gauge spans 0 to 30+ kW across roughly 270 degrees. The needle points left of the 5 mark, slightly below horizontal... let's estimate: center at (512,368), needle tip at (245,377). The needle points almost directly left, angle slightly below the horizontal (about 2\u00b0 below). The 0 mark is at lower-left (~225\u00b0 from the top-clockwise convention... ), 15 at top (90\u00b0 position), 30 at lower right. Scale: 0 at angle 225\u00b0 (standard math), 30 at -45\u00b0, so 270\u00b0 spans 30 kW, 9 kW per degree-unit of 9\u00b0/kW... i.e., 9\u00b0 per kW.\n\nNeedle angle: direction from center to tip: dx=-267, dy=+9 (down). Math angle = 180\u00b0 + ~2\u00b0 = 182\u00b0. Value = (225 - 182)/9 = 43/9 \u2248 4.8 kW.\n\n{\"answer\": 4.8, \"confidence\": 0.8}",
+  "answer": 4.8,
+  "confidence": 0.8,
+  "parsed": true,
+  "input_tokens": 1174,
+  "output_tokens": 317,
+  "cost_usd": 0.000276,
+  "latency_s": 2.46,
+  "stop": "end_turn",
+  "error": null,
+  "prompt_version": "v2"
+}

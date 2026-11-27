@@ -1,0 +1,16 @@
+{
+  "task_id": "w-de96ad52965e",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"R5\", \"confidence\": 1}",
+  "answer": "R5",
+  "confidence": 1,
+  "parsed": true,
+  "input_tokens": 1179,
+  "output_tokens": 111,
+  "cost_usd": 0.000162,
+  "latency_s": 46.19,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

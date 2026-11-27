@@ -13,4 +13,4 @@
 CLI equivalent for the main set:
 `needlepoint generate --out runs/final/instruments --n 300 --seed 20261206 --difficulties 1,2,3,4,5`
 
-Gemini 3.1 Flash-Lite results are partial (free-tier daily quota): 290/300, 56/60, 45/96 answered. Only answered tasks are scored.
+Gemini 3.1 Flash-Lite answered all 456 main tasks. Its last calls ran on 27 Nov after the free-tier daily quota reset; the run is otherwise identical. Gemini Pro was not evaluated (needs billing).

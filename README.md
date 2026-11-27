@@ -99,19 +99,19 @@ Every accepted task ships `certificate.json`: seed, generator version, spec hash
 
 **Frozen dataset** (seeds 20261206–09): 300 industrial instrument tasks (difficulty 1–5, 55 answer-flip twins), 60 healthcare-profile instrument tasks (perceptual reading only), 96 wiring tasks (16 per level), and 80 surface/structure ablation triples. Full report with CIs, charts and tables: **`evidence/final/report/report.html`**. Every task's JSON and every model response is in `evidence/final/`. Images regenerate byte-for-byte from the seeds: `python scripts/verify_evidence.py` (last run 696/696 identical).
 
-| Set | gpt-6.2-astra | claude-opus-5-5 | gpt-6-luna | claude-haiku-5-5 | gemini-3.1-flash-lite* |
+| Set | gpt-6.2-astra | claude-opus-5-5 | gpt-6-luna | claude-haiku-5-5 | gemini-3.1-flash-lite |
 |---|---|---|---|---|---|
-| Instruments, industrial (300) | **99.7%** | 98.3% | 83.7% | 75.3% | 71% (290 answered) |
-| Instruments, healthcare profile (60) | 98.3% | 98.3% | 81.7% | 63.3% | 62% (56 answered) |
-| **Wiring (96)** | **95.8%** | **80.2%** | 41.7% | 40.6% | 22% (45 answered) |
-| Wiring level 6 (14 wires, 18 stages) | 14/16 | **6/16** | 2/16 | 2/16 | 0/5 |
+| Instruments, industrial (300) | **99.7%** | 98.3% | 83.7% | 75.3% | 70.7% |
+| Instruments, healthcare profile (60) | 98.3% | 98.3% | 81.7% | 63.3% | 61.7% |
+| **Wiring (96)** | **95.8%** | **80.2%** | 41.7% | 40.6% | 19.8% |
+| Wiring level 6 (14 wires, 18 stages) | 14/16 | **6/16** | 2/16 | 2/16 | 1/16 |
 | Text-only blind floor (456) | 0–9% | 18–27% | — | — | — |
 
-*Gemini 3.1 Flash-Lite answers were limited by free-tier quota (`429`). Only answered tasks are scored, so its cells are partial samples. Gemini Pro was unavailable (billing).
+Gemini 3.1 Flash-Lite answered all 456 tasks; its last 65 calls completed on 27 Nov after the free-tier daily quota reset. Gemini Pro was not evaluated: it needs a billing-enabled project.
 
 1. **Frontier models have largely solved clean instrument reading.** astra 99.7% and Opus 98.3% on 300 certified tasks, including camera-degraded 5–6-gauge panels (difficulty 5: astra 44/44, Opus 42/44).
 2. **Wiring separates models and its difficulty is calibratable.** Opus goes 16, 16, 14, 14, 11, 6 out of 16 across levels 1–6. Luna and Haiku collapse from level 3 (≤ 6/16). astra holds at 14/16 on the hardest levels.
-3. **Cheaper models fail on specific, attributable operations.** On readable-or-not (ABSTAIN) tasks, Flash-Lite answered correctly only 38% and Haiku 65%: they report a number for an instrument whose indicator is missing. On DIFF, Haiku scores 45% and Luna 62%. On COUNT_ALARM, Luna scores 65% and Flash-Lite 36%. Attribution is automatic: tick-snapping, off-by-one-minor-tick, wrong-gauge binding, count off by one.
+3. **Cheaper models fail on specific, attributable operations.** On ABSTAIN tasks (indicator missing), Flash-Lite still reports a number 65% of the time and Haiku 35%; astra and Opus abstain correctly on every one. On DIFF, Haiku scores 45% and Luna 62%. On COUNT_ALARM, Luna scores 65% and Flash-Lite 35%. Attribution is automatic: tick-snapping, off-by-one-minor-tick, wrong-gauge binding, count off by one.
 4. **Validity changes conclusions.** An unvalidated wiring probe suggested astra fails 50%. Those tasks contained 2–6° near-tangent crossings. On certified tasks astra scores 92/96.
 5. **The human audit catches what gates cannot.** In a 30-task blind hand-check the human scored 27/30. One miss was a generator defect (a red liquid fill read as an alarm zone) that Opus also fell for. It's fixed by gate G8.
 6. **Surface robustness is its own weakness.** Recolouring a dial (same reading) flips correctness on 26% of Haiku's and 10% of Luna's answers. Changing its geometry flips 30% and 12.5% (n = 80 triples, CIs overlap). An earlier n = 40 pilot suggested geometry mattered about twice as much; the larger run did not replicate that. We count structural variation as "meaningful" because it changes what must be perceived, and report surface robustness separately.

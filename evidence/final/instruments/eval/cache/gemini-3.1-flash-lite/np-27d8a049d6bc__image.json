@@ -1,0 +1,16 @@
+{
+  "task_id": "np-27d8a049d6bc",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"PT-880\", \"confidence\": 1.0}",
+  "answer": "PT-880",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 119,
+  "cost_usd": 0.000165,
+  "latency_s": 10.08,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

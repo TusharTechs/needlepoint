@@ -1,0 +1,16 @@
+{
+  "task_id": "np-29e1e74d7198",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "{\"answer\": \"BP-583\", \"confidence\": 1.0}",
+  "answer": "BP-583",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1173,
+  "output_tokens": 130,
+  "cost_usd": 0.000169,
+  "latency_s": 4.53,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

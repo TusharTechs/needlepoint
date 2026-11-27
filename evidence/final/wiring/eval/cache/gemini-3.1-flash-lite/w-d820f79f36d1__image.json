@@ -1,0 +1,16 @@
+{
+  "task_id": "w-d820f79f36d1",
+  "model": "gemini-3.1-flash-lite",
+  "mode": "image",
+  "raw": "```json\n{\"answer\": \"R2\", \"confidence\": 1.0}\n```",
+  "answer": "R2",
+  "confidence": 1.0,
+  "parsed": true,
+  "input_tokens": 1179,
+  "output_tokens": 127,
+  "cost_usd": 0.000169,
+  "latency_s": 38.19,
+  "stop": "FinishReason.STOP",
+  "error": null,
+  "prompt_version": "v2"
+}

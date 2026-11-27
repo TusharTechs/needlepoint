@@ -16,6 +16,7 @@ SETS = ["instruments", "healthcare", "wiring", "ablation"]
 FILES = ["metrics.json", "wiring_metrics.json", "ablation_manifest.json", "ablation_report.json", "ledger.json",
          "faults_report.json", "manifest.jsonl", "rejection_log.jsonl"]
 
+readme = (DST / "README.md").read_text() if (DST / "README.md").exists() else None   # hand-written; keep it
 if DST.exists():
     shutil.rmtree(DST)
 DST.mkdir(parents=True)
@@ -51,4 +52,6 @@ if hc.exists():
     for f in ("answers.json", "score.json", "task_ids.json"):
         if (hc / f).exists():
             shutil.copy(hc / f, DST / "human_check_pilot" / f)
+if readme:
+    (DST / "README.md").write_text(readme)
 print("evidence written to", DST)

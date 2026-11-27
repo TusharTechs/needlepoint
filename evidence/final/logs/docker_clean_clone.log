@@ -1,0 +1,16 @@
+# Clean clone of https://github.com/TusharTechs/needlepoint (ad6649c), docker 29.5.2, 2026-11-27T14:21Z
+$ docker build -t needlepoint .
+build ok (38 s)
+$ docker run --rm -v "$PWD/runs:/opt/needlepoint/runs" --entrypoint scripts/demo.sh needlepoint 4242
+(output trimmed: generation, fault-injection table, then:)
+clean false-rejection: 0.1833; checker all_ok: True
+exported 10 Harbor tasks to runs/demo-4242/instruments/harbor
+exported 6 Harbor tasks to runs/demo-4242/wiring/harbor
+== done. Certified tasks: runs/demo-4242/*/tasks ; Harbor packages: runs/demo-4242/*/harbor ; fault report: runs/demo-4242/instruments/faults_report.json
+wall time 36 s; host folder received runs/demo-4242/{instruments,wiring}/{tasks,harbor} (10 + 6 Harbor packages)
+
+$ docker run --rm --entrypoint python needlepoint -m pytest -q
+13 passed in 11.66s
+
+$ docker run -d -p 8000:8000 needlepoint serve --host 0.0.0.0
+GET / -> 200 · GET /docs -> 200 · GET /api/results -> available: true, 5 models · POST /api/generate -> certified batch returned

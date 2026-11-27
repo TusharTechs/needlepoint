@@ -7,6 +7,7 @@
 | `ablation/` | 80 surface/structure triples, responses for claude-haiku-5-5 and gpt-6-luna, `ablation_report.json` |
 | `harbor_validation/` | the 12 randomly sampled Harbor 0.25 packages and `results.tsv` (nop 0.0 / oracle 1.0 on 24/24 checks) |
 | `human_check_pilot/` | blind 30-task human hand-check on the pilot set (answers + score) |
+| `logs/` | test logs: `pytest.log`, `verify_evidence.log` (696/696 identical), `docker_clean_clone.log` (fresh clone → Docker build → demo → tests → Studio) |
 
 **Images not committed are reproducible byte-for-byte.** Run `python scripts/verify_evidence.py` to regenerate all four datasets from their seeds (20261206–09) and compare every image hash with these certificates. Last run: 300/300, 60/60, 96/96, 240/240 identical.
 

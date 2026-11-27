@@ -1,0 +1,6 @@
+# scripts/verify_evidence.py, 2026-11-27T14:21Z
+instruments  tasks 300  regenerated 300  identical image hashes 300/300  OK
+healthcare   tasks  60  regenerated  60  identical image hashes 60/60  OK
+wiring       tasks  96  regenerated  96  identical image hashes 96/96  OK
+ablation     tasks 240  regenerated 240  identical image hashes 240/240  OK
+.venv/bin/python scripts/verify_evidence.py  83.42s user 1.14s system 98% cpu 1:25.43 total

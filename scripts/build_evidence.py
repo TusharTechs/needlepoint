@@ -17,9 +17,14 @@ FILES = ["metrics.json", "wiring_metrics.json", "ablation_manifest.json", "ablat
          "faults_report.json", "manifest.jsonl", "rejection_log.jsonl"]
 
 readme = (DST / "README.md").read_text() if (DST / "README.md").exists() else None   # hand-written; keep it
+logs = {p.name: p.read_bytes() for p in (DST / "logs").glob("*")} if (DST / "logs").exists() else {}   # test logs; keep them
 if DST.exists():
     shutil.rmtree(DST)
 DST.mkdir(parents=True)
+if logs:
+    (DST / "logs").mkdir()
+    for name, data in logs.items():
+        (DST / "logs" / name).write_bytes(data)
 shutil.copytree(SRC / "report", DST / "report")
 for s in SETS:
     src, dst = SRC / s, DST / s

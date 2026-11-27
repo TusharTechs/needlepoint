@@ -1,5 +1,7 @@
 # YouTube package: NEEDLEPOINT demo
 
+**Published:** https://youtu.be/3xCQ09cFSQw (title 1, thumbnail A)
+
 ## Title (pick one)
 1. **NEEDLEPOINT: Certified Visual Tasks for AI | Every Answer Proven from the Pixels** ← recommended for the submission
 2. Can AI Read a Gauge or Trace a Wire? A Self-Verifying Benchmark Factory | NEEDLEPOINT

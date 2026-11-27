@@ -2,6 +2,8 @@
 
 # NEEDLEPOINT: a proof-carrying visual task factory for control-cabinet inspection
 
+**▶ Demo video (3 min):** https://youtu.be/3xCQ09cFSQw · **Code and evidence:** https://github.com/TusharTechs/needlepoint
+
 *Innodata AI Hackathon 2026, Track 2 (Visual Task Factory)*
 
 NEEDLEPOINT mass-produces **certified** visual tasks of the kind an inspection robot or field technician meets in front of an industrial control cabinet:

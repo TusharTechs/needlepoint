@@ -45,7 +45,7 @@ NEEDLEPOINT is a factory for certified visual evaluation tasks in industrial con
 ▶ Run it
 needlepoint serve   → Studio + REST API (docs at /docs), fully offline
 needlepoint recipe recipes/final-2026-11.json   → rebuilds the full dataset byte for byte
-Code and evidence: <GitHub repository link>
+Code and evidence: https://github.com/TusharTechs/needlepoint
 
 Built for the Innodata AI Hackathon 2026 (Track 2: Visual Task Factory).
 
@@ -65,4 +65,4 @@ NEEDLEPOINT, Innodata AI Hackathon, Innodata, Hack2skill, visual task factory, A
 - Category: Science & Technology. Language: English (India).
 - Not made for kids. No paid promotion. Comments on.
 - Under the disclosure for altered or synthetic content: the narration is a synthetic voice. Follow YouTube's current prompt; the content is a real product demo, not realistic synthetic people or events.
-- Before posting, replace `<GitHub repository link>` once the repo is public.
+- The repository link above is live (public).

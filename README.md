@@ -56,6 +56,7 @@ A recipe is a versioned JSON spec. The same recipe and generator version give by
 
 ### Docker (what judges run, fully offline)
 ```bash
+git clone https://github.com/TusharTechs/needlepoint && cd needlepoint
 docker build -t needlepoint .
 docker run --rm -v "$PWD/runs:/opt/needlepoint/runs" --entrypoint scripts/demo.sh needlepoint 4242
 ```

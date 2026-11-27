@@ -466,14 +466,14 @@ function renderDiffChips() {
   box.replaceChildren(...fam.difficulties.map((d) => {
     const on = fx.diffs[fx.family].has(d);
     return h("button", {
-      type: "button", class: "chip-toggle", "aria-pressed": String(on), "aria-label": `Difficulty ${d}`,
+      type: "button", class: "chip-toggle", "aria-pressed": String(on), title: `Difficulty ${d}`,
       onclick: (e) => {
         const set = fx.diffs[fx.family];
         if (set.has(d) && set.size === 1) { toast("Keep at least one difficulty"); return; }
         set.has(d) ? set.delete(d) : set.add(d);
         e.currentTarget.setAttribute("aria-pressed", String(set.has(d)));
       },
-    }, h("svg", { class: "tick", viewBox: "0 0 12 12", "aria-hidden": "true", html: '<path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' }), `D${d}`);
+    }, h("svg", { class: "tick", viewBox: "0 0 12 12", "aria-hidden": "true", html: '<path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' }), h("span", { class: "sr-only" }, "Difficulty "), `D${d}`);
   }));
   $("#profile-ctl").hidden = fx.family !== "instruments";
   $("#count-label").textContent = fx.family === "wiring" ? "Tasks per level" : "Tasks";
@@ -560,10 +560,9 @@ function renderGrid() {
     thumb.prepend(img);
     const btn = h("button", {
       type: "button", class: "task-btn", "data-task": t.task_id,
-      "aria-label": `${t.op} task, difficulty ${t.difficulty}${t.twin_id ? ", has an answer-flip twin" : ""}: ${t.question}`,
       onclick: () => { location.hash = `#/task/${encodeURIComponent(t.run_id)}/${encodeURIComponent(t.task_id)}`; },
     }, thumb, h("div", { class: "task-info" },
-      h("div", { class: "task-tags" }, h("span", { class: "op-badge" }, t.op), diffPips(t.difficulty, t.family),
+      h("div", { class: "task-tags" }, h("span", { class: "op-badge" }, t.op), h("span", { class: "sr-only" }, " task. "), diffPips(t.difficulty, t.family),
         t.twin_id ? h("span", { class: "twin-badge", html: `${ICON.twin} twin` }) : null),
       h("p", { class: "task-q" }, t.question),
       h("span", { class: "cert-mark", html: `${ICON.check.replace('class="vi"', 'class="vi" style="width:14px;height:14px"')} Certified` })));
@@ -1202,11 +1201,16 @@ function heatColor(p) {
   const lo = light ? [238, 244, 250] : [20, 33, 58];
   const hi = light ? [8, 85, 112] : [38, 190, 220];
   const t = Math.pow(clamp(p, 0, 1), 1.3);
-  const c = lo.map((v, i) => Math.round(v + (hi[i] - v) * t));
+  let c = lo.map((v, i) => Math.round(v + (hi[i] - v) * t));
   const lum = (rgb) => { const [R, G, B] = rgb.map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * R + 0.7152 * G + 0.0722 * B; };
-  const L = lum(c);
-  const cDark = (L + 0.05) / (lum([4, 18, 26]) + 0.05), cLight = (lum([248, 250, 252]) + 0.05) / (L + 0.05);
-  return { bg: `rgb(${c.join(",")})`, fg: cDark > cLight ? "#04121A" : "#F8FAFC" };
+  const ratio = (rgb, dark) => dark ? (lum(rgb) + 0.05) / 0.05 : 1.05 / (lum(rgb) + 0.05);
+  // WCAG AA (4.5:1) for the value text in every cell: pick black or white text, and if the
+  // mid-scale shade still falls short, nudge the shade toward the text's opposite pole.
+  const useDark = ratio(c, true) >= ratio(c, false);
+  for (let k = 0; k < 40 && ratio(c, useDark) < 4.6; k++) {
+    c = c.map((v) => Math.round(useDark ? v + (255 - v) * 0.06 : v * 0.94));
+  }
+  return { bg: `rgb(${c.join(",")})`, fg: useDark ? "#000000" : "#FFFFFF" };
 }
 
 function opOrder(r) {

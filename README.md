@@ -43,6 +43,8 @@ Studio runs entirely offline and never calls model APIs. It has seven areas:
 | `POST /api/estimate` | evaluation cost for N tasks × models |
 | `GET /api/export/{run}?format=jsonl\|harbor\|bundle` | zip download |
 
+**Accessibility and browsers.** WCAG 2.2 AA target. `python scripts/ui_check.py` runs Chrome, Firefox and WebKit (Safari's engine) at 320, 375 and 1440 px. Latest run: no horizontal overflow, 0 console errors, **0 axe-core violations**, and all key flows passing in all three engines. Details and a VoiceOver protocol are in `docs/ACCESSIBILITY.md`. Fonts are bundled (subsetted DejaVu, 65 KB) so the Studio renders identically everywhere, offline. Studio runs are pruned automatically to the newest 25 (`needlepoint clean` removes them all).
+
 ### Reproducible dataset recipes
 A recipe is a versioned JSON spec. The same recipe and generator version give byte-identical tasks.
 ```bash

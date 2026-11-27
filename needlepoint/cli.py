@@ -137,6 +137,14 @@ def recipe(path: Path = typer.Argument(..., help="recipe JSON (see recipes/)"),
 
 
 @app.command()
+def clean(keep: int = typer.Option(0, help="Studio runs to keep (newest first)")):
+    """Remove generated Studio runs (runs/studio). Evidence and your own run folders are never touched."""
+    from .server import RUNS, prune_runs
+    n = prune_runs(keep)
+    typer.echo(f"removed {n} Studio run(s) from {RUNS}; kept {keep}")
+
+
+@app.command()
 def serve(host: str = "127.0.0.1", port: int = 8000):
     """Start NEEDLEPOINT Studio (web app + REST API; API docs at /docs)."""
     import uvicorn

@@ -38,6 +38,7 @@ STATIC = ROOT / "studio" / "static"
 RUNS = ROOT / "runs" / "studio"
 EVIDENCE = ROOT / "evidence" / "final"
 RUN_ID = re.compile(r"^[a-z0-9-]{4,40}$")
+KEEP_RUNS = 25          # Studio retention: generated runs beyond the newest 25 are pruned automatically
 TASK_ID = re.compile(r"^[a-z0-9-]{4,40}$")
 
 app = FastAPI(
@@ -205,10 +206,22 @@ def generate(req: GenerateRequest):
         log = out / "rejection_log.jsonl"
         rejections = [json.loads(x) for x in log.read_text().splitlines() if x.strip()][:50] if log.exists() else []
     tasks = [_summary(run_id, d) for d in sorted((out / "tasks").iterdir()) if d.is_dir()]
+    prune_runs()
     return {"run_id": run_id, "seed": seed, "family": req.family, "tasks": tasks,
             "metrics": {"accepted": accepted, "candidates": candidates, "seconds": round(time.perf_counter() - t0, 2),
                         "rejections_by_gate": dict(rej)},
             "rejections": rejections}
+
+
+def prune_runs(keep: int = KEEP_RUNS) -> int:
+    """Delete all but the newest `keep` Studio runs. Returns how many were removed."""
+    if not RUNS.exists():
+        return 0
+    runs_ = sorted((d for d in RUNS.iterdir() if d.is_dir() and RUN_ID.match(d.name)),
+                   key=lambda p: p.stat().st_mtime, reverse=True)
+    for d in runs_[keep:]:
+        shutil.rmtree(d, ignore_errors=True)
+    return max(0, len(runs_) - keep)
 
 
 @app.get("/api/runs")

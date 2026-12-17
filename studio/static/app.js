@@ -476,6 +476,7 @@ function renderDiffChips() {
     }, h("svg", { class: "tick", viewBox: "0 0 12 12", "aria-hidden": "true", html: '<path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' }), h("span", { class: "sr-only" }, "Difficulty "), `D${d}`);
   }));
   $("#profile-ctl").hidden = fx.family !== "instruments";
+  $("#wop-ctl").hidden = fx.family !== "wiring";
   $("#count-label").textContent = fx.family === "wiring" ? "Tasks per level" : "Tasks";
 }
 
@@ -571,7 +572,7 @@ function renderGrid() {
 }
 
 function diffPips(d, family) {
-  const max = family === "wiring" ? 6 : 5;
+  const max = family === "wiring" ? 9 : 5;
   return h("span", { class: "diff", title: `Difficulty ${d} of ${max}` }, h("span", { class: "sr-only" }, `Difficulty ${d} of ${max}`),
     h("span", { "aria-hidden": "true", style: "display:inline-flex;gap:2px" }, Array.from({ length: max }, (_, i) => h("i", { class: i < d ? "on" : "" }))),
     h("span", { "aria-hidden": "true" }, ` D${d}`));
@@ -633,7 +634,8 @@ async function generate() {
   const seed = seedRaw === "" ? null : clamp(parseInt(seedRaw, 10) || 0, 0, 999999999);
   const difficulty = [...fx.diffs[fam]].filter((d) => famMeta.difficulties.includes(d)).sort((a, b) => a - b);
   // the API takes n as total for instruments, per level for wiring (it divides n by #levels)
-  const body = { family: fam, n: fam === "wiring" ? clamp(n * difficulty.length, 1, 48) : n, seed, difficulty, profile: $("#profile").value };
+  const body = { family: fam, n: fam === "wiring" ? clamp(n * difficulty.length, 1, 48) : n, seed, difficulty, profile: $("#profile").value,
+    ...(fam === "wiring" ? { wiring_op: $("#wiring-op").value } : {}) };
   const btn = $("#gen-btn");
   const status = $("#gen-status");
   generating = true;
@@ -900,6 +902,7 @@ function formatAnswer(a) {
   if (!a) return "";
   if (a.answer_type === "number") return `${fmtNum(a.answer, a.tolerance)}${a.unit ? ` ${a.unit}` : ""}${a.tolerance ? ` ± ${fmtNum(a.tolerance)}` : ""}`;
   if (a.answer_type === "int" && a.tolerance) return `${a.answer} ± ${a.tolerance}`;
+  if (a.answer_type === "mapping") return Object.entries(a.answer).map(([l, r]) => `${l}→${r}`).join(", ");
   return String(a.answer);
 }
 

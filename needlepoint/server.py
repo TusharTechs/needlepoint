@@ -57,6 +57,7 @@ class GenerateRequest(BaseModel):
     seed: Optional[int] = Field(None, description="omit for a random seed")
     difficulty: list[int] = Field(default_factory=lambda: [1, 2, 3])
     profile: Literal["industrial", "healthcare"] = "industrial"
+    wiring_op: Literal["TRACE", "MAP"] = Field("TRACE", description="wiring: TRACE one wire, or MAP several wires (partial credit)")
 
 
 class FaultRequest(BaseModel):
@@ -161,7 +162,7 @@ def meta():
         "version": __version__,
         "families": {"instruments": {"difficulties": [1, 2, 3, 4, 5], "profiles": ["industrial", "healthcare"],
                                      "ops": ["READ", "THRESH", "COMPARE", "DIFF", "COUNT_ALARM", "SCALE", "BIND", "ABSTAIN"]},
-                     "wiring": {"difficulties": [1, 2, 3, 4, 5, 6], "ops": ["TRACE"]}},
+                     "wiring": {"difficulties": [1, 2, 3, 4, 5, 6, 7, 8, 9], "ops": ["TRACE", "MAP"]}},
         "gates": [{"id": "G0_determinism", "label": "Deterministic re-render"},
                   {"id": "G1_glyphs", "label": "Glyph coverage"},
                   {"id": "G2_legibility", "label": "Legibility"},
@@ -190,8 +191,9 @@ def generate(req: GenerateRequest):
     out = RUNS / run_id
     t0 = time.perf_counter()
     if req.family == "wiring":
-        levels = tuple(sorted({d for d in req.difficulty if 1 <= d <= 6})) or (1, 2, 3)
-        m = wiring.generate(out, per_level=max(1, req.n // len(levels)), levels=levels, seed=seed, log=lambda *_: None)
+        levels = tuple(sorted({d for d in req.difficulty if 1 <= d <= 9})) or (1, 2, 3)
+        m = wiring.generate(out, per_level=max(1, req.n // len(levels)), levels=levels, seed=seed, log=lambda *_: None,
+                            op=req.wiring_op)
         rej = Counter()
         for v in m.values():
             rej.update(v["rejections"])
@@ -270,7 +272,15 @@ def task_proof(run_id: str, task_id: str):
     ans = json.loads((d / "answer.json").read_text())
     img = Image.open(d / "image.png").convert("RGB")
     shapes, verdicts = [], []
-    if c.get("family") == "wiring":
+    if c.get("family") == "wiring" and c.get("op") == "MAP":
+        tr = wiring.trace(img, partial=True)
+        for q, want in ans["answer"].items():
+            got = tr.get("mapping", {}).get(q)
+            if got:
+                shapes.append({"type": "polyline", "points": tr["paths"][q], "role": "trace"})
+            verdicts.append({"target": q, "decoded": got, "expected": want, "agree": got == want,
+                             **({} if got else {"note": "wire lost"})})
+    elif c.get("family") == "wiring":
         tr = wiring.trace(img)
         q = f"L{c['spec']['query'] + 1}"
         if tr.get("ok"):

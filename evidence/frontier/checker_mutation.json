@@ -1,0 +1,31 @@
+{
+  "map": {
+    "n_checks": 660,
+    "all_ok": true,
+    "failures": [],
+    "by_case": {
+      "all_shifted:ok": 60,
+      "as_json_string:ok": 60,
+      "correct:ok": 60,
+      "empty_object:ok": 60,
+      "half_missing:ok": 60,
+      "list_in_order:ok": 60,
+      "lowercase:ok": 60,
+      "missing:ok": 60,
+      "one_wire_wrong:ok": 60,
+      "pairs_as_text:ok": 60,
+      "two_swapped:ok": 60
+    }
+  },
+  "trace": {
+    "n_checks": 144,
+    "all_ok": true,
+    "failures": [],
+    "by_case": {
+      "correct:ok": 36,
+      "lowercase:ok": 36,
+      "missing:ok": 36,
+      "other_tag:ok": 36
+    }
+  }
+}

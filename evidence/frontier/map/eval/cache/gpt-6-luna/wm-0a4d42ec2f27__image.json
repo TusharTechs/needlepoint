@@ -1,0 +1,23 @@
+{
+  "task_id": "wm-0a4d42ec2f27",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":{\"L1\":\"R1\",\"L3\":\"R2\",\"L5\":\"R5\",\"L6\":\"R6\",\"L7\":\"R7\",\"L12\":\"R12\"},\"confidence\":0.17}",
+  "answer": {
+    "L1": "R1",
+    "L3": "R2",
+    "L5": "R5",
+    "L6": "R6",
+    "L7": "R7",
+    "L12": "R12"
+  },
+  "confidence": 0.17,
+  "parsed": true,
+  "input_tokens": 1105,
+  "output_tokens": 1365,
+  "cost_usd": 0.000793,
+  "latency_s": 16.18,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

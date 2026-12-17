@@ -1,0 +1,25 @@
+{
+  "task_id": "wm-4030aca92167",
+  "model": "gpt-6-luna",
+  "mode": "image",
+  "raw": "{\"answer\":{\"L1\":\"cannot determine\",\"L2\":\"cannot determine\",\"L9\":\"cannot determine\",\"L10\":\"cannot determine\",\"L11\":\"cannot determine\",\"L14\":\"cannot determine\",\"L15\":\"cannot determine\",\"L16\":\"cannot determine\"},\"confidence\":0.19}",
+  "answer": {
+    "L1": "cannot determine",
+    "L2": "cannot determine",
+    "L9": "cannot determine",
+    "L10": "cannot determine",
+    "L11": "cannot determine",
+    "L14": "cannot determine",
+    "L15": "cannot determine",
+    "L16": "cannot determine"
+  },
+  "confidence": 0.19,
+  "parsed": true,
+  "input_tokens": 1111,
+  "output_tokens": 1090,
+  "cost_usd": 0.000656,
+  "latency_s": 11.75,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

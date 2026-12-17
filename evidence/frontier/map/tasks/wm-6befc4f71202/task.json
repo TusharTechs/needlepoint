@@ -1,0 +1,7 @@
+{
+  "task_id": "wm-6befc4f71202",
+  "image": "image.png",
+  "question": "Follow the wires that start at left terminals L3, L5, L6, L9, L11, L12, L13. For each of these left terminals, give the right terminal where its wire ends. Answer with a JSON object mapping each left label to a right label, in the form {\"L1\": \"R<number>\", ...}.",
+  "answer_type": "mapping",
+  "unit": ""
+}

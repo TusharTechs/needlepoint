@@ -1,0 +1,32 @@
+{
+  "7": {
+    "n_wires": 16,
+    "cols": 22,
+    "jump": 1,
+    "accepted": 12,
+    "rejected": 10,
+    "rejections": {
+      "W2_image_tracer": 10
+    }
+  },
+  "8": {
+    "n_wires": 18,
+    "cols": 26,
+    "jump": 1,
+    "accepted": 12,
+    "rejected": 23,
+    "rejections": {
+      "W2_image_tracer": 23
+    }
+  },
+  "9": {
+    "n_wires": 20,
+    "cols": 30,
+    "jump": 1,
+    "accepted": 12,
+    "rejected": 33,
+    "rejections": {
+      "W2_image_tracer": 33
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "5": {
+    "n_wires": 12,
+    "cols": 14,
+    "jump": 1,
+    "accepted": 12,
+    "rejected": 0,
+    "rejections": {}
+  },
+  "6": {
+    "n_wires": 14,
+    "cols": 18,
+    "jump": 1,
+    "accepted": 12,
+    "rejected": 0,
+    "rejections": {}
+  },
+  "7": {
+    "n_wires": 16,
+    "cols": 22,
+    "jump": 1,
+    "accepted": 12,
+    "rejected": 3,
+    "rejections": {
+      "W2_image_tracer": 3
+    }
+  },
+  "8": {
+    "n_wires": 18,
+    "cols": 26,
+    "jump": 1,
+    "accepted": 12,
+    "rejected": 51,
+    "rejections": {
+      "W2_image_tracer": 51
+    }
+  },
+  "9": {
+    "n_wires": 20,
+    "cols": 30,
+    "jump": 1,
+    "accepted": 12,
+    "rejected": 42,
+    "rejections": {
+      "W2_image_tracer": 42
+    }
+  }
+}

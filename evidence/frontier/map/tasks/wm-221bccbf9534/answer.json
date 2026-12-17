@@ -1,0 +1,13 @@
+{
+  "answer": {
+    "L2": "R8",
+    "L3": "R2",
+    "L7": "R1",
+    "L8": "R6",
+    "L9": "R10",
+    "L12": "R11"
+  },
+  "answer_type": "mapping",
+  "tolerance": 0.0,
+  "unit": ""
+}

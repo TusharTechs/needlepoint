@@ -1,0 +1,25 @@
+{
+  "task_id": "wm-eb65badedcb4",
+  "model": "gpt-6.2-astra",
+  "mode": "image",
+  "raw": "{\"answer\":{\"L1\":\"R3\",\"L3\":\"R1\",\"L4\":\"R5\",\"L10\":\"R10\",\"L11\":\"R9\",\"L12\":\"R16\",\"L13\":\"R12\",\"L16\":\"R15\"},\"confidence\":0.98}",
+  "answer": {
+    "L1": "R3",
+    "L3": "R1",
+    "L4": "R5",
+    "L10": "R10",
+    "L11": "R9",
+    "L12": "R16",
+    "L13": "R12",
+    "L16": "R15"
+  },
+  "confidence": 0.98,
+  "parsed": true,
+  "input_tokens": 1111,
+  "output_tokens": 643,
+  "cost_usd": 0.034608,
+  "latency_s": 9.83,
+  "stop": "completed",
+  "error": null,
+  "prompt_version": "v2"
+}

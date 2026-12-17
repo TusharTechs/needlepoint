@@ -6,7 +6,7 @@ This document covers what the participant guide asks for under validation eviden
 
 | Check | Result | Log |
 |---|---|---|
-| Unit tests (determinism, decoders, OCR, gates, checker/score agreement, REST API) | **13/13 pass** (macOS, and inside the Docker image) | [`evidence/final/logs/pytest.log`](../evidence/final/logs/pytest.log) |
+| Unit tests (determinism, decoders, OCR, gates, checker/score agreement, REST API, partial-credit scoring, MAP certification) | **17/17 pass** (macOS, and inside the Docker image) | [`evidence/final/logs/pytest.log`](../evidence/final/logs/pytest.log) |
 | Byte-for-byte reproducibility of all evidence images from their seeds | **696/696 SHA-256 identical** (300 + 60 + 96 + 240) | [`evidence/final/logs/verify_evidence.log`](../evidence/final/logs/verify_evidence.log) |
 | Judge path: fresh `git clone` → `docker build` → offline demo → pytest → Studio | **all pass**; build 38 s, demo 36 s | [`evidence/final/logs/docker_clean_clone.log`](../evidence/final/logs/docker_clean_clone.log) |
 | Harbor 0.25 validation matrix (`harbor run -a nop` / `-a oracle`) on 12 randomly sampled tasks, all three sets | **24/24**: nop 0.0, oracle 1.0 | [`evidence/final/harbor_validation/results.tsv`](../evidence/final/harbor_validation/results.tsv) and the 12 packages beside it |
@@ -34,6 +34,8 @@ docker build -t needlepoint . && docker run --rm --entrypoint scripts/demo.sh ne
 
 **Checker mutation tests (does the grader reject wrong answers?).** The real Harbor `tests/check.py` runs against correct, within-tolerance, one-tick-off, scale-slipped, sign-flipped, wrong-tag, hallucinated-reading and missing answers. **282/282 behave as expected.**
 
+**Partial-credit checker (frontier set).** The same checker runs against 11 cases per MAP task: correct, missing, one wire wrong, two wires swapped, every wire shifted by one terminal, half the wires missing, empty object, JSON-as-string, lowercase labels, a list in the asked order, and pairs written as text. TRACE tasks at levels 7–9 get the original cases. **804/804 behave as expected** (660 MAP + 144 TRACE; [`evidence/frontier/checker_mutation.json`](../evidence/frontier/checker_mutation.json)). The first run of these tests found a real bug (fix 9 below).
+
 **Cost of strictness.** 17% of clean candidates are rejected in the final configuration (n = 400). Most are camera-degraded hard panels the decoder declines to certify. They are discarded, never shipped, and the yield loss is reported rather than hidden.
 
 ## 3. Execution metrics
@@ -41,7 +43,7 @@ docker build -t needlepoint . && docker run --rm --entrypoint scripts/demo.sh ne
 | Metric | Value | Source |
 |---|---|---|
 | Throughput (one CPU core, no API) | 7.5–37 certified tasks/s depending on profile | [`report.md`](../evidence/final/report/report.md#factory), `*/metrics.json` |
-| Acceptance rate | instruments 82%, healthcare profile 94%, wiring 73–100% per level | `*/rejection_log.jsonl` |
+| Acceptance rate | instruments 82%, healthcare profile 94%, wiring 73–100% per level (levels 1–6); frontier wiring 27–55% (TRACE 7–9) and 19–100% (MAP 5–9) | `*/rejection_log.jsonl`, [`evidence/frontier/REPORT.md`](../evidence/frontier/REPORT.md) |
 | Rejections by gate (final set) | G4 decoder 62, W2 tracer 10, G5 margin 7, G7 duplicate 1 | [`report_assets/funnel.png`](../evidence/final/report/report_assets/funnel.png) |
 | Variation | 207 distinct structural signatures in 300 tasks; normalised entropy 0.971; 0 true duplicates | `instruments/ledger.json` |
 | Answer balance | χ² p = 0.26–1.0 against uniform, per answer group | `*/ledger.json` |
@@ -62,6 +64,9 @@ docker build -t needlepoint . && docker run --rm --entrypoint scripts/demo.sh ne
 | [`w-05c64c71c811`](../evidence/final/wiring/tasks/w-05c64c71c811) | TRACE, 12 wires, 14 stages, 8 crossings on the wire | R9 | astra: R12 · opus: R11 | Both frontier models lost the wire |
 | [`w-1e3aa91bce84`](../evidence/final/wiring/tasks/w-1e3aa91bce84) | TRACE, 12 wires, 14 stages | R11 | astra: R9 · opus: R7 | Both frontier models lost the wire |
 | [`w-b45e8ef097e5`](../evidence/final/wiring/tasks/w-b45e8ef097e5) | TRACE, 8 wires, 8 stages | R1 | astra: R1 ✓ · opus: R7 | Opus fails even at a mid level |
+| [`wm-72adb38fd73c`](../evidence/frontier/map/tasks/wm-72adb38fd73c) | MAP, 18 wires, 8 asked | L1→R1, L10→R12, … | astra: 2 of 8 wires correct | The strongest model's worst diagram: it lost 6 of 8 wires (partial credit 0.25) |
+| [`wm-1c6d316e2575`](../evidence/frontier/map/tasks/wm-1c6d316e2575) | MAP, 18 wires, 8 asked | L14→R13 | astra: L14→R16, the other 7 correct | Typical frontier miss: one wire of eight, scored 0.875 instead of 0 |
+| [`wm-3a124b52da68`](../evidence/frontier/map/tasks/wm-3a124b52da68) | MAP, 18 wires, 8 asked | L6→R5 | astra: L6→R6 | Off by one terminal; 10 of astra's 12 MAP misses are a single wire |
 
 **Factory failures we found and fixed** are listed in section 5. Every one is now blocked by a gate or a test.
 
@@ -79,6 +84,8 @@ The guide says automated reliability comes before manual corrections. **No shipp
 | 6 | Code review of question templates | An example in the wiring question ("e.g. R3") could coincide with the answer | Question reworded so no example terminal appears in any question |
 | 7 | **Blind human audit** (30 tasks, human 27/30) | A red liquid fill was read as an alarm zone. Claude Opus 5.5 made the same mistake | Red reserved for alarm meaning; new gate **G8 reserved red** |
 | 8 | Decoder and OCR edge cases | Minus sign missed at 16 px; outlier label fits; panel background counted as ink on linear gauges; a fill crash at scale minimum; 7-segment decimal-point merge | Decoder fixes; all three decoders re-verified at 100% within tolerance on 200 samples each; decoder tests in `tests/test_factory.py` |
+
+| 9 | **Checker mutation tests** (new partial-credit cases) | A list answer was matched to L1, L2, L3… although MAP asks for a subset such as L3, L5, L12; a correct list scored 0 | The scorer matches a list to the asked terminals in the order the question lists them; the same scorer source is inlined into the Harbor checker |
 
 Each fix is described with before/after numbers in the run history of the evidence report and in the commit history.
 

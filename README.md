@@ -42,6 +42,7 @@ Then it measures **where each multimodal model succeeds or fails, and why**.
 | **Run it** (one Docker command, offline, no keys) | [Quick start](#quick-start) |
 | 🟢 **Live Studio** (no install; first load can take about a minute if it's asleep) | https://huggingface.co/spaces/TechTush/needlepoint · direct app: https://techtush-needlepoint.hf.space |
 | **Findings**: 456 certified tasks × 5 models | [Results](#results-at-a-glance) · full report: [`report.md`](evidence/final/report/report.md) (self-contained [`report.html`](evidence/final/report/report.html) to download) |
+| **Harder tasks and partial credit**: wiring levels 7–9, multi-wire MAP tasks | [Harder tasks](#harder-tasks-and-partial-credit-added-for-the-finale) · [`evidence/frontier/REPORT.md`](evidence/frontier/REPORT.md) |
 | **Technical explanation**: design decisions, assumptions, reused components, model choices, variation strategy | [`docs/TECHNICAL.md`](docs/TECHNICAL.md) |
 | **Validation evidence**: test logs, metrics, failure cases, manual fixes, mutation testing | [`docs/VALIDATION.md`](docs/VALIDATION.md) · logs in [`evidence/final/logs/`](evidence/final/logs) |
 | **Sample outputs**: every task, answer key, certificate and model response | [`evidence/final/`](evidence/final) |
@@ -70,6 +71,24 @@ Frozen evaluation (27 Nov 2026): 456 certified tasks, 5 models from 3 vendors.
   - Harbor nop/oracle matrix: **24/24**;
   - reproducibility from seeds: **696/696** byte-identical images;
   - one blind human audit, whose finding became gate G8.
+
+## Harder tasks and partial credit (added for the finale)
+
+Frontier models score 96–100% on most single-answer tasks, so the factory now generates harder certified wiring tasks:
+- **Levels 7–9:** 16, 18 and 20 wires, with 22–30 shuffle stages. They pass the same W1 and W2 gates as levels 1–6.
+- **MAP tasks:** one question asks for several wires (6–8 per task). The score is **partial credit**, the share of asked wires traced correctly, so one slip doesn't zero a mostly right answer. A wire is only asked if the image-only tracer has proved it. Valid alternative answer forms are accepted: case, spacing, hyphens, a list in the asked order, or pairs written as text.
+
+| Frontier set (certified) | GPT-6.2-astra | GPT-6 Luna |
+|---|---|---|
+| TRACE, levels 7–9 (36 tasks) | 34/36 (94%) | 7/36 (19%) |
+| MAP, levels 5–9 (60 tasks): every asked wire correct | **48/60 (80%)** | 0/60 |
+| MAP, levels 5–9: partial credit (share of wires correct) | 96% | 5% |
+
+- **Several wires at once is harder than one wire, even for the strongest model.** astra's all-correct rate falls from 94% to 80%, but per wire it is still 96%: its misses are usually a single wire per diagram. Only partial credit shows this.
+- **Weaker models refuse.** GPT-6 Luna answers "cannot determine" for every asked wire on 47 of the 60 MAP diagrams, even though each asked wire is proven traceable.
+- **Cost of difficulty:** gate acceptance falls to 19–34% at levels 8–9. The generator stays fast at about 0.1 s per candidate.
+
+Full tables, confidence intervals and gate acceptance: [`evidence/frontier/REPORT.md`](evidence/frontier/REPORT.md). Every task, answer key, certificate and model response is in [`evidence/frontier/`](evidence/frontier). Regenerate with `needlepoint generate --family wiring --wiring-op MAP --levels 5,6,7,8,9 --n 12 --seed 109 --out <dir>`.
 
 ## Why NEEDLEPOINT stands out
 
@@ -204,7 +223,7 @@ Studio runs entirely offline and never calls model APIs.
 | Family | Operations | Difficulty knobs |
 |---|---|---|
 | Instruments | READ, THRESH (alarm band / printed limit), COMPARE, DIFF, COUNT_ALARM, SCALE (printed multiplier), BIND (look-alike gauges), ABSTAIN (indicator missing → "cannot determine") | instruments per panel 1–6, sweep 180–300°, minor-tick density, labels on every/alternate major, camera degradation (blur, noise, JPEG, uneven light) |
-| Wiring | TRACE (which right terminal does wire L*k* reach?) | wires 4–14, shuffle stages 3–18, jump length 1–7 slots |
+| Wiring | TRACE (which right terminal does wire L*k* reach?), MAP (where do several wires end? partial credit) | wires 4–20 (levels 1–9), shuffle stages 3–30, jump length 1–7 slots, wires asked per MAP task |
 
 **Answer balancing.** Every possible answer is kept equally frequent within its group: yes/no, the correct option's position in COMPARE, the sign of DIFF, count-in-alarm per panel size, and the scale quartile of readings. Measured χ² p-values against uniform on the frozen set are 0.26–1.0.
 
@@ -223,11 +242,11 @@ Studio runs entirely offline and never calls model APIs.
 | G7 duplicates | structural signature + perceptual hash | — |
 | G8 reserved red | no needle, fill or digit colour can be confused with the alarm band (added after the human audit) | — |
 | W1 crossing angle | every wire crossing ≥ 22° (no tangent-like ambiguity) | — |
-| **W2 image-only tracer** | a pixel tracer follows the queried wire through crossings and must land on the answer | **yes** |
+| **W2 image-only tracer** | a pixel tracer follows the queried wire through crossings and must land on the answer; for MAP, every asked wire must be reproduced | **yes** |
 
 ### Verifying the verifiers
 - **Gate fault injection** (`needlepoint faults`) plants six defect classes: occluded needle, illegible labels, near-threshold reading, wrong answer key, answer leaked in question, missing glyph. On the final configuration recall is **100% for every class (n = 100 each), each caught by its intended gate**. 17% of clean candidates are also rejected (mostly camera-degraded hard panels the decoder won't certify). They're discarded, never shipped.
-- **Checker mutation tests** run the real Harbor `tests/check.py` against correct, within-tolerance, one-tick-off, scale-slipped, flipped, wrong-tag, hallucinated and missing answers. **282/282 behave as expected.**
+- **Checker mutation tests** run the real Harbor `tests/check.py` against correct, within-tolerance, one-tick-off, scale-slipped, flipped, wrong-tag, hallucinated and missing answers. **282/282 behave as expected.** For the frontier set, a further **804/804** cover partial credit: one wire wrong, two swapped, all shifted, half missing, and alternative answer forms.
 - **Harbor matrix:** nop **0.0** and oracle **1.0** for every answer type and both families, with Harbor 0.25 in separate-verifier mode (12 random tasks, 24/24).
 - **Blind human audit:** the human scored 27/30. The audit found one real generator defect (a red liquid fill read as an alarm zone, which Claude Opus 5.5 also misread). It is now gate G8.
 
@@ -256,7 +275,7 @@ Every task's JSON and every model response is in [`evidence/final/`](evidence/fi
 ## Known limitations
 - **Synthetic-to-real gap.** Renders are schematic; results describe these task families, not photographs of real equipment.
 - **Decoder independence is partial.** Decoders read only pixels and layout boxes, but share the developer's understanding of what an instrument means. The blind human audit is the third, independent check.
-- **Yield loss.** The decoders and tracer reject some valid tasks, which slightly biases certified sets toward decoder-friendly layouts.
+- **Yield loss.** The decoders and tracer reject some valid tasks, which slightly biases certified sets toward decoder-friendly layouts. At wiring levels 8–9 only 19–34% of candidates pass, so certified hard diagrams may be somewhat easier than uncertified ones. MAP only asks about wires the tracer proved, for the same reason.
 - **Small cells (n = 8–30).** Read per-cell differences together with their confidence intervals.
 - All tags and devices are fictional. No personal data is used anywhere.
 
@@ -268,7 +287,7 @@ Every task's JSON and every model response is in [`evidence/final/`](evidence/fi
 |---|---|---|
 | Runnable source code with setup and execution instructions | [Quick start](#quick-start) | Fresh clone → Docker build → demo → tests → Studio: [`docker_clean_clone.log`](evidence/final/logs/docker_clean_clone.log) |
 | Sample outputs: generated tasks and model evaluation findings | [`evidence/final/`](evidence/final), [findings](#detailed-findings), [`report.md`](evidence/final/report/report.md) | 696/696 images regenerate byte-for-byte: [`verify_evidence.log`](evidence/final/logs/verify_evidence.log) |
-| Validation evidence: test logs, metrics, failure cases, manual fixes, mutation testing | [`docs/VALIDATION.md`](docs/VALIDATION.md) | Fault recall 100%; mutation tests 282/282; Harbor 24/24; [`pytest.log`](evidence/final/logs/pytest.log) |
+| Validation evidence: test logs, metrics, failure cases, manual fixes, mutation testing | [`docs/VALIDATION.md`](docs/VALIDATION.md) | Fault recall 100%; mutation tests 282/282 (+ 804/804 partial-credit); Harbor 24/24; [`pytest.log`](evidence/final/logs/pytest.log) |
 | Technical explanation: design, assumptions, reused components, model choices, variation | [`docs/TECHNICAL.md`](docs/TECHNICAL.md) | One section per topic |
 | Walkthrough demo | https://youtu.be/3xCQ09cFSQw | Recorded from the real Studio and CLI |
 | Implementation & repeatability in Docker | `Dockerfile` (pinned base image digest) | Offline; same seed gives identical images across machines |

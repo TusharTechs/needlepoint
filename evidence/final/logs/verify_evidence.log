@@ -1,4 +1,4 @@
-# scripts/verify_evidence.py, 2026-11-27T14:21Z
+# scripts/verify_evidence.py, 2026-12-17T12:05Z (re-run after adding wiring levels 7-9 and MAP; existing sets unchanged)
 instruments  tasks 300  regenerated 300  identical image hashes 300/300  OK
 healthcare   tasks  60  regenerated  60  identical image hashes 60/60  OK
 wiring       tasks  96  regenerated  96  identical image hashes 96/96  OK

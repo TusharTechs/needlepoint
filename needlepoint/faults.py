@@ -151,6 +151,18 @@ def checker_mutation_suite(run_dir: Path, limit: int = 60) -> dict:
             cases += [("other_tag", "XX-000", 0.0), ("lowercase", str(a).lower(), 1.0)]
         elif t == "abstain":
             cases += [("hallucinated_number", 42.0, 0.0), ("phrased", "It cannot be determined", 1.0)]
+        elif t == "mapping":
+            ks = list(a)
+            n = len(ks)
+            one_wrong = {**a, ks[0]: a[ks[1]]}                         # one wire sent to a wrong terminal
+            swapped = {**a, ks[0]: a[ks[1]], ks[1]: a[ks[0]]}          # two wires exchanged
+            shifted = {k: a[ks[(i + 1) % n]] for i, k in enumerate(ks)}  # every wire off by one terminal
+            cases += [("one_wire_wrong", one_wrong, round((n - 1) / n, 6)), ("two_swapped", swapped, round((n - 2) / n, 6)),
+                      ("all_shifted", shifted, 0.0), ("half_missing", {k: a[k] for k in ks[: n // 2]}, round((n // 2) / n, 6)),
+                      ("empty_object", {}, 0.0), ("as_json_string", json.dumps(a), 1.0),
+                      ("lowercase", {k.lower(): v.lower() for k, v in a.items()}, 1.0),
+                      ("list_in_order", [a[k] for k in ks], 1.0),
+                      ("pairs_as_text", ", ".join(f"{k} -> {v}" for k, v in a.items()), 1.0)]
         for name, ans, want in cases:
             got = _run_checker(exp, ans)
             rows.append({"task": d.name, "type": t, "case": name, "expected_reward": want, "reward": got, "ok": got == want})

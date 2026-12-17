@@ -14,6 +14,8 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
+from .mapscore import map_score
+
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / ".cache" / "budget_ledger.json"
 
@@ -43,6 +45,7 @@ FMT = {
     "yesno": 'The answer must be "yes" or "no".',
     "tag": "The answer must be the instrument tag exactly as printed.",
     "abstain": "The answer must be a plain number (no units).",
+    "mapping": 'The answer must be a JSON object mapping every left terminal to its right terminal, e.g. {"L1": "R<number>", "L2": "R<number>"}.',
 }
 
 _lock = threading.Lock()
@@ -136,15 +139,23 @@ ADAPTERS = {"anthropic": _anthropic, "openai": _openai, "gemini": _gemini}
 
 # ----------------------------------------------------------------------------- parsing / scoring
 def parse(text: str):
-    m = re.findall(r"\{[^{}]*\}", text or "", flags=re.S)
-    for blob in reversed(m):
+    """Last JSON object in the reply that has an "answer" key. Objects may be nested
+    (a MAP answer is itself an object), so decode from every "{" rather than regex-match."""
+    text = text or ""
+    dec = json.JSONDecoder()
+    found = None
+    for i, ch in enumerate(text):
+        if ch != "{":
+            continue
         try:
-            d = json.loads(blob)
-            if "answer" in d:
-                return d.get("answer"), d.get("confidence"), True
+            d, _ = dec.raw_decode(text, i)
         except json.JSONDecodeError:
             continue
-    return (text or "").strip()[:80], None, False
+        if isinstance(d, dict) and "answer" in d:
+            found = d
+    if found is not None:
+        return found.get("answer"), found.get("confidence"), True
+    return text.strip()[:80], None, False
 
 
 def _num(x):
@@ -168,6 +179,8 @@ def score(expected: dict, got) -> float:
         return 0.0
     if t == "abstain":
         return 1.0 if is_abstention(got) else 0.0
+    if t == "mapping":
+        return map_score(a, got)          # partial credit: share of wires traced correctly
     if t in ("number", "int"):
         g = _num(got)
         return 1.0 if g is not None and abs(g - float(a)) <= float(expected["tolerance"]) + 1e-9 else 0.0

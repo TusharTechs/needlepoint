@@ -9,12 +9,18 @@ Validity:
   W2 image-only tracer     a pixel tracer (momentum through crossings) must reproduce the answer
   W3 legibility            terminal labels >= 11 px, high contrast (fixed design)
   W4 leak                  the answer label is not in the question
+
+Two question types share one diagram generator:
+  TRACE  follow one wire (single answer, all-or-nothing)
+  MAP    give the end terminal of every wire (multi-part answer, partial credit = share of wires
+         traced correctly). W2 then requires the pixel tracer to reproduce the *whole* mapping.
 """
 from __future__ import annotations
 
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 
 import numpy as np
@@ -30,7 +36,8 @@ DOT = (200, 170, 60)
 INK = (30, 30, 30)
 MIN_CROSS_DEG = 22.0
 VERSION = "0.2.0"
-LADDER = {1: (4, 3), 2: (6, 5), 3: (8, 8), 4: (10, 11), 5: (12, 14), 6: (14, 18)}
+LADDER = {1: (4, 3), 2: (6, 5), 3: (8, 8), 4: (10, 11), 5: (12, 14), 6: (14, 18),
+          7: (16, 22), 8: (18, 26), 9: (20, 30)}   # 7-9: frontier levels (added for the finale)
 
 
 def sample(seed: int, n: int, cols: int, jump: int = 1) -> dict:
@@ -81,6 +88,31 @@ def answer(spec: dict) -> str:
     return f"R{spec['slots'][-1][spec['query']] + 1}"
 
 
+MAP_PARTS = 8          # wires asked per MAP task (half the wires on smaller diagrams)
+
+
+def answer_map(spec: dict, parts: list[int] | None = None) -> dict:
+    idx = range(spec["n"]) if parts is None else parts
+    return {f"L{i + 1}": f"R{spec['slots'][-1][i] + 1}" for i in idx}
+
+
+def question_map(spec: dict, parts: list[int]) -> str:
+    labels = ", ".join(f"L{i + 1}" for i in parts)
+    return (f"Follow the wires that start at left terminals {labels}. "
+            "For each of these left terminals, give the right terminal where its wire ends. "
+            'Answer with a JSON object mapping each left label to a right label, in the form {"L1": "R<number>", ...}.')
+
+
+def pick_parts(spec: dict, proven: list[int]) -> list[int] | None:
+    """Choose which wires a MAP task asks about: only wires the pixel tracer proved, MAP_PARTS of
+    them (all wires if the diagram is small). Seeded by the spec, so generation stays reproducible."""
+    k = min(MAP_PARTS, max(2, spec["n"] // 2))
+    if len(proven) < k:
+        return None
+    rng = np.random.default_rng(spec["seed"] + 1)
+    return sorted(int(i) for i in rng.choice(proven, size=k, replace=False))
+
+
 def question(spec: dict) -> str:
     return (f"Follow the wire that starts at terminal L{spec['query'] + 1}. "
             "At which right-side terminal does it end? Answer with that terminal's label.")
@@ -120,10 +152,11 @@ def min_crossing_angle(spec: dict) -> float:
     return best
 
 
-def trace(img: Image.Image) -> dict:
+def trace(img: Image.Image, partial: bool = False) -> dict:
     """Image-only tracer. Finds terminal dots, then follows each wire column by column. On clean
     stretches it locks onto the nearest stroke; where strokes merge (a crossing) it coasts on
-    the incoming slope until they separate."""
+    the incoming slope until they separate. With partial=True a lost wire is recorded as None
+    instead of aborting the whole trace (used by MAP, which only asks about proven wires)."""
     a = np.asarray(img).astype(np.int16)
     ink = a.max(axis=2) < 90
     dot = (np.abs(a - np.array(DOT)).sum(axis=2) < 60)
@@ -168,30 +201,49 @@ def trace(img: Image.Image) -> dict:
             y = ny
         rj = int(np.argmin([abs(y - r) for r in right]))
         if abs(y - right[rj]) > 0.4 * gap:
-            return {"ok": False, "reason": f"L{li + 1} lost"}
+            if not partial:
+                return {"ok": False, "reason": f"L{li + 1} lost"}
+            mapping[f"L{li + 1}"] = None
+            paths[f"L{li + 1}"] = path
+            continue
         mapping[f"L{li + 1}"] = f"R{rj + 1}"
         paths[f"L{li + 1}"] = path
     return {"ok": True, "mapping": mapping, "paths": paths}
 
 
-def gates(spec: dict, img) -> dict:
+def gates(spec: dict, img, op: str = "TRACE") -> dict:
     res = {}
     ang = min_crossing_angle(spec)
     res["W1_crossing_angle"] = (ang >= MIN_CROSS_DEG, f"min crossing {ang:.1f} deg")
-    tr = trace(img)
-    want = answer(spec)
-    got = tr.get("mapping", {}).get(f"L{spec['query'] + 1}")
-    res["W2_image_tracer"] = (tr["ok"] and got == want, f"tracer {got} vs {want}" if tr["ok"] else tr["reason"])
-    res["W3_legibility"] = (True, "labels 16px bold, contrast > 10:1 (fixed design)")
-    res["W4_leak"] = (want not in question(spec), "no leak")
+    tr = trace(img, partial=(op == "MAP"))
+    full = tr.get("mapping") == answer_map(spec) if tr["ok"] else False
+    parts = None
+    if op == "MAP":
+        truth = answer_map(spec)
+        proven = [i for i in range(spec["n"]) if tr.get("mapping", {}).get(f"L{i + 1}") == truth[f"L{i + 1}"]]
+        parts = pick_parts(spec, proven)
+        res["W2_image_tracer"] = (parts is not None, f"tracer proves {len(proven)}/{spec['n']} wires; "
+                                  f"{'asking ' + str(len(parts)) if parts else 'too few to ask ' + str(min(MAP_PARTS, max(2, spec['n'] // 2)))}")
+        res["W3_legibility"] = (True, "labels 16px bold, contrast > 10:1 (fixed design)")
+        res["W4_leak"] = (parts is None or re.search(r"R\d", question_map(spec, parts)) is None,
+                          "no right-terminal label in the question")
+    else:
+        want = answer(spec)
+        got = tr.get("mapping", {}).get(f"L{spec['query'] + 1}")
+        res["W2_image_tracer"] = (tr["ok"] and got == want, f"tracer {got} vs {want}" if tr["ok"] else tr["reason"])
+        res["W3_legibility"] = (True, "labels 16px bold, contrast > 10:1 (fixed design)")
+        res["W4_leak"] = (want not in question(spec), "no leak")
     return {"passed": all(v[0] for v in res.values()), "failed": [k for k, v in res.items() if not v[0]],
             "gates": {k: {"pass": v[0], "detail": v[1]} for k, v in res.items()},
-            "tracer_full_agreement": tr.get("mapping") == {f"L{i + 1}": f"R{spec['slots'][-1][i] + 1}" for i in range(spec["n"])} if tr["ok"] else False}
+            "tracer_full_agreement": full, "map_parts": parts}
 
 
 # ----------------------------------------------------------------------------- generation
 def generate(out: Path, per_level: int = 8, levels=(1, 2, 3, 4, 5, 6), seed: int = 61, log=print,
-             ladder: dict | None = None) -> dict:
+             ladder: dict | None = None, op: str = "TRACE") -> dict:
+    """Certified wiring tasks. op="TRACE" (one wire) or "MAP" (every wire, partial credit)."""
+    if op not in ("TRACE", "MAP"):
+        raise ValueError(f"unknown wiring op {op}")
     out = Path(out)
     stats = {}
     k = 0
@@ -205,25 +257,33 @@ def generate(out: Path, per_level: int = 8, levels=(1, 2, 3, 4, 5, 6), seed: int
             s = seed * 1_000_000 + k
             spec = sample(s, n, cols, jump)
             img = render(spec)
-            rep = gates(spec, img)
+            rep = gates(spec, img, op)
             if not rep["passed"]:
                 rej += 1
                 for f in rep["failed"]:
                     reasons[f] = reasons.get(f, 0) + 1
                 continue
-            tid = "w-" + hashlib.sha256(f"wiring:{s}".encode()).hexdigest()[:12]
+            if op == "MAP":
+                tid = "wm-" + hashlib.sha256(f"wiring-map:{s}".encode()).hexdigest()[:12]
+                parts = rep["map_parts"]
+                q_text, ans, atype = question_map(spec, parts), answer_map(spec, parts), "mapping"
+                steps = [f"follow {k} -> {v}" for k, v in ans.items()]
+            else:
+                tid = "w-" + hashlib.sha256(f"wiring:{s}".encode()).hexdigest()[:12]
+                q_text, ans, atype = question(spec), answer(spec), "tag"
+                steps = [f"follow L{spec['query'] + 1} -> {ans}"]
             d = out / "tasks" / tid
             d.mkdir(parents=True, exist_ok=True)
             img.save(d / "image.png")
-            (d / "task.json").write_text(json.dumps({"task_id": tid, "image": "image.png", "question": question(spec),
-                                                     "answer_type": "tag", "unit": ""}, indent=2))
-            (d / "answer.json").write_text(json.dumps({"answer": answer(spec), "answer_type": "tag", "tolerance": 0.0, "unit": ""}, indent=2))
+            (d / "task.json").write_text(json.dumps({"task_id": tid, "image": "image.png", "question": q_text,
+                                                     "answer_type": atype, "unit": ""}, indent=2))
+            (d / "answer.json").write_text(json.dumps({"answer": ans, "answer_type": atype, "tolerance": 0.0, "unit": ""}, indent=2))
             n_cross = _n_crossings(spec)
-            cert = {"task_id": tid, "op": "TRACE", "family": "wiring", "trace": [f"follow L{spec['query'] + 1} -> {answer(spec)}"],
+            cert = {"task_id": tid, "op": op, "family": "wiring", "trace": steps,
                     "generator": {"version": VERSION, "seed": s},
                     "spec_hash": "sha256:" + hashlib.sha256(json.dumps(spec, sort_keys=True).encode()).hexdigest(),
                     "image_sha256": img_hash(img), "gates": rep["gates"], "tracer_full_agreement": rep["tracer_full_agreement"],
-                    "variation_signature": {"op": "TRACE", "family": "wiring", "difficulty": lv, "n_wires": n, "shuffle_cols": cols, "max_jump": jump,
+                    "variation_signature": {"op": op, "family": "wiring", "difficulty": lv, "n_wires": n, "shuffle_cols": cols, "max_jump": jump,
                                             "crossings_total": n_cross["total"], "crossings_on_query_wire": n_cross["query"]},
                     "targets": [], "spec": spec}
             (d / "certificate.json").write_text(json.dumps(cert, indent=2))

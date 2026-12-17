@@ -23,9 +23,10 @@ ANSWER_HELP = {
     "yesno": '"yes" or "no", e.g. {"answer": "no"}',
     "tag": 'the instrument tag exactly as printed, e.g. {"answer": "PT-101"}',
     "abstain": 'a number, e.g. {"answer": 12.5}',
+    "mapping": 'an object mapping every left terminal to its right terminal, e.g. {"answer": {"L1": "R<number>", "L2": "R<number>"}}',
 }
 
-TEST_PY = r'''
+TEST_PY = (Path(__file__).with_name("mapscore.py").read_text() + r'''
 import json, math, os, pathlib, re, sys
 exp = json.load(open(os.environ.get("NP_EXPECTED", "/tests/expected.json")))
 art = pathlib.Path(os.environ.get("NP_ARTIFACTS", "/logs/artifacts"))
@@ -52,13 +53,15 @@ elif t in ("number", "int"):
     reward = 1.0 if g is not None and abs(g - float(a)) <= float(exp["tolerance"]) + 1e-9 else 0.0
 elif t == "yesno":
     reward = 1.0 if str(got).strip().lower().startswith(str(a)) else 0.0
+elif t == "mapping":
+    reward = map_score(a, got)
 else:
     reward = 1.0 if str(got).strip().upper() == str(a).upper() else 0.0
 out = pathlib.Path(os.environ.get("NP_REWARD", "/logs/verifier/reward.txt"))
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(str(reward))
 print("expected", a, "got", got, "reward", reward)
-'''
+''')
 
 
 def instruction(task: dict) -> str:
